@@ -2,7 +2,7 @@
 title: ATS Resume Forge
 emoji: 📄
 colorFrom: indigo
-colorTo: emerald
+colorTo: green
 sdk: docker
 app_port: 7860
 pinned: false
