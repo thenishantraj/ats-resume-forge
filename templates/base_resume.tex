@@ -1,0 +1,178 @@
+%-------------------------
+% ATS-Optimized 1-Page Resume – Nishant Raj
+% Modular Single-Page LaTeX Template for ATS Resume Forge
+%------------------------
+
+\documentclass[letterpaper,10pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{xcolor}
+
+\definecolor{black}{HTML}{000000}
+
+% Margins — calibrated to enforce 1-page layout
+\addtolength{\oddsidemargin}{-0.55in}
+\addtolength{\evensidemargin}{-0.55in}
+\addtolength{\textwidth}{1.1in}
+\addtolength{\topmargin}{-0.6in}
+\addtolength{\textheight}{1.2in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-8pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule\vspace{-4pt}]
+
+%--- Custom formatting commands ---
+\newcommand{\resumeItem}[1]{
+  \item\small{#1\vspace{-2pt}}
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{\small#1} & \small#2 \\
+      \textit{\small#3} & \textit{\small#4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProject}[3]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{\small#1} & \small#2 \\
+    \end{tabular*}
+    \textit{\small#3}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.15in, topsep=0pt, itemsep=0pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-3pt}}
+
+\renewcommand\labelitemi{\small$\bullet$}
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+  {\LARGE\scshape\textbf{Nishant Raj}}\\[2pt]
+  \small
+  Kolkata, West Bengal \\[1pt]
+  \href{tel:+916205698086}{\underline{+91-6205698086}} \;$\cdot$\;
+  \href{mailto:nishantraj6581@gmail.com}{\underline{nishantraj6581@gmail.com}} \;$\cdot$\;
+  \href{https://www.linkedin.com/in/nishant-raj-82972b208/}{\underline{linkedin.com/in/nishant-raj-82972b208}} \;$\cdot$\;
+  \href{https://github.com/thenishantraj}{\underline{github.com/thenishantraj}}
+\end{center}
+\vspace{-16pt}
+
+%-----------PROFESSIONAL SUMMARY-----------
+\section{Professional Summary}
+\small{
+% START_SUMMARY
+B.Tech CSE (AI-ML) graduate and Backend Software Engineer with hands-on experience building scalable RESTful APIs using Python, FastAPI, Django REST Framework, and PostgreSQL, alongside AI-driven multi-agent and RAG systems. Proven production impact at \textbf{Bluestock Fintech} and ranked in the \textbf{Top 1\% (99+ percentile)} nationally in Naukri Campus Young Turks.
+% END_SUMMARY
+}
+\vspace{-8pt}
+
+%-----------EDUCATION-----------
+\section{Education}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {Techno Main Salt Lake}{Kolkata, West Bengal}
+    {B.Tech in Computer Science \& Engineering (AI-ML) $|$ CGPA: 7.57/10}{2023 -- 2026 (Lateral Entry)}
+  \vspace{0pt}
+  \resumeSubheading
+    {Government Polytechnic Patna 7}{Patna, Bihar}
+    {Diploma in Computer Science \& Engineering $|$ CGPA: 8.49/10}{2020 -- 2023}
+\resumeSubHeadingListEnd
+\vspace{-8pt}
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.0in, label={}, itemsep=0pt, topsep=0pt]
+% START_SKILLS
+  \item\small{\textbf{Languages:} Python, Java, SQL, JavaScript}
+  \item\small{\textbf{Frameworks \& Libraries:} FastAPI, Django, Django REST Framework (DRF), Flask, Streamlit, Pandas, NumPy, Scikit-learn}
+  \item\small{\textbf{AI \& Data Science:} RAG, LangChain, FAISS, CrewAI, Google Gemini API, NLP, Isolation Forest, Machine Learning}
+  \item\small{\textbf{Databases \& Infrastructure:} PostgreSQL, MongoDB, MySQL, SQLite, AWS (EC2/S3), Docker, NGINX, Git, GitHub}
+  \item\small{\textbf{Core CS \& Security:} Data Structures \& Algorithms (DSA), OOP, DBMS, JWT, bcrypt, RBAC, Zero Trust Cloud Security}
+% END_SKILLS
+\end{itemize}
+\vspace{-8pt}
+
+%-----------WORK EXPERIENCE-----------
+\section{Work Experience}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {Bluestock Fintech}{Mar 2025 -- Apr 2025}
+    {Software Development Engineer (SDE) Intern}{Remote}\vspace{2pt}
+    \resumeItemListStart
+      \resumeItem{Engineered structured \textbf{RESTful APIs} using \textbf{Django REST Framework} for processing automated market analytics.}
+      \resumeItem{Optimized lookup throughput in \textbf{PostgreSQL} via indexing, reducing end-to-end API response latency by \textbf{30\%}.}
+      \resumeItem{Assisted in server deployments on \textbf{AWS EC2} instances using an \textbf{NGINX} and Gunicorn application stack.}
+      \resumeItem{Collaborated inside an \textbf{8-member Agile team} participating in version control workflows and system peer reviews.}
+    \resumeItemListEnd
+\resumeSubHeadingListEnd
+\vspace{-8pt}
+
+%-----------PROJECTS-----------
+\section{Projects}
+\resumeSubHeadingListStart
+% START_PROJECTS
+  \resumeProject
+    {Automated Attendance Management System}
+    {\href{https://github.com/thenishantraj/Automated-Attendance-Management-System}{\underline{GitHub}}}
+    {FastAPI, MongoDB, JWT, bcrypt, Kotlin, Android}\vspace{2pt}
+    \resumeItemListStart
+      \resumeItem{Architected an end-to-end automated attendance platform with a \textbf{FastAPI/MongoDB} backend and native \textbf{Kotlin Android} client.}
+      \resumeItem{Implemented multi-factor verification combining server-side facial recognition, GPS geofencing, and OTP validation.}
+      \resumeItem{Secured REST APIs using \textbf{JWT authentication}, \textbf{bcrypt} hashing, \textbf{RBAC}, and single-device session enforcement.}
+    \resumeItemListEnd
+  \vspace{0pt}
+
+  \resumeProject
+    {IntellectPDF -- Multi-Document RAG Intelligence Platform}
+    {\href{https://github.com/thenishantraj/IntellectPDF}{\underline{GitHub}}}
+    {Python, Streamlit, LangChain, FAISS, HuggingFace, Gemini API}\vspace{2pt}
+    \resumeItemListStart
+      \resumeItem{Built a multi-document \textbf{RAG} platform using \textbf{PyPDF}, \textbf{LangChain}, HuggingFace embeddings, and \textbf{FAISS} semantic retrieval.}
+      \resumeItem{Integrated \textbf{Google Gemini} structured JSON outputs to extract executive KPIs, risk audits, and \textbf{Plotly} visualizations.}
+      \resumeItem{Implemented grounded Q\&A with exact file/page citations and multi-page PDF executive report exports via \textbf{ReportLab}.}
+    \resumeItemListEnd
+  \vspace{0pt}
+
+  \resumeProject
+    {FraudLens AI -- Procurement Anomaly Discovery System}
+    {\href{https://github.com/thenishantraj/fraudlens-ai}{\underline{GitHub}}}
+    {Python, Scikit-learn, Isolation Forest, TF-IDF, Streamlit, Plotly}\vspace{2pt}
+    \resumeItemListStart
+      \resumeItem{Developed a procurement fraud detection pipeline combining \textbf{Isolation Forest} price anomaly detection and \textbf{TF-IDF} similarity.}
+      \resumeItem{Engineered statistical explainability using category-level price z-scores and median multipliers for flagged tenders.}
+      \resumeItem{Built an interactive \textbf{Streamlit} and \textbf{Plotly} dashboard with vendor risk heatmaps and filtered high-risk CSV exports.}
+    \resumeItemListEnd
+% END_PROJECTS
+\resumeSubHeadingListEnd
+\vspace{-8pt}
+
+%-----------CERTIFICATIONS & ACHIEVEMENTS-----------
+\section{Certifications \& Achievements}
+\begin{itemize}[leftmargin=0.15in, label=\small$\bullet$, itemsep=0pt, topsep=0pt]
+% START_CERTIFICATIONS
+  \item\small{\textbf{Cloud \& Data Certifications:} AWS Academy Cloud Architecting \& Foundations, IBM Machine Learning \& Data Analysis.}
+  \item\small{\textbf{Naukri Campus Young Turks:} Ranked in the \textbf{Top 1\% (99+ percentile)} nationally out of 500,000+ candidates.}
+  \item\small{\textbf{Hackathons \& Internships:} AICTE-EduSkills Virtual Internships (Siemens, AWS, Google); National hackathons at \textbf{IIT Madras}, \textbf{IIT Bombay}, and \textbf{IIT Kharagpur}.}
+% END_CERTIFICATIONS
+\end{itemize}
+
+\end{document}

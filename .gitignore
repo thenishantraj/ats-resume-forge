@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+bin/tectonic.exe
+data/pdfs/*.pdf
+data/history.db
+.DS_Store

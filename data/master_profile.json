@@ -1,0 +1,2338 @@
+{
+  "profile": {
+    "name": "Nishant Raj",
+    "location": "Kolkata, West Bengal",
+    "phone": "+91 6205698086",
+    "email": "nishantraj6581@gmail.com",
+    "links": {
+      "portfolio": "https://the-nishant-raj.netlify.app/",
+      "old_portfolio": "https://nishant-raj-dev.netlify.app/",
+      "linkedin": "https://www.linkedin.com/in/nishant-raj-82972b208/",
+      "linkedin_alt": "https://www.linkedin.com/in/the-nishant-raj-82972b208/",
+      "github": "https://github.com/thenishantraj",
+      "leetcode": "https://leetcode.com/u/the_nishant_raj/",
+      "hackerrank": "https://www.hackerrank.com/profile/the_nishant_raj",
+      "codechef": "https://www.codechef.com/users/the_nishant_01",
+      "geeksforgeeks": "https://www.geeksforgeeks.org/user/thenishantraj/",
+      "unstop": "https://unstop.com/u/the_nishant_raj",
+      "stackoverflow": "https://stackoverflow.com/users/31439776/nishantraj",
+      "wordpress": "https://profiles.wordpress.org/thenishantraj/",
+      "cuvette": "https://cuvette.tech/app/student/profile/6777e093a2ab409496f11b28",
+      "google_dev": "https://g.dev/nishantraj_technomainsaltlake",
+      "tinkercad": "https://www.tinkercad.com/users/djVICTwxEU9?type=circuits",
+      "x_twitter": "https://x.com/the_nishant_raj",
+      "instagram": "https://www.instagram.com/the_nishant_raj/?utm_source=ig_web_button_share_sheet"
+    }
+  },
+  "education": {
+    "10th": {
+      "institution": "P N S High School Sultanpur West, Samastipur",
+      "board": "Bihar School Examination Board, Patna (BSEB)",
+      "degree_stream": "Secondary School Examination (10th)",
+      "year_date": "2018 (Result dated 26/06/2018)",
+      "marks_percentage": "352/500 (70.4%, 1st Division)",
+      "roll_no": "1800245 (Roll Code: 63056)",
+      "reg_no": "63056-00145-17"
+    },
+    "12th": {
+      "institution": "Dr. J.M.T.S.A.N.S. Inter College, Sultanpur, Samastipur",
+      "board": "Bihar School Examination Board, Patna (BSEB)",
+      "degree_stream": "Intermediate Annual Examination (Science)",
+      "year_date": "2020 (Result dated 24/03/2020)",
+      "marks_percentage": "356/500 (71.2%, 1st Division)",
+      "roll_no": "20010476 (Roll Code: 53040)",
+      "reg_no": "R-530400453-18"
+    },
+    "diploma": {
+      "institution": "Government Polytechnic, Patna - 7",
+      "board": "State Board of Technical Education, Bihar, Patna (SBTE Bihar)",
+      "degree_stream": "Diploma in Computer Science & Engineering",
+      "years": "2020 - 2023 (Exam held Sep 2023, Result published 15/10/2023)",
+      "cgpa": "8.49 / 10 (1741/2250, First Class with Distinction)",
+      "semester_sgpas": {
+        "sem_1": 9.17,
+        "sem_2": 7.88,
+        "sem_3": 8.08,
+        "sem_4": 8.54,
+        "sem_5": 8.54,
+        "sem_6_marks": "595/750"
+      },
+      "roll_no": "611181820006 (Sem 6)",
+      "reg_no": "1181820006"
+    },
+    "btech": {
+      "institution": "Techno Main Salt Lake (Formerly, Techno India), Kolkata",
+      "university": "Maulana Abul Kalam Azad University of Technology, West Bengal (MAKAUT)",
+      "degree_stream": "B.Tech in Computer Science & Engineering (Artificial Intelligence and Machine Learning) - Lateral Entry",
+      "years": "2023 - 2026 (Completed 2025-26 Even Sem, Provisional Certificate dated 31-07-2026)",
+      "cgpa": "7.57 / 10",
+      "semester_sgpas": {
+        "sem_3": 6.91,
+        "sem_4": 6.95,
+        "sem_5": 7.35,
+        "sem_6": 8.0,
+        "sem_7": 8.18,
+        "sem_8": 8.4
+      },
+      "mar_points": "115 / 75 required (Qualified)",
+      "roll_no": "13030823129",
+      "reg_no": "231300121019 of 2023-24"
+    }
+  },
+  "internships": [
+    {
+      "company": "Bluestock Fintech",
+      "role": "Software Development Engineer (SDE) Intern",
+      "duration_dates": "1 Mar 2025 - 30 Apr 2025 (Remote, Part-time)",
+      "certificate_or_id": "BEENSD56668",
+      "status": "Completed",
+      "responsibilities_tech_stack": [
+        "Engineered structured RESTful APIs using Django REST Framework (DRF) for processing automated market analytics.",
+        "Optimized lookup throughput in PostgreSQL via indexing, reducing end-to-end API response latency by 30%.",
+        "Assisted in server deployments on AWS EC2 instances using an NGINX and Gunicorn application stack.",
+        "Collaborated inside an 8-member Agile team participating in version control workflows and system peer reviews."
+      ]
+    },
+    {
+      "company": "Siemens (AICTE - EduSkills Virtual Internship)",
+      "role": "Data Science Master Virtual Intern",
+      "duration_dates": "April - June 2026 (8 weeks)",
+      "certificate_or_id": "4c9ab01ba8babed3b30c (Grade: O)",
+      "status": "Completed",
+      "responsibilities_tech_stack": [
+        "Completed 8-week Data Science Master Virtual Internship supported by Siemens with Grade O (Outstanding: 90-100)."
+      ]
+    },
+    {
+      "company": "Zscaler (AICTE - EduSkills Virtual Internship)",
+      "role": "Zero Trust Cloud Security Virtual Intern",
+      "duration_dates": "Oct - Dec 2024 (10 weeks)",
+      "certificate_or_id": "73b516843da7359ff311064a41b6742d (Grade: B)",
+      "status": "Completed",
+      "responsibilities_tech_stack": [
+        "Completed 10-week virtual internship on Zero Trust Cloud Security supported by Zscaler and AICTE-EduSkills."
+      ]
+    },
+    {
+      "company": "AWS Academy (AICTE - EduSkills Virtual Internship)",
+      "role": "Cloud Virtual Intern",
+      "duration_dates": "July - September 2024 (10 weeks)",
+      "certificate_or_id": "0bd618c01d9afd16b6a0c5f9267616f1 (Grade: P)",
+      "status": "Completed",
+      "responsibilities_tech_stack": [
+        "Completed 10-week Cloud Virtual Internship with curriculum provided by AWS Academy."
+      ]
+    },
+    {
+      "company": "Google for Developers (AICTE - EduSkills Virtual Internship)",
+      "role": "AI-ML Virtual Intern",
+      "duration_dates": "April - June 2024 (10 weeks)",
+      "certificate_or_id": "e4d5e5ee109057b273c2aaf7bf643594 (Grade: C)",
+      "status": "Completed",
+      "responsibilities_tech_stack": [
+        "Completed 10-week AI-ML Virtual Internship supported by India Edu Program, Google for Developers."
+      ]
+    },
+    {
+      "company": "Zidio Development",
+      "role": "Data Science & Analytics Intern",
+      "duration_dates": "15 Jun 2025 - 15 Sep 2025 (3 Months)",
+      "certificate_or_id": "Employee ID: zidKpG1veR",
+      "status": "Offer Letter",
+      "responsibilities_tech_stack": [
+        "Data Science & Analytics Internship offer letter."
+      ]
+    },
+    {
+      "company": "InnoByte Services",
+      "role": "Data Analyst Intern",
+      "duration_dates": "1 May 2025 - 30 May 2025 (1 Month)",
+      "certificate_or_id": "Ref: IS/A1/D7993",
+      "status": "Offer Letter",
+      "responsibilities_tech_stack": [
+        "Signed Data Analyst internship offer letter."
+      ]
+    },
+    {
+      "company": "ICE Technology Lab",
+      "role": "Java Programming Intern",
+      "duration_dates": "Jan 2023 (6 weeks)",
+      "certificate_or_id": "ICEIN28422642 (Grade: A)",
+      "status": "Completed",
+      "responsibilities_tech_stack": [
+        "Full-time 6-week Java Programming internship & certification."
+      ]
+    },
+    {
+      "company": "ICE Technology Lab",
+      "role": "Web Development (HTML, CSS) Intern",
+      "duration_dates": "23 Mar 2022 - 20 Apr 2022 (4 weeks)",
+      "certificate_or_id": "ICEIN25602360 (Grade: A)",
+      "status": "Completed",
+      "responsibilities_tech_stack": [
+        "4-week Web Development (HTML, CSS) internship & certification."
+      ]
+    }
+  ],
+  "technical_skills": {
+    "languages": [
+      "Python",
+      "Java",
+      "Kotlin",
+      "SQL",
+      "JavaScript",
+      "HTML5",
+      "CSS3"
+    ],
+    "frameworks_and_libraries": [
+      "Django",
+      "Django REST Framework (DRF)",
+      "FastAPI",
+      "Flask",
+      "Express 5",
+      "React 18",
+      "Streamlit",
+      "Android SDK (CameraX, ML Kit, Retrofit)",
+      "Tailwind CSS",
+      "Pandas",
+      "NumPy",
+      "Scikit-learn",
+      "TensorFlow",
+      "Keras",
+      "XGBoost",
+      "LightGBM",
+      "OpenCV",
+      "MediaPipe",
+      "Plotly",
+      "Matplotlib",
+      "Seaborn"
+    ],
+    "ai_and_data_science": [
+      "RAG (Retrieval-Augmented Generation)",
+      "LangChain",
+      "FAISS",
+      "HuggingFace Sentence Transformers",
+      "CrewAI (Multi-Agent Systems)",
+      "Google Gemini API",
+      "NLP",
+      "Isolation Forest",
+      "TF-IDF Vectorization",
+      "Cosine Similarity",
+      "RFM Segmentation",
+      "Autoencoders"
+    ],
+    "databases_and_infrastructure": [
+      "PostgreSQL",
+      "MongoDB",
+      "MySQL",
+      "SQLite",
+      "SQLAlchemy",
+      "AWS (EC2, S3)",
+      "Docker",
+      "Docker Compose",
+      "NGINX",
+      "Gunicorn",
+      "Git",
+      "GitHub",
+      "GitHub Actions"
+    ],
+    "security_and_auth": [
+      "JWT Authentication",
+      "bcrypt",
+      "Role-Based Access Control (RBAC)",
+      "Zero Trust Cloud Security (ZTCA)"
+    ],
+    "core_cs": [
+      "Data Structures & Algorithms (DSA)",
+      "Object-Oriented Programming (OOP)",
+      "Database Management System (DBMS)",
+      "System Design Fundamentals"
+    ]
+  },
+  "projects": [
+    {
+      "project_name": "Automated-attendance-management-system",
+      "folder_path": "projects/Automated-attendance-management-system",
+      "description": "An end-to-end facial recognition and geofenced attendance management system consisting of a Python FastAPI backend with MongoDB and a native Kotlin Android application.",
+      "tech_stack": [
+        "Python",
+        "FastAPI",
+        "Uvicorn",
+        "MongoDB",
+        "PyMongo",
+        "face_recognition",
+        "OpenCV",
+        "NumPy",
+        "Pillow",
+        "Pandas",
+        "OpenPyXL",
+        "ReportLab",
+        "APScheduler",
+        "python-jose (JWT)",
+        "passlib",
+        "bcrypt",
+        "Kotlin",
+        "Android SDK",
+        "CameraX",
+        "Google ML Kit Face Detection",
+        "Retrofit",
+        "OkHttp",
+        "Google Play Services Location",
+        "Glide"
+      ],
+      "key_features": [
+        "Facial recognition-based attendance marking with configurable face match threshold and uploaded selfie verification",
+        "Geofenced location verification using Haversine distance calculation against campus coordinates",
+        "Active attendance session management with classroom beacon and OTP code verification",
+        "Single active session enforcement via JWT tokens stored in MongoDB",
+        "Role-based access control for admins/teachers and students, including email verification and password reset flows",
+        "Class and student group management, weekly attendance history, manual attendance overrides, and Excel report export"
+      ],
+      "resume_bullets": [
+        "Architected an end-to-end automated attendance platform with a FastAPI/MongoDB backend and a native Kotlin Android client using CameraX and ML Kit Face Detection.",
+        "Implemented multi-factor attendance verification combining server-side facial encoding comparison (face_recognition, OpenCV), GPS geofencing, classroom beacons, and OTP session validation.",
+        "Secured REST APIs across auth, class, session, admin, and attendance modules using JWT authentication, bcrypt password hashing, and single-device active session enforcement.",
+        "Built administrative workflows for class creation, session lifecycle control, manual attendance overrides, and automated Excel attendance sheet exports using Pandas and OpenPyXL."
+      ]
+    },
+    {
+      "project_name": "IntellectPDF",
+      "folder_path": "projects/IntellectPDF",
+      "description": "A multi-document Retrieval-Augmented Generation (RAG) and multi-agent PDF intelligence platform built with Streamlit, FAISS, HuggingFace embeddings, and Google Gemini.",
+      "tech_stack": [
+        "Python",
+        "Streamlit",
+        "Google Gemini API (google-genai)",
+        "LangChain",
+        "FAISS (faiss-cpu)",
+        "HuggingFace Sentence Transformers (all-MiniLM-L6-v2)",
+        "PyPDF",
+        "Plotly",
+        "Pandas",
+        "ReportLab"
+      ],
+      "key_features": [
+        "Multi-PDF ingestion, recursive character text splitting, and FAISS vector indexing with configurable chunk size, overlap, and Top-K retrieval",
+        "Grounded RAG chatbot returning answers with exact file-level and page-level source citations",
+        "Structured JSON executive analytics extraction with KPI cards, risk/insight badges, and Plotly bar charts",
+        "Cross-document comparative matrix for side-by-side policy discrepancy and risk auditing",
+        "Autonomous agent workflows for SWOT analysis, risk & anomaly audits, action item tracking, and Hindi translation",
+        "Auto-generated 5-question MCQ comprehension quiz with instant grading and ReportLab PDF / Markdown report exports"
+      ],
+      "resume_bullets": [
+        "Built a multi-document RAG intelligence platform using Streamlit, PyPDF, LangChain text splitters, HuggingFace all-MiniLM-L6-v2 embeddings, and FAISS for semantic retrieval.",
+        "Integrated Google Gemini structured JSON outputs to extract document KPIs, risk classifications, and quantitative visualizations rendered with Plotly.",
+        "Implemented grounded conversational Q&A with exact file and page-level source attribution, cross-document comparative auditing, and an automated MCQ comprehension engine.",
+        "Engineered autonomous agentic workflows (SWOT analysis, risk audit, action item extraction, Hindi translation) with in-memory multi-page PDF executive report generation via ReportLab."
+      ]
+    },
+    {
+      "project_name": "PrepEngine_AI",
+      "folder_path": "projects/PrepEngine_AI",
+      "description": "An AI-powered placement preparation and adaptive technical assessment SaaS built with Streamlit, Google Gemini 2.5 Flash with Google Search grounding, SQLite, and Plotly.",
+      "tech_stack": [
+        "Python",
+        "Streamlit",
+        "Google Gemini API (google-genai, gemini-2.5-flash)",
+        "Google Search Grounding",
+        "SQLite3",
+        "bcrypt",
+        "Pandas",
+        "Plotly",
+        "fpdf2",
+        "python-dotenv"
+      ],
+      "key_features": [
+        "Dynamic interview question synthesis tailored to target role, company, subject, and topic using Gemini 2.5 Flash with Google Search grounding",
+        "Hierarchical topic matrix covering Core CS, Languages & Frameworks, System Design, AI/ML Spectrum, DSA, and company-specific rounds",
+        "Automated AI answer evaluation providing a 0-10 score, constructive feedback, and improvement recommendations",
+        "User authentication and profile persistence in SQLite with bcrypt password hashing",
+        "Performance analytics dashboard tracking score progression over time with Plotly and one-click PDF report downloads via fpdf2"
+      ],
+      "resume_bullets": [
+        "Developed an adaptive technical assessment SaaS in Streamlit backed by SQLite3 and bcrypt-secured user authentication.",
+        "Integrated Google Gemini 2.5 Flash with real-time Google Search grounding to synthesize role- and company-specific coding, theory, and scenario interview questions.",
+        "Built an automated AI grading pipeline that evaluates candidate responses against ideal answer outlines and generates structured feedback and improvement recommendations.",
+        "Implemented interactive Plotly score-progression analytics and downloadable PDF test reports using fpdf2."
+      ]
+    },
+    {
+      "project_name": "Sanchari",
+      "folder_path": "projects/Sanchari",
+      "description": "A full-stack MERN travel discovery and route optimization platform for India featuring Nearest Neighbour route planning, interactive Leaflet maps, travel journals, and an AI trip-planning chatbot.",
+      "tech_stack": [
+        "Node.js",
+        "Express 5",
+        "MongoDB",
+        "Mongoose 8",
+        "JWT (jsonwebtoken)",
+        "bcryptjs",
+        "express-validator",
+        "node-cache",
+        "React 18",
+        "Vite 7",
+        "React Router v7",
+        "Tailwind CSS",
+        "Leaflet",
+        "React Leaflet",
+        "Framer Motion",
+        "Axios",
+        "Google Gemini API",
+        "OpenStreetMap Nominatim"
+      ],
+      "key_features": [
+        "Geolocation-based discovery of nearby Indian tourist destinations with search, category filtering, reviews, and saved places",
+        "Nearest Neighbour route optimization using Haversine distance calculation with distance/time savings comparison and travel cost estimation",
+        "Community route sharing with public/private visibility toggles, route cloning, and upvoting/downvoting",
+        "Private and public travel journal (Notebook) with rich text entries, stats, and likes",
+        "Integrated AI chatbot supporting natural-language budget/duration trip planning, Nominatim geocoding, and cost breakdowns"
+      ],
+      "resume_bullets": [
+        "Engineered a full-stack MERN travel platform (Express 5, MongoDB/Mongoose, React 18, Tailwind CSS) with JWT httpOnly cookie authentication and bcryptjs password hashing.",
+        "Implemented a Nearest Neighbour route optimization engine using the Haversine formula to compute shortest multi-stop itineraries and quantify distance and time savings.",
+        "Built interactive Leaflet maps, a community route-sharing system with cloning and voting, and a personal travel journal module with privacy controls.",
+        "Developed an AI travel assistant integrating Gemini and OpenStreetMap Nominatim geocoding to generate budget-aware multi-day itineraries."
+      ]
+    },
+    {
+      "project_name": "Sanchari - Nishant Raj",
+      "folder_path": "projects/Sanchari - Nishant Raj",
+      "description": "A nested copy of the Sanchari MERN travel discovery and route optimization application inside a Sanchari/ subdirectory, identical in stack and implementation to the Sanchari project.",
+      "tech_stack": [
+        "Node.js",
+        "Express 5",
+        "MongoDB",
+        "Mongoose 8",
+        "JWT (jsonwebtoken)",
+        "bcryptjs",
+        "React 18",
+        "Vite 7",
+        "React Router v7",
+        "Tailwind CSS",
+        "Leaflet",
+        "React Leaflet",
+        "Framer Motion",
+        "Axios"
+      ],
+      "key_features": [
+        "Nested copy of the Sanchari Express/MongoDB backend with auth, places, routes, and notebook APIs",
+        "Nearest Neighbour route optimization using Haversine distance calculation",
+        "React/Vite frontend with Leaflet mapping, travel journal, and AI trip-planning chatbot"
+      ],
+      "resume_bullets": [
+        "Built a full-stack MERN travel discovery and route optimization application using Express 5, MongoDB, React 18, and Tailwind CSS.",
+        "Implemented Haversine distance calculations and a Nearest Neighbour algorithm to optimize multi-destination tourist routes.",
+        "Developed RESTful APIs with JWT authentication for user profiles, curated places, route sharing/cloning, and travel journals.",
+        "Integrated interactive Leaflet maps and an AI trip-planning chatbot for budget- and duration-constrained itineraries."
+      ]
+    },
+    {
+      "project_name": "fraudlens-ai",
+      "folder_path": "projects/fraudlens-ai",
+      "description": "A public procurement anomaly and fraud detection dashboard built with Streamlit, Scikit-learn, and Plotly to flag price inflation, duplicate tender descriptions, and high-risk vendors.",
+      "tech_stack": [
+        "Python",
+        "Streamlit",
+        "Scikit-learn",
+        "Pandas",
+        "NumPy",
+        "SciPy",
+        "Plotly",
+        "Joblib",
+        "OpenPyXL"
+      ],
+      "key_features": [
+        "Price anomaly detection using Isolation Forest on log-transformed unit price, quantity, total amount, and categorical encodings",
+        "Document duplication and bid-rigging detection via TF-IDF vectorization (1-2 n-grams) and cosine similarity thresholding",
+        "Vendor risk profiling aggregating contract counts, total spend, contract concentration, and high-risk tender counts into a 0-100 risk score",
+        "Human-readable anomaly explanations citing category price z-scores, median multipliers, quantity thresholds, and document similarity",
+        "Interactive Plotly dashboard (risk distribution, department breakdown, price boxplots, vendor heatmap, timeline) with CSV/Excel upload, synthetic data generator, and filtered CSV export"
+      ],
+      "resume_bullets": [
+        "Developed an end-to-end procurement fraud detection pipeline in Python combining Isolation Forest price anomaly detection, TF-IDF cosine similarity for duplicate tender detection, and vendor risk scoring.",
+        "Engineered statistical explainability logic computing category-level price z-scores and median multipliers to surface human-readable justifications for flagged tenders.",
+        "Built an interactive Streamlit and Plotly analytics dashboard featuring risk distribution charts, department breakdowns, vendor risk heatmaps, and tender timelines.",
+        "Added support for CSV/Excel ingestion, synthetic procurement data generation with embedded anomalies, and filtered high-risk CSV exports."
+      ]
+    },
+    {
+      "project_name": "voyageai",
+      "folder_path": "projects/voyageai",
+      "description": "A confidence-first travel discovery and destination recommendation app built with Streamlit, psychological Travel DNA profiling, weighted geometric-mean confidence scoring, and Google Gemini trip explanations.",
+      "tech_stack": [
+        "Python",
+        "Streamlit",
+        "Google Gemini API (google-generativeai, gemini-pro)",
+        "NumPy",
+        "Pandas",
+        "Plotly"
+      ],
+      "key_features": [
+        "Interactive 8-question Travel DNA quiz mapping user responses across 7 psychological dimensions and classifying them into 7 travel personality archetypes via Euclidean distance",
+        "Plotly radar chart visualizing individual Travel DNA dimensions",
+        "Confidence Scoring Engine computing a 0-100 confidence score via weighted geometric mean and S-curve scaling across budget, DNA match, weather, crowd tolerance, category relevance, and seasonality",
+        "Google Gemini integration generating personalized 'Why This Trip?' justifications and 'Regret Preview' trade-off analyses with automatic fallback mock explanations",
+        "Interactive Destination Explorer with category, budget, and season filters"
+      ],
+      "resume_bullets": [
+        "Built a confidence-first travel recommendation platform in Streamlit featuring an 8-question psychological Travel DNA profiler and 7 personality archetypes.",
+        "Designed a multi-factor Confidence Scoring Engine using weighted geometric mean and S-curve scaling across budget fit, weather priority, crowd tolerance, seasonality, and personality affinity.",
+        "Integrated Google Gemini to generate personalized trip justifications and honest regret-preview trade-off analyses, complete with deterministic fallback logic.",
+        "Created interactive Plotly polar radar visualizations and a multi-criteria Destination Explorer for filtering global destinations."
+      ]
+    },
+    {
+      "project_name": "lifeopsai-v2",
+      "folder_path": "projects/lifeopsai-v2/lifeops-ai-v2",
+      "description": "An AI-powered personal productivity and life optimization command center using CrewAI multi-agent orchestration, Google Gemini, Streamlit, SQLAlchemy/SQLite, and Plotly.",
+      "tech_stack": [
+        "Python",
+        "CrewAI",
+        "LangChain",
+        "langchain-google-genai",
+        "Google Gemini (gemini-pro)",
+        "Streamlit",
+        "SQLAlchemy",
+        "SQLite",
+        "Plotly",
+        "Pandas",
+        "streamlit-autorefresh",
+        "python-dotenv"
+      ],
+      "key_features": [
+        "CrewAI multi-agent orchestration across Health, Finance, Study, and Life Coordinator agents with custom @tool functions",
+        "Cross-domain validation protocol synthesizing health, finance, and study plans with fallback handling",
+        "Streamlit command center with SQLAlchemy/SQLite persistence for tasks, medicine vault, bill tracker, Pomodoro timer, and smart notepad",
+        "Interactive Plotly analytics and JSON/CSV export"
+      ],
+      "resume_bullets": [
+        "Engineered a multi-agent orchestration system using CrewAI and LangChain (langchain-google-genai) coordinating specialized Health, Finance, Study, and Life Coordinator agents.",
+        "Built custom CrewAI tools (schedule_action_item, set_reminder, validate_cross_domain) and a cross-domain validation pipeline with deterministic fallback generation.",
+        "Implemented persistent state storage using SQLAlchemy and SQLite for tasks, study schedules, medicine reminders, and bill tracking.",
+        "Developed an interactive Streamlit and Plotly command center supporting real-time progress analytics and JSON/CSV data exports."
+      ]
+    },
+    {
+      "project_name": "Amazon-Sales-Analysis",
+      "folder_path": "projects/OLD Project/Amazon-Sales-Analysis",
+      "description": "An end-to-end exploratory data analysis and customer segmentation notebook analyzing Amazon India sales transactions (128,976 records) to uncover revenue trends, product category/size performance, fulfillment efficiency, geographical demand, and RFM customer segments.",
+      "tech_stack": [
+        "Python",
+        "Jupyter Notebook",
+        "Pandas",
+        "NumPy",
+        "Matplotlib",
+        "Seaborn",
+        "Plotly Express"
+      ],
+      "key_features": [
+        "Data cleaning and preprocessing including datetime conversion, missing-value imputation, and engineered Revenue and time-based features",
+        "Monthly and day-of-week sales trend visualizations",
+        "Product category, size distribution, and fulfillment method (Amazon vs. Merchant) analysis",
+        "Geographical sales breakdown by shipping state and city",
+        "RFM (Recency, Frequency, Monetary) customer segmentation with quartile scoring and segment mapping (Champions, Loyal, At Risk, Hibernating, Lost)",
+        "Automated export of cleaned CSV dataset and formatted text summary report with business recommendations"
+      ],
+      "resume_bullets": [
+        "Analyzed 128,976 Amazon India order records in Python using Pandas and NumPy, engineering revenue and temporal features while handling missing values across shipping and currency fields.",
+        "Built RFM (Recency, Frequency, Monetary) customer segmentation using quantile binning and regex-based segment mapping to classify buyers into actionable tiers such as Champions, Loyal, and At Risk.",
+        "Visualized monthly revenue trends, day-of-week sales patterns, fulfillment channel splits, and state-level demand using Matplotlib, Seaborn, and Plotly Express.",
+        "Automated generation of cleaned datasets and executive insight reports summarizing top-performing categories, fulfillment methods, and regional growth opportunities."
+      ]
+    },
+    {
+      "project_name": "AuralMindeX",
+      "folder_path": "projects/OLD Project/AuralMindeX",
+      "description": "A sentiment analysis and NLP classification project documented in README.md that outlines a machine learning pipeline for classifying customer feedback and social media text using individual classifiers and Hard/Soft Voting ensembles.",
+      "tech_stack": [
+        "Python",
+        "Pandas",
+        "Matplotlib",
+        "Seaborn",
+        "Scikit-learn",
+        "XGBoost",
+        "LightGBM"
+      ],
+      "key_features": [
+        "Exploratory Data Analysis (EDA) with descriptive statistics and sentiment distribution plots",
+        "Data preprocessing pipeline covering cleaning, class imbalance checks, dummy encoding, IQR outlier removal, and feature engineering",
+        "Multi-model training comparing Logistic Regression, Softmax Regression, Random Forest, SVM, XGBoost, and LightGBM",
+        "Ensemble learning with Hard and Soft Voting Classifiers",
+        "Model evaluation using classification reports, confusion matrices, and K-Fold cross-validation"
+      ],
+      "resume_bullets": [
+        "Designed an end-to-end NLP sentiment analysis pipeline in Python for classifying customer feedback and social media text data.",
+        "Implemented data preprocessing workflows including class imbalance inspection, IQR-based outlier removal, dummy variable encoding, and correlation analysis using Pandas and Scikit-learn.",
+        "Trained and benchmarked multiple classification models—including Logistic Regression, SVM, Random Forest, XGBoost, and LightGBM—for multi-class sentiment prediction.",
+        "Combined top-performing models into Hard and Soft Voting ensemble classifiers, validating generalization via K-Fold cross-validation, confusion matrices, and classification reports."
+      ]
+    },
+    {
+      "project_name": "Credit-Card-Fraud-Detection",
+      "folder_path": "projects/OLD Project/Credit-Card-Fraud-Detection",
+      "description": "An unsupervised/semi-supervised anomaly detection system using a Keras Autoencoder Neural Network to identify fraudulent credit card transactions in the highly imbalanced Kaggle dataset (284,807 transactions, 492 frauds).",
+      "tech_stack": [
+        "Python",
+        "Jupyter Notebook",
+        "TensorFlow",
+        "Keras",
+        "Scikit-learn",
+        "Pandas",
+        "NumPy",
+        "SciPy",
+        "Matplotlib",
+        "Seaborn"
+      ],
+      "key_features": [
+        "Exploratory data analysis of class imbalance and transaction amount/time distributions",
+        "Feature preprocessing by dropping Time and scaling Amount with Scikit-learn StandardScaler",
+        "One-class Autoencoder Neural Network trained exclusively on normal transactions using Keras Input/Dense layers and L1 regularization",
+        "Training monitoring with ModelCheckpoint and TensorBoard callbacks",
+        "Threshold-based anomaly classification evaluated via reconstruction error distributions, Precision-Recall curves, ROC curves, F1-score, and confusion matrices"
+      ],
+      "resume_bullets": [
+        "Developed a semi-supervised credit card fraud detection system using a Keras and TensorFlow Autoencoder Neural Network trained on normal transaction patterns.",
+        "Preprocessed 284,807 anonymized PCA-transformed transactions in Pandas and Scikit-learn, addressing severe class imbalance and standardizing transaction amounts.",
+        "Configured L1-regularized Dense encoder-decoder layers with ModelCheckpoint and TensorBoard callbacks to learn compressed representations of legitimate transactions.",
+        "Evaluated anomaly detection thresholds using reconstruction error distributions, Precision-Recall curves, ROC curves, and confusion matrices."
+      ]
+    },
+    {
+      "project_name": "FarmFusion-AI",
+      "folder_path": "projects/OLD Project/FarmFusion-AI",
+      "description": "An agricultural data analysis and crop recommendation preprocessing notebook that explores soil nutrient (N, P, K, pH) and climate (temperature, humidity, rainfall) features across 22 crop classes.",
+      "tech_stack": [
+        "Python",
+        "Jupyter Notebook",
+        "Pandas",
+        "NumPy",
+        "Matplotlib",
+        "Seaborn"
+      ],
+      "key_features": [
+        "Data ingestion and quality checks (missing values and duplicate detection) on 2,200 soil/weather records across 22 balanced crop categories",
+        "Statistical summary and feature correlation matrix analysis across N, P, K, temperature, humidity, pH, and rainfall",
+        "Exploratory visualizations using Matplotlib and Seaborn",
+        "Target label encoding mapping 22 crop labels to numeric class indices for downstream ML modeling"
+      ],
+      "resume_bullets": [
+        "Performed exploratory data analysis on 2,200 agricultural soil and climate records spanning 22 crop classes using Python, Pandas, and NumPy.",
+        "Validated dataset integrity through null-value and duplicate checks and analyzed inter-feature correlations among N-P-K ratios, pH, temperature, humidity, and rainfall.",
+        "Generated visual distributions and correlation heatmaps with Matplotlib and Seaborn to identify key environmental drivers for crop suitability.",
+        "Engineered numeric target encodings across 22 crop categories to prepare structured feature matrices for supervised classification models."
+      ]
+    },
+    {
+      "project_name": "MediChateX",
+      "folder_path": "projects/OLD Project/MediChateX",
+      "description": "A full-stack AI-powered personalized medicine recommendation and patient management application featuring a Flask + SQLite REST API, a Scikit-learn Random Forest model, a React.js web frontend, and Docker Compose orchestration.",
+      "tech_stack": [
+        "Python",
+        "Flask",
+        "Flask-SQLAlchemy",
+        "Flask-CORS",
+        "SQLite",
+        "Scikit-learn",
+        "Pandas",
+        "NumPy",
+        "TensorFlow",
+        "React.js",
+        "React Router",
+        "Axios",
+        "Docker",
+        "Docker Compose"
+      ],
+      "key_features": [
+        "RESTful Flask backend with endpoints for adding patient records (/add_patient), triggering training (/train_model), and predicting medications (/get_recommendation)",
+        "SQLAlchemy ORM Patient model backed by SQLite (patients.db) storing age, gender, symptoms, and medications",
+        "Offline ML training script (train_model.py) using RandomForestClassifier and LabelEncoder serialized via pickle",
+        "React 18 web frontend configured with Axios and React Router for patient and recommendation workflows",
+        "Containerized multi-service deployment setup via Docker Compose"
+      ],
+      "resume_bullets": [
+        "Built a full-stack personalized medicine recommendation platform using a Flask REST API, SQLAlchemy/SQLite database, and React.js frontend.",
+        "Trained a Scikit-learn RandomForestClassifier with LabelEncoder in Python to predict medication recommendations from patient symptom data, persisting artifacts via pickle.",
+        "Designed REST endpoints (/add_patient, /get_recommendation, /train_model) to manage patient records and serve real-time ML inference.",
+        "Configured multi-container service orchestration for the Flask backend and persistent SQLite volume using Docker Compose."
+      ]
+    },
+    {
+      "project_name": "PaisaFlux",
+      "folder_path": "projects/OLD Project/PaisaFlux",
+      "description": "A lightweight, responsive client-side personal finance tracker web application built with vanilla HTML, CSS, and JavaScript that lets users log income and expenses with persistent browser storage.",
+      "tech_stack": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Font Awesome",
+        "Browser LocalStorage API"
+      ],
+      "key_features": [
+        "Add income and expense transactions with amount, category, type, and automatic timestamp",
+        "Real-time calculation and DOM updates for Total Income, Total Expense, and Net Balance",
+        "Color-coded transaction history list with single-click transaction deletion",
+        "Client-side data persistence across browser sessions using localStorage",
+        "Responsive CSS Grid layout adapting across desktop and mobile viewports"
+      ],
+      "resume_bullets": [
+        "Developed a responsive personal finance tracker using vanilla HTML5, CSS3 (CSS Grid), and JavaScript to manage daily income and expenses.",
+        "Implemented real-time financial summary calculations (Total Income, Total Expense, Net Balance) with dynamic DOM manipulation and input validation.",
+        "Integrated the Browser LocalStorage API to persist transaction history across sessions without requiring a backend server.",
+        "Designed a clean, mobile-friendly UI featuring color-coded transaction indicators and one-click entry deletion."
+      ]
+    },
+    {
+      "project_name": "SaarthiAI",
+      "folder_path": "projects/OLD Project/SaarthiAI",
+      "description": "An AI-powered Socratic learning coach and student progress platform built with Streamlit, Google Gemini API, SQLite, and Plotly that guides students step-by-step in English, Hindi, or Hinglish without giving away direct answers.",
+      "tech_stack": [
+        "Python",
+        "Streamlit",
+        "Google Generative AI (gemini-pro)",
+        "SQLite",
+        "Plotly",
+        "Pandas",
+        "Matplotlib",
+        "Seaborn",
+        "python-dotenv"
+      ],
+      "key_features": [
+        "SHA-256 authenticated login and registration system backed by SQLite (users, chat_history, user_progress tables)",
+        "Socratic Mentor AI engine using Gemini Pro that detects Hindi/English/Hinglish input and guides learners through 3-4 thinking steps",
+        "Dynamic Doubt Score analyzer with real-time Plotly gauge visualization and automatic topic extraction",
+        "Structured Rubric Feedback mode scoring essays and code",
+        "Progress Heatmap dashboard using Plotly imshow, mastery tracking, and daily study streak calculation with Dark/Light theme switching"
+      ],
+      "resume_bullets": [
+        "Built Saarthi AI, an interactive Socratic learning coach using Streamlit, Google Gemini Pro API, and SQLite to guide students through multi-step problem solving.",
+        "Engineered a multilingual Socratic prompt engine supporting English, Hindi, and Hinglish inputs alongside a heuristic Doubt Score tracker visualized with Plotly gauges.",
+        "Implemented user authentication with SHA-256 password hashing and persistent SQLite storage for chat history, topic mastery levels, and study streaks.",
+        "Created a Rubric Feedback module for structured essay and code evaluation and a Plotly topic-mastery heatmap dashboard with Dark/Light theme support."
+      ]
+    },
+    {
+      "project_name": "SkyDraw",
+      "folder_path": "projects/OLD Project/SkyDraw",
+      "description": "A real-time computer vision air-drawing application in Python that tracks hand landmarks via webcam using MediaPipe and OpenCV, allowing users to draw in multiple colors and clear the canvas using finger gestures.",
+      "tech_stack": [
+        "Python",
+        "OpenCV",
+        "MediaPipe",
+        "NumPy"
+      ],
+      "key_features": [
+        "Real-time single-hand landmark detection (21 landmarks) via MediaPipe Hands on mirrored webcam video",
+        "Pinch/finger-distance gesture recognition comparing index fingertip and thumb coordinates to switch between drawing and hover/selection modes",
+        "Interactive on-screen toolbar supporting 4 drawing colors (Blue, Green, Red, Yellow) and a CLEAR canvas button",
+        "Dual-window rendering displaying strokes simultaneously on the live webcam feed and a separate white Paint canvas using deque point buffers"
+      ],
+      "resume_bullets": [
+        "Built a real-time virtual air-drawing application in Python using OpenCV and MediaPipe Hands for webcam-based hand landmark tracking.",
+        "Implemented gesture-based mode switching by computing vertical distance between index fingertip and thumb landmarks to toggle between drawing and toolbar selection.",
+        "Managed multi-color stroke histories with Python deque buffers and rendered synchronized lines across both the live camera feed and a dedicated Paint canvas.",
+        "Created an interactive on-frame UI supporting four color palettes and instant canvas reset via hand-hover region detection."
+      ]
+    },
+    {
+      "project_name": "Tic-Tac-Toe",
+      "folder_path": "projects/OLD Project/Tic-Tac-Toe",
+      "description": "A responsive two-player browser-based Tic-Tac-Toe game built with HTML5, CSS3, and vanilla JavaScript featuring turn management, win/tie detection, winning-line highlighting, and game reset.",
+      "tech_stack": [
+        "HTML5",
+        "CSS3",
+        "JavaScript"
+      ],
+      "key_features": [
+        "Two-player turn-based gameplay alternating between X and O with live turn indicator",
+        "Win detection across all 8 winning board combinations with visual highlighting of winning cells",
+        "Tie detection when all 9 cells are filled without a winner",
+        "Pointer-event locking on occupied/completed cells and one-click New Game reset",
+        "Glassmorphic CSS Grid UI with responsive sizing"
+      ],
+      "resume_bullets": [
+        "Built an interactive two-player Tic-Tac-Toe web application using HTML5, CSS3 Grid, and vanilla JavaScript.",
+        "Implemented game state management, turn-swapping logic, and automated win/draw detection across all eight winning combinations.",
+        "Enhanced user experience with glassmorphic UI styling, winning-cell highlighting, pointer-event locking, and one-click game reset functionality."
+      ]
+    },
+    {
+      "project_name": "cs-messaging-app",
+      "folder_path": "projects/OLD Project/cs-messaging-app",
+      "description": "A three-panel customer service messaging dashboard built with Streamlit, SQLAlchemy, SQLite, and Plotly that ingests customer inquiry CSVs, scores message urgency, categorizes tickets, and enables multi-agent response workflows.",
+      "tech_stack": [
+        "Python",
+        "Streamlit",
+        "SQLAlchemy",
+        "SQLite",
+        "Pandas",
+        "Plotly"
+      ],
+      "key_features": [
+        "SQLAlchemy ORM schema (CustomerMessage, CannedResponse, CustomerProfile) initialized from CSV inquiry data into SQLite",
+        "Keyword-based urgency scoring and priority classification plus automated topic categorization",
+        "Regex-based extraction of Kenyan phone numbers, currency amounts, and dates from message bodies",
+        "Three-panel agent workspace with searchable/filterable message queue, live chat thread with canned response templates, and customer profile sidebar",
+        "Interactive Plotly urgency gauge chart, ticket status workflow, multi-agent selector, and 30-second auto-refresh"
+      ],
+      "resume_bullets": [
+        "Engineered a three-panel customer service messaging platform using Streamlit, SQLAlchemy, SQLite, and Pandas to manage and prioritize customer inquiries.",
+        "Implemented rule-based NLP utilities for keyword urgency scoring, automated ticket categorization, and regex extraction of phone numbers, monetary amounts, and dates.",
+        "Built an interactive agent workspace featuring multi-criteria queue filtering, canned response templates with usage tracking, status updates, and multi-agent switching.",
+        "Integrated Plotly gauge visualizations and customer credit/loan profile panels to surface real-time urgency metrics and borrower context during support chats."
+      ]
+    }
+  ],
+  "certificates_summary": {
+    "total_files": 129,
+    "counts_by_category": {
+      "Achievement": 8,
+      "Competition": 14,
+      "Course": 54,
+      "Hackathon": 32,
+      "Internship": 21
+    }
+  },
+  "certificates": [
+    {
+      "original_path": "certificates/2026-05-02_applications-use-cases-professional (1).png",
+      "original_filename": "2026-05-02_applications-use-cases-professional (1).png",
+      "new_filename": "Course_Altair_Applications_and_Use_Cases_Professional_Badge_2026.png",
+      "category": "Course",
+      "organization": "Altair",
+      "title": "Applications and Use Cases Professional Badge",
+      "year": "2026",
+      "date_raw": "2026-05-02",
+      "notes": "Badge image only (filename indicates 2026-05-02). Duplicate of applications-use-cases-professional.png."
+    },
+    {
+      "original_path": "certificates/2026-05-02_applications-use-cases-professional.pdf",
+      "original_filename": "2026-05-02_applications-use-cases-professional.pdf",
+      "new_filename": "Course_Altair_Applications_and_Use_Cases_Professional_2026.pdf",
+      "category": "Course",
+      "organization": "Altair",
+      "title": "Applications and Use Cases Professional",
+      "year": "2026",
+      "date_raw": "2026-05-02",
+      "notes": "Issued by Altair / RapidMiner Academy. Open Badge Credential ID: 7c3eb18fc7e52437db189006638e152cac935f09."
+    },
+    {
+      "original_path": "certificates/2026-05-02_applications-use-cases-professional.png",
+      "original_filename": "2026-05-02_applications-use-cases-professional.png",
+      "new_filename": "Course_Altair_Applications_and_Use_Cases_Professional_Badge_2026_1.png",
+      "category": "Course",
+      "organization": "Altair",
+      "title": "Applications and Use Cases Professional Badge",
+      "year": "2026",
+      "date_raw": "2026-05-02",
+      "notes": "Badge image only (filename indicates 2026-05-02). Duplicate of applications-use-cases-professional (1).png."
+    },
+    {
+      "original_path": "certificates/2026-05-04_data-engineering-professional.pdf",
+      "original_filename": "2026-05-04_data-engineering-professional.pdf",
+      "new_filename": "Course_Altair_Data_Engineering_Professional_2026.pdf",
+      "category": "Course",
+      "organization": "Altair",
+      "title": "Data Engineering Professional",
+      "year": "2026",
+      "date_raw": "2026-05-04",
+      "notes": "Issued by Altair / RapidMiner Academy. Open Badge Credential ID: f4d486add93cc2cf71184679df920b72ea6b6a67."
+    },
+    {
+      "original_path": "certificates/75hg1ab1thti-3_Ways_to_Ruin_Your_Business_with_Data_Science_Mistakes (1).pdf",
+      "original_filename": "75hg1ab1thti-3_Ways_to_Ruin_Your_Business_with_Data_Science_Mistakes (1).pdf",
+      "new_filename": "Course_RapidMiner_3_Ways_to_Ruin_Your_Business_with_Data_Scienc_Unknown.pdf",
+      "category": "Course",
+      "organization": "RapidMiner",
+      "title": "3 Ways to Ruin Your Business with Data Science Mistakes",
+      "year": "Unknown",
+      "date_raw": "",
+      "notes": "Educational article/reading material mentioning RapidMiner (11 pages). Duplicate of (2).pdf."
+    },
+    {
+      "original_path": "certificates/75hg1ab1thti-3_Ways_to_Ruin_Your_Business_with_Data_Science_Mistakes (2).pdf",
+      "original_filename": "75hg1ab1thti-3_Ways_to_Ruin_Your_Business_with_Data_Science_Mistakes (2).pdf",
+      "new_filename": "Course_RapidMiner_3_Ways_to_Ruin_Your_Business_with_Data_Scienc_Unknown_1.pdf",
+      "category": "Course",
+      "organization": "RapidMiner",
+      "title": "3 Ways to Ruin Your Business with Data Science Mistakes",
+      "year": "Unknown",
+      "date_raw": "",
+      "notes": "Educational article/reading material mentioning RapidMiner (11 pages). Duplicate of (1).pdf."
+    },
+    {
+      "original_path": "certificates/90gp9d3d1y9h-What-Artificial_Intelligence_and_Machine_Learning_can_do_and_what_not.pdf",
+      "original_filename": "90gp9d3d1y9h-What-Artificial_Intelligence_and_Machine_Learning_can_do_and_what_not.pdf",
+      "new_filename": "Course_RapidMiner_What_AI_and_Machine_Learning_Can_Do_and_What_Unknown.pdf",
+      "category": "Course",
+      "organization": "RapidMiner",
+      "title": "What AI and Machine Learning Can Do and What Not",
+      "year": "Unknown",
+      "date_raw": "",
+      "notes": "3-page educational reading material on AI/ML decision automation. No issuing organization or date shown."
+    },
+    {
+      "original_path": "certificates/AWS Cloud Internship.pdf",
+      "original_filename": "AWS Cloud Internship.pdf",
+      "new_filename": "Internship_AWS_Cloud_Virtual_Internship_2024.pdf",
+      "category": "Internship",
+      "organization": "AWS",
+      "title": "Cloud Virtual Internship",
+      "year": "2024",
+      "date_raw": "July - September 2024",
+      "notes": "10-week virtual internship by AICTE - EduSkills with AWS Academy. Grade: P. Certificate ID: 0bd618c01d9afd16b6a0c5f9267616f1."
+    },
+    {
+      "original_path": "certificates/AWS_Academy_Graduate___Cloud_Architecting___Training_Badge_Badge20260904-20-5bjb4f.pdf",
+      "original_filename": "AWS_Academy_Graduate___Cloud_Architecting___Training_Badge_Badge20260904-20-5bjb4f.pdf",
+      "new_filename": "Course_AWS_AWS_Academy_Graduate_Cloud_Architecting_2024.pdf",
+      "category": "Course",
+      "organization": "AWS",
+      "title": "AWS Academy Graduate Cloud Architecting",
+      "year": "2024",
+      "date_raw": "09/16/2024",
+      "notes": "60 hours completed. Credly: https://www.credly.com/go/arGhANkB."
+    },
+    {
+      "original_path": "certificates/AWS_Academy_Graduate___Cloud_Foundations___Training_Badge_Badge20260904-20-qfngup.pdf",
+      "original_filename": "AWS_Academy_Graduate___Cloud_Foundations___Training_Badge_Badge20260904-20-qfngup.pdf",
+      "new_filename": "Course_AWS_AWS_Academy_Graduate_Cloud_Foundations_2024.pdf",
+      "category": "Course",
+      "organization": "AWS",
+      "title": "AWS Academy Graduate Cloud Foundations",
+      "year": "2024",
+      "date_raw": "08/22/2024",
+      "notes": "20 hours completed. Credly: https://www.credly.com/go/mBLkNd6g."
+    },
+    {
+      "original_path": "certificates/Achievements - nishantraj-4666 _ Microsoft Learn.pdf",
+      "original_filename": "Achievements - nishantraj-4666 _ Microsoft Learn.pdf",
+      "new_filename": "Course_Microsoft_Introduction_to_AI_Concepts_2026.pdf",
+      "category": "Course",
+      "organization": "Microsoft",
+      "title": "Introduction to AI Concepts",
+      "year": "2026",
+      "date_raw": "June 25, 2026",
+      "notes": "Microsoft Learn completion certificate signed by Satya Narayana Nadella."
+    },
+    {
+      "original_path": "certificates/BEENSD56668.jpg",
+      "original_filename": "BEENSD56668.jpg",
+      "new_filename": "Internship_Bluestock_Fintech_SDE_Internship_Certificate_2025.jpg",
+      "category": "Internship",
+      "organization": "Bluestock_Fintech",
+      "title": "SDE Internship Certificate",
+      "year": "2025",
+      "date_raw": "30/04/2025",
+      "notes": "Duration: 1 Mar 2025 - 30 Apr 2025. Certificate ID: BEENSD56668."
+    },
+    {
+      "original_path": "certificates/Bluestock Offer Letter.pdf",
+      "original_filename": "Bluestock Offer Letter.pdf",
+      "new_filename": "Internship_Bluestock_Fintech_SDE_Intern_Offer_Letter_2025.pdf",
+      "category": "Internship",
+      "organization": "Bluestock_Fintech",
+      "title": "SDE Intern Offer Letter",
+      "year": "2025",
+      "date_raw": "05/02/2025",
+      "notes": "Offer letter for part-time remote SDE Intern (1 Mar 2025 - 30 Apr 2025). ID: BEENSD56668."
+    },
+    {
+      "original_path": "certificates/Certificate Introduction to Machine Learning.pdf",
+      "original_filename": "Certificate Introduction to Machine Learning.pdf",
+      "new_filename": "Course_Infosys_Introduction_to_Machine_Learning_2022.pdf",
+      "category": "Course",
+      "organization": "Infosys",
+      "title": "Introduction to Machine Learning",
+      "year": "2022",
+      "date_raw": "November 18, 2022",
+      "notes": "Infosys Springboard course completion certificate. Verify: https://verify.onwingspan.com."
+    },
+    {
+      "original_path": "certificates/Certificate for Fundamentals of Cybersecurity (EDU-102) Exam.pdf",
+      "original_filename": "Certificate for Fundamentals of Cybersecurity (EDU-102) Exam.pdf",
+      "new_filename": "Course_Zscaler_Fundamentals_of_Cybersecurity_EDU-102_2024.pdf",
+      "category": "Course",
+      "organization": "Zscaler",
+      "title": "Fundamentals of Cybersecurity EDU-102",
+      "year": "2024",
+      "date_raw": "October 28, 2024",
+      "notes": "Valid: Oct 28, 2024 - Oct 28, 2026. Certificate No: yhahxk4m2pu9."
+    },
+    {
+      "original_path": "certificates/Certificate of Nishant Raj.pdf",
+      "original_filename": "Certificate of Nishant Raj.pdf",
+      "new_filename": "Hackathon_IIT_Bombay_i-Hack_CodeForge_Track_Hackathon_2025.pdf",
+      "category": "Hackathon",
+      "organization": "IIT_Bombay",
+      "title": "i-Hack CodeForge Track Hackathon",
+      "year": "2025",
+      "date_raw": "11th-12th December 2025",
+      "notes": "Presented by GitLab, organized by E-Cell, IIT Bombay (21st E-Summit). Participation certificate."
+    },
+    {
+      "original_path": "certificates/Data Engineering Professional Certification.pdf",
+      "original_filename": "Data Engineering Professional Certification.pdf",
+      "new_filename": "Course_RapidMiner_Data_Engineering_Professional_Exam_Printout_Unknown.pdf",
+      "category": "Course",
+      "organization": "RapidMiner",
+      "title": "Data Engineering Professional Exam Printout",
+      "year": "Unknown",
+      "date_raw": "",
+      "notes": "3-page exam question printout from RapidMiner (Altair), Topic: Basic Transformations."
+    },
+    {
+      "original_path": "certificates/Data Science Master Virtual Internship (2).pdf",
+      "original_filename": "Data Science Master Virtual Internship (2).pdf",
+      "new_filename": "Internship_Siemens_Data_Science_Master_Virtual_Internship_2026.pdf",
+      "category": "Internship",
+      "organization": "Siemens",
+      "title": "Data Science Master Virtual Internship",
+      "year": "2026",
+      "date_raw": "April - June 2026",
+      "notes": "8-week virtual internship by AICTE - EduSkills, supported by Siemens. Grade: O. ID: 4c9ab01ba8babed3b30c. Duplicate."
+    },
+    {
+      "original_path": "certificates/Data Science Master Virtual Internship.pdf",
+      "original_filename": "Data Science Master Virtual Internship.pdf",
+      "new_filename": "Internship_Siemens_Data_Science_Master_Virtual_Internship_2026_1.pdf",
+      "category": "Internship",
+      "organization": "Siemens",
+      "title": "Data Science Master Virtual Internship",
+      "year": "2026",
+      "date_raw": "April - June 2026",
+      "notes": "8-week virtual internship by AICTE - EduSkills, supported by Siemens. Grade: O. ID: 4c9ab01ba8babed3b30c."
+    },
+    {
+      "original_path": "certificates/Forward20260904-20-6fsjx5.pdf",
+      "original_filename": "Forward20260904-20-6fsjx5.pdf",
+      "new_filename": "Course_McKinsey_Forward_Program_Completion_2026.pdf",
+      "category": "Course",
+      "organization": "McKinsey",
+      "title": "Forward Program Completion",
+      "year": "2026",
+      "date_raw": "Jun 25, 2026",
+      "notes": "McKinsey.org Forward online learning program completion badge."
+    },
+    {
+      "original_path": "certificates/Getting_Started_with_Enterprise_grade_AI_Badge20240808-8-lwbz6x.pdf",
+      "original_filename": "Getting_Started_with_Enterprise_grade_AI_Badge20240808-8-lwbz6x.pdf",
+      "new_filename": "Course_IBM_Getting_Started_with_Enterprise-grade_AI_2024.pdf",
+      "category": "Course",
+      "organization": "IBM",
+      "title": "Getting Started with Enterprise-grade AI",
+      "year": "2024",
+      "date_raw": "08 AUG 2024",
+      "notes": "IBM SkillsBuild badge. Credly: https://www.credly.com/go/d2uYsjAB."
+    },
+    {
+      "original_path": "certificates/Google AIML Internship.pdf",
+      "original_filename": "Google AIML Internship.pdf",
+      "new_filename": "Internship_Google_AI-ML_Virtual_Internship_2024.pdf",
+      "category": "Internship",
+      "organization": "Google",
+      "title": "AI-ML Virtual Internship",
+      "year": "2024",
+      "date_raw": "April - June 2024",
+      "notes": "10-week virtual internship by AICTE - EduSkills, supported by Google for Developers. Grade: C. ID: e4d5e5ee109057b273c2aaf7bf643594."
+    },
+    {
+      "original_path": "certificates/IBM DA0101EN Certificate _ Cognitive Class.pdf",
+      "original_filename": "IBM DA0101EN Certificate _ Cognitive Class.pdf",
+      "new_filename": "Course_IBM_Cognitive_Class_Data_Analysis_with_Python_DA0101EN_2025.pdf",
+      "category": "Course",
+      "organization": "IBM_Cognitive_Class",
+      "title": "Data Analysis with Python DA0101EN",
+      "year": "2025",
+      "date_raw": "January 31, 2025",
+      "notes": "Course code: DA0101EN; Credential ID: 9f4dc8db64f645da8f893c16603df596."
+    },
+    {
+      "original_path": "certificates/IBM ML0101EN Certificate _ Cognitive Class.pdf",
+      "original_filename": "IBM ML0101EN Certificate _ Cognitive Class.pdf",
+      "new_filename": "Course_IBM_Cognitive_Class_Machine_Learning_with_Python_ML0101EN_2025.pdf",
+      "category": "Course",
+      "organization": "IBM_Cognitive_Class",
+      "title": "Machine Learning with Python ML0101EN",
+      "year": "2025",
+      "date_raw": "January 31, 2025",
+      "notes": "Course code: ML0101EN; Credential ID: c0d6fe29d0fa4e5982cd153cf49efdc1."
+    },
+    {
+      "original_path": "certificates/IBMDesign20260904-20-6008xr.pdf",
+      "original_filename": "IBMDesign20260904-20-6008xr.pdf",
+      "new_filename": "Course_IBM_Data_Analysis_Using_Python_Badge_2025.pdf",
+      "category": "Course",
+      "organization": "IBM",
+      "title": "Data Analysis Using Python Badge",
+      "year": "2025",
+      "date_raw": "Jan 31, 2025",
+      "notes": "IBM Skills Network Intermediate Badge; Credly ID: 23d61467-47f1-439f-bf86-532d22ca0396."
+    },
+    {
+      "original_path": "certificates/IBMDesign20260904-20-arm249.pdf",
+      "original_filename": "IBMDesign20260904-20-arm249.pdf",
+      "new_filename": "Course_IBM_Machine_Learning_with_Python_Level_1_2025.pdf",
+      "category": "Course",
+      "organization": "IBM",
+      "title": "Machine Learning with Python Level 1",
+      "year": "2025",
+      "date_raw": "Jan 31, 2025",
+      "notes": "IBM Skills Network Foundational Badge; Credly ID: f1a541b8-c2ae-40e9-8d39-748b0f81aeaa."
+    },
+    {
+      "original_path": "certificates/ITEssentialsUpdate20260904-20-bmdyjy.pdf",
+      "original_filename": "ITEssentialsUpdate20260904-20-bmdyjy.pdf",
+      "new_filename": "Course_Cisco_IT_Essentials_2022.pdf",
+      "category": "Course",
+      "organization": "Cisco",
+      "title": "IT Essentials",
+      "year": "2022",
+      "date_raw": "Jan 03, 2022",
+      "notes": "Cisco Networking Academy Certificate of Course Completion."
+    },
+    {
+      "original_path": "certificates/Introduction to generative AI and agents Achievements - nishantraj-4666 _ Microsoft Learn.pdf",
+      "original_filename": "Introduction to generative AI and agents Achievements - nishantraj-4666 _ Microsoft Learn.pdf",
+      "new_filename": "Course_Microsoft_Introduction_to_Generative_AI_and_Agents_2026.pdf",
+      "category": "Course",
+      "organization": "Microsoft",
+      "title": "Introduction to Generative AI and Agents",
+      "year": "2026",
+      "date_raw": "June 25, 2026",
+      "notes": "Microsoft Learn Achievement."
+    },
+    {
+      "original_path": "certificates/Introduction to natural language processing concepts Achievements - nishantraj-4666 _ Microsoft Learn.pdf",
+      "original_filename": "Introduction to natural language processing concepts Achievements - nishantraj-4666 _ Microsoft Learn.pdf",
+      "new_filename": "Course_Microsoft_Introduction_to_NLP_Concepts_2026.pdf",
+      "category": "Course",
+      "organization": "Microsoft",
+      "title": "Introduction to NLP Concepts",
+      "year": "2026",
+      "date_raw": "June 25, 2026",
+      "notes": "Microsoft Learn Achievement."
+    },
+    {
+      "original_path": "certificates/IntrotoIoTUpdate20260904-20-lljkv0.pdf",
+      "original_filename": "IntrotoIoTUpdate20260904-20-lljkv0.pdf",
+      "new_filename": "Course_Cisco_Introduction_to_Internet_of_Things_2021.pdf",
+      "category": "Course",
+      "organization": "Cisco",
+      "title": "Introduction to Internet of Things",
+      "year": "2021",
+      "date_raw": "Aug 10, 2021",
+      "notes": "Cisco Networking Academy Certificate of Course Completion."
+    },
+    {
+      "original_path": "certificates/Journey_to_Cloud__Envisioning_Your_Solution_Badge20240808-7-6tazjh.pdf",
+      "original_filename": "Journey_to_Cloud__Envisioning_Your_Solution_Badge20240808-7-6tazjh.pdf",
+      "new_filename": "Course_IBM_Journey_to_Cloud_Envisioning_Your_Solution_2024.pdf",
+      "category": "Course",
+      "organization": "IBM",
+      "title": "Journey to Cloud Envisioning Your Solution",
+      "year": "2024",
+      "date_raw": "08 AUG 2024",
+      "notes": "IBM SkillsBuild Badge; Credly: https://www.credly.com/go/eoPlPLmv."
+    },
+    {
+      "original_path": "certificates/KDSH_2026_Nishant_Raj.pdf",
+      "original_filename": "KDSH_2026_Nishant_Raj.pdf",
+      "new_filename": "Hackathon_IIT_Kharagpur_Kharagpur_Data_Science_Hackathon_Round_1_2026.pdf",
+      "category": "Hackathon",
+      "organization": "IIT_Kharagpur",
+      "title": "Kharagpur Data Science Hackathon Round 1",
+      "year": "2026",
+      "date_raw": "",
+      "notes": "6th Edition; Kharagpur Data Analytics Group in collaboration with Kshitij 2026."
+    },
+    {
+      "original_path": "certificates/KYP Certificate.pdf",
+      "original_filename": "KYP Certificate.pdf",
+      "new_filename": "Course_BSDM_SCVT_Kushal_Yuva_Program_KYP_2022.pdf",
+      "category": "Course",
+      "organization": "BSDM_SCVT",
+      "title": "Kushal Yuva Program KYP",
+      "year": "2022",
+      "date_raw": "MAY 04, 2022",
+      "notes": "Bihar Skill Development Mission; BS-CIT (74.70%), BS-CLS (81.77%), BS-CSS (87.00%); Verification No: 3060967121092451."
+    },
+    {
+      "original_path": "certificates/My all project.pdf",
+      "original_filename": "My all project.pdf",
+      "new_filename": "Achievement_GitHub_GitHub_Projects_Portfolio_Compilation_2026.pdf",
+      "category": "Achievement",
+      "organization": "GitHub",
+      "title": "GitHub Projects Portfolio Compilation",
+      "year": "2026",
+      "date_raw": "",
+      "notes": "Not a certificate; 16-page PDF compilation of GitHub repositories and READMEs."
+    },
+    {
+      "original_path": "certificates/Nishant .......Internship .pdf",
+      "original_filename": "Nishant .......Internship .pdf",
+      "new_filename": "Internship_ICE_Technology_Lab_Web_Development_HTML_CSS_Internship_2022.pdf",
+      "category": "Internship",
+      "organization": "ICE_Technology_Lab",
+      "title": "Web Development HTML CSS Internship",
+      "year": "2022",
+      "date_raw": "19/04/2022",
+      "notes": "4 Weeks Internship (23/03/2022 to 20/04/2022); Roll No: 06/CSE/2020; Reg No: 1181820006."
+    },
+    {
+      "original_path": "certificates/Nishant Raj Data Visualization Certificate.pdf",
+      "original_filename": "Nishant Raj Data Visualization Certificate.pdf",
+      "new_filename": "Course_Tata_Forage_Data_Visualisation_Business_Insights_2024.pdf",
+      "category": "Course",
+      "organization": "Tata_Forage",
+      "title": "Data Visualisation Business Insights",
+      "year": "2024",
+      "date_raw": "August 12, 2024",
+      "notes": "Virtual job simulation certificate; Enrolment Code: SCEy3j58gHWkRCLEm."
+    },
+    {
+      "original_path": "certificates/Nishant Raj Data_Analyst.pdf",
+      "original_filename": "Nishant Raj Data_Analyst.pdf",
+      "new_filename": "Internship_InnoByte_Services_Data_Analyst_Intern_Offer_Letter_2025.pdf",
+      "category": "Internship",
+      "organization": "InnoByte_Services",
+      "title": "Data Analyst Intern Offer Letter",
+      "year": "2025",
+      "date_raw": "April 27, 2025",
+      "notes": "Signed internship offer letter for May 1 - May 30, 2025; Ref: IS/A1/D7993."
+    },
+    {
+      "original_path": "certificates/Nishant_Raj_Resume (4).pdf",
+      "original_filename": "Nishant_Raj_Resume (4).pdf",
+      "new_filename": "Achievement_Personal_Nishant_Raj_Resume_Copy_2026.pdf",
+      "category": "Achievement",
+      "organization": "Personal",
+      "title": "Nishant Raj Resume Copy",
+      "year": "2026",
+      "date_raw": "",
+      "notes": "Not a certificate; 1-page CV/Resume."
+    },
+    {
+      "original_path": "certificates/Offer_Letter_404575_1384346 (2).pdf",
+      "original_filename": "Offer_Letter_404575_1384346 (2).pdf",
+      "new_filename": "Internship_Siemens_Data_Science_Master_Virtual_Internship_Offer_2026.pdf",
+      "category": "Internship",
+      "organization": "Siemens",
+      "title": "Data Science Master Virtual Internship Offer Letter",
+      "year": "2026",
+      "date_raw": "April - June 2026",
+      "notes": "AICTE - EduSkills 8-Week Virtual Internship Offer Letter; Ref No: C16Y2026M061384346."
+    },
+    {
+      "original_path": "certificates/Offer_Letter_404575_1384346.pdf",
+      "original_filename": "Offer_Letter_404575_1384346.pdf",
+      "new_filename": "Internship_Siemens_Data_Science_Master_Virtual_Internship_Offer_2026_1.pdf",
+      "category": "Internship",
+      "organization": "Siemens",
+      "title": "Data Science Master Virtual Internship Offer Letter",
+      "year": "2026",
+      "date_raw": "April - June 2026",
+      "notes": "Duplicate of Offer_Letter_404575_1384346 (2).pdf; Ref No: C16Y2026M051384346."
+    },
+    {
+      "original_path": "certificates/UC-1999947a-4196-41b7-8e8d-4b8b3dee8521.pdf",
+      "original_filename": "UC-1999947a-4196-41b7-8e8d-4b8b3dee8521.pdf",
+      "new_filename": "Course_Udemy_Project_Development_Using_JAVA_for_Beginners_2026.pdf",
+      "category": "Course",
+      "organization": "Udemy",
+      "title": "Project Development Using JAVA for Beginners",
+      "year": "2026",
+      "date_raw": "Feb 22, 2026",
+      "notes": "45.5 hours; Instructor: Hemanth Kumar Gurrala; ID: UC-1999947a-4196-41b7-8e8d-4b8b3dee8521."
+    },
+    {
+      "original_path": "certificates/UC-3534c847-30dd-42b1-8393-31d598c9fb10.pdf",
+      "original_filename": "UC-3534c847-30dd-42b1-8393-31d598c9fb10.pdf",
+      "new_filename": "Course_Udemy_Data_Structures_Algorithm_DSA_Python_JS_LeetC_2024.pdf",
+      "category": "Course",
+      "organization": "Udemy",
+      "title": "Data Structures Algorithm DSA Python JS LeetCode",
+      "year": "2024",
+      "date_raw": "April 2, 2024",
+      "notes": "40 hours; Instructor: Jackson Kailath; ID: UC-3534c847-30dd-42b1-8393-31d598c9fb10."
+    },
+    {
+      "original_path": "certificates/UC-4941fc77-bda9-42bd-91ea-dbd3b366a247.pdf",
+      "original_filename": "UC-4941fc77-bda9-42bd-91ea-dbd3b366a247.pdf",
+      "new_filename": "Course_Udemy_Android_Apps_Development_in_Hindi_2026.pdf",
+      "category": "Course",
+      "organization": "Udemy",
+      "title": "Android Apps Development in Hindi",
+      "year": "2026",
+      "date_raw": "Jan 1, 2026",
+      "notes": "40 hours; Instructor: Vijay Kumar; ID: UC-4941fc77-bda9-42bd-91ea-dbd3b366a247."
+    },
+    {
+      "original_path": "certificates/UC-59a5e7f1-ffaa-45a0-99b9-86f491a8f50f (1).pdf",
+      "original_filename": "UC-59a5e7f1-ffaa-45a0-99b9-86f491a8f50f (1).pdf",
+      "new_filename": "Course_Udemy_Android_App_Development_MobDevOps_Android_15_2026.pdf",
+      "category": "Course",
+      "organization": "Udemy",
+      "title": "Android App Development MobDevOps Android 15",
+      "year": "2026",
+      "date_raw": "March 11, 2026",
+      "notes": "34.5 hours; Instructor: OCSALY Academy; ID: UC-59a5e7f1-ffaa-45a0-99b9-86f491a8f50f."
+    },
+    {
+      "original_path": "certificates/UC-83a4aa12-06fe-4448-b376-1b3f5d1d54d2.pdf",
+      "original_filename": "UC-83a4aa12-06fe-4448-b376-1b3f5d1d54d2.pdf",
+      "new_filename": "Course_Udemy_Machine_Learning_and_Data_Science_in_Python_2025.pdf",
+      "category": "Course",
+      "organization": "Udemy",
+      "title": "Machine Learning and Data Science in Python",
+      "year": "2025",
+      "date_raw": "March 25, 2025",
+      "notes": "32 hours; Instructors: Laxmi Kant | KGP Talkie; ID: UC-83a4aa12-06fe-4448-b376-1b3f5d1d54d2."
+    },
+    {
+      "original_path": "certificates/UC-8cc63232-c953-4838-b953-e0fea8576191.pdf",
+      "original_filename": "UC-8cc63232-c953-4838-b953-e0fea8576191.pdf",
+      "new_filename": "Course_Udemy_NEW_GRE_46_Hours_Quant_Prep_2024.pdf",
+      "category": "Course",
+      "organization": "Udemy",
+      "title": "NEW GRE 46 Hours Quant Prep",
+      "year": "2024",
+      "date_raw": "April 10, 2024",
+      "notes": "52.5 hours; Instructor: Jackson Kailath; ID: UC-8cc63232-c953-4838-b953-e0fea8576191."
+    },
+    {
+      "original_path": "certificates/UC-a6d23dbc-5051-4864-a208-ff164b385dde.pdf",
+      "original_filename": "UC-a6d23dbc-5051-4864-a208-ff164b385dde.pdf",
+      "new_filename": "Course_Udemy_Mastering_Python_From_Scratch_2023.pdf",
+      "category": "Course",
+      "organization": "Udemy",
+      "title": "Mastering Python From Scratch",
+      "year": "2023",
+      "date_raw": "Aug 2, 2023",
+      "notes": "22 hours; Instructor: Yasser Abbass; ID: UC-a6d23dbc-5051-4864-a208-ff164b385dde."
+    },
+    {
+      "original_path": "certificates/UC-adc56ac6-670f-406a-b068-93a258209c69.pdf",
+      "original_filename": "UC-adc56ac6-670f-406a-b068-93a258209c69.pdf",
+      "new_filename": "Course_Udemy_Docker_for_Beginners_Hands-On_Practice_2024.pdf",
+      "category": "Course",
+      "organization": "Udemy",
+      "title": "Docker for Beginners Hands-On Practice",
+      "year": "2024",
+      "date_raw": "April 15, 2024",
+      "notes": "12.5 hours; Instructor: Daniel Pinheiro Maia; ID: UC-adc56ac6-670f-406a-b068-93a258209c69."
+    },
+    {
+      "original_path": "certificates/UC-bce3a5b9-70a4-4f8b-9813-f47c657ed9bd.pdf",
+      "original_filename": "UC-bce3a5b9-70a4-4f8b-9813-f47c657ed9bd.pdf",
+      "new_filename": "Course_Udemy_Mastering_C_Language_For_Beginners_2023.pdf",
+      "category": "Course",
+      "organization": "Udemy",
+      "title": "Mastering C++ Language For Beginners",
+      "year": "2023",
+      "date_raw": "Nov 25, 2023",
+      "notes": "2 hours; Instructor: Sara Academy; ID: UC-bce3a5b9-70a4-4f8b-9813-f47c657ed9bd."
+    },
+    {
+      "original_path": "certificates/UC-c4fa9ef7-1743-4281-b006-71340386a6c0.pdf",
+      "original_filename": "UC-c4fa9ef7-1743-4281-b006-71340386a6c0.pdf",
+      "new_filename": "Course_Udemy_Laravel_For_Beginner_to_Advanced_2025.pdf",
+      "category": "Course",
+      "organization": "Udemy",
+      "title": "Laravel For Beginner to Advanced",
+      "year": "2025",
+      "date_raw": "March 26, 2025",
+      "notes": "29 hours; Instructor: Web Solution US; ID: UC-c4fa9ef7-1743-4281-b006-71340386a6c0."
+    },
+    {
+      "original_path": "certificates/UC-f36d0305-59e9-4850-993f-b6501dde38ff.pdf",
+      "original_filename": "UC-f36d0305-59e9-4850-993f-b6501dde38ff.pdf",
+      "new_filename": "Course_Udemy_Complete_Python_Bootcamp_Zero_to_Expert_2025.pdf",
+      "category": "Course",
+      "organization": "Udemy",
+      "title": "Complete Python Bootcamp Zero to Expert",
+      "year": "2025",
+      "date_raw": "April 13, 2025",
+      "notes": "16 hours; Instructor: Sara Academy; ID: UC-f36d0305-59e9-4850-993f-b6501dde38ff."
+    },
+    {
+      "original_path": "certificates/WebDevelopment Internship (1).jpg",
+      "original_filename": "WebDevelopment Internship (1).jpg",
+      "new_filename": "Course_ICE_Technology_Lab_Web_Development_HTML_CSS_2022.jpg",
+      "category": "Course",
+      "organization": "ICE_Technology_Lab",
+      "title": "Web Development HTML CSS",
+      "year": "2022",
+      "date_raw": "22/04/2022",
+      "notes": "4 weeks certification course; Grade: A; Student ID: ICEIN25602360."
+    },
+    {
+      "original_path": "certificates/ZIDIO Offer Letter.pdf",
+      "original_filename": "ZIDIO Offer Letter.pdf",
+      "new_filename": "Internship_Zidio_Development_Data_Science_and_Analytics_Intern_Offer_Lette_2025.pdf",
+      "category": "Internship",
+      "organization": "Zidio_Development",
+      "title": "Data Science and Analytics Intern Offer Letter",
+      "year": "2025",
+      "date_raw": "09/06/2025",
+      "notes": "3 Months (15-06-2025 to 15-09-2025); Employee ID: zidKpG1veR."
+    },
+    {
+      "original_path": "certificates/ZScalar internship Certificate NISHANT  Raj 475936.pdf",
+      "original_filename": "ZScalar internship Certificate NISHANT  Raj 475936.pdf",
+      "new_filename": "Internship_Zscaler_Zero_Trust_Cloud_Security_Virtual_Internship_2024.pdf",
+      "category": "Internship",
+      "organization": "Zscaler",
+      "title": "Zero Trust Cloud Security Virtual Internship",
+      "year": "2024",
+      "date_raw": "Oct - Dec 2024",
+      "notes": "10 weeks virtual internship by AICTE - EduSkills supported by Zscaler; Grade: B; ID: 73b516843da7359ff311064a41b6742d."
+    },
+    {
+      "original_path": "certificates/Zscaler Cybersecurity Fundamentals Associate.pdf",
+      "original_filename": "Zscaler Cybersecurity Fundamentals Associate.pdf",
+      "new_filename": "Course_Zscaler_Cybersecurity_Fundamentals_Associate_EDU-102_2024.pdf",
+      "category": "Course",
+      "organization": "Zscaler",
+      "title": "Cybersecurity Fundamentals Associate EDU-102",
+      "year": "2024",
+      "date_raw": "October 28, 2024",
+      "notes": "Valid: Oct 28, 2024 - Oct 28, 2026; Certificate No: yhahxk4m2pu9."
+    },
+    {
+      "original_path": "certificates/Zscaler Zero Trust Associate (ZTCA) Certification.pdf",
+      "original_filename": "Zscaler Zero Trust Associate (ZTCA) Certification.pdf",
+      "new_filename": "Achievement_Zscaler_Zscaler_Zero_Trust_Associate_ZTCA_Certificati_2025.pdf",
+      "category": "Achievement",
+      "organization": "Zscaler",
+      "title": "Zscaler Zero Trust Associate ZTCA Certification",
+      "year": "2025",
+      "date_raw": "May 2, 2025",
+      "notes": "Valid: May 2, 2025 - May 2, 2028; CPE Credits: 6; Certificate No: eb5jbqg8cojx."
+    },
+    {
+      "original_path": "certificates/claude-academy-badge-claude-code-101.pdf",
+      "original_filename": "claude-academy-badge-claude-code-101.pdf",
+      "new_filename": "Course_Claude_Academy_Claude_Code_101_2026.pdf",
+      "category": "Course",
+      "organization": "Claude_Academy",
+      "title": "Claude Code 101",
+      "year": "2026",
+      "date_raw": "OCTOBER 10, 2026",
+      "notes": "Course Completion Badge; Verify: https://academy.claude.com/verify/ba79b914495ce64876cc7c1c30fef9b5."
+    },
+    {
+      "original_path": "certificates/claude-academy-badge-claude-code-in-action.pdf",
+      "original_filename": "claude-academy-badge-claude-code-in-action.pdf",
+      "new_filename": "Course_Claude_Academy_Claude_Code_in_Action_2026.pdf",
+      "category": "Course",
+      "organization": "Claude_Academy",
+      "title": "Claude Code in Action",
+      "year": "2026",
+      "date_raw": "OCTOBER 10, 2026",
+      "notes": "Course Completion Badge; Verify: https://academy.claude.com/verify/f41005b19d02f5162acd222a61f6d4b1."
+    },
+    {
+      "original_path": "certificates/claude-academy-badge-claude-platform-101.pdf",
+      "original_filename": "claude-academy-badge-claude-platform-101.pdf",
+      "new_filename": "Course_Claude_Academy_Claude_Platform_101_2026.pdf",
+      "category": "Course",
+      "organization": "Claude_Academy",
+      "title": "Claude Platform 101",
+      "year": "2026",
+      "date_raw": "OCTOBER 10, 2026",
+      "notes": "Course Completion Badge; Verify: https://academy.claude.com/verify/8eb812b7d09506448ce8b657a1f0f645."
+    },
+    {
+      "original_path": "certificates/claude-academy-badge-introduction-to-model-context-protocol.pdf",
+      "original_filename": "claude-academy-badge-introduction-to-model-context-protocol.pdf",
+      "new_filename": "Course_Claude_Academy_Introduction_to_Model_Context_Protocol_2026.pdf",
+      "category": "Course",
+      "organization": "Claude_Academy",
+      "title": "Introduction to Model Context Protocol",
+      "year": "2026",
+      "date_raw": "OCTOBER 10, 2026",
+      "notes": "Course Completion Badge; Verify: https://academy.claude.com/verify/56cb3cfd76f90d3fdb98b50b98783fbe."
+    },
+    {
+      "original_path": "certificates/java Programming Internship (1).jpg",
+      "original_filename": "java Programming Internship (1).jpg",
+      "new_filename": "Internship_ICE_Technology_Lab_Java_Programming_Internship_2023.jpg",
+      "category": "Internship",
+      "organization": "ICE_Technology_Lab",
+      "title": "Java Programming Internship",
+      "year": "2023",
+      "date_raw": "29/01/2023",
+      "notes": "6 Week Certification course & Full-time Intern; Grade: A; Student ID: ICEIN28422642."
+    },
+    {
+      "original_path": "certificates/jd5jo3gdbt3r-What_is_Data_Science-RapidMiner.pdf",
+      "original_filename": "jd5jo3gdbt3r-What_is_Data_Science-RapidMiner.pdf",
+      "new_filename": "Course_RapidMiner_What_is_Data_Science_Handout_Unknown.pdf",
+      "category": "Course",
+      "organization": "RapidMiner",
+      "title": "What is Data Science Handout",
+      "year": "Unknown",
+      "date_raw": "",
+      "notes": "2-page course reading handout defining Data Science, not a completion certificate."
+    },
+    {
+      "original_path": "certificates/nishant-raj-57f17ff5-9d5b-4ccd-865e-26b642f27c5a-certificate (1).pdf",
+      "original_filename": "nishant-raj-57f17ff5-9d5b-4ccd-865e-26b642f27c5a-certificate (1).pdf",
+      "new_filename": "Achievement_Altair_RapidMiner_Machine_Learning_Professional_Certification_Unknown.pdf",
+      "category": "Achievement",
+      "organization": "Altair_RapidMiner",
+      "title": "Machine Learning Professional Certification",
+      "year": "Unknown",
+      "date_raw": "",
+      "notes": "Passed examination; Topics: Classification, Regression, Validation, Clustering, Association Rules."
+    },
+    {
+      "original_path": "certificates/nishant-raj-7c4cc76a-0719-4bfa-bbf0-9adcde14ef28-certificate (1).pdf",
+      "original_filename": "nishant-raj-7c4cc76a-0719-4bfa-bbf0-9adcde14ef28-certificate (1).pdf",
+      "new_filename": "Achievement_Altair_RapidMiner_Data_Engineering_Professional_Certification_Unknown.pdf",
+      "category": "Achievement",
+      "organization": "Altair_RapidMiner",
+      "title": "Data Engineering Professional Certification",
+      "year": "Unknown",
+      "date_raw": "",
+      "notes": "Passed examination; Topics: Data Access, Transformations, Pivot Tables, Text Processing."
+    },
+    {
+      "original_path": "certificates/nishant-raj-7c4cc76a-0719-4bfa-bbf0-9adcde14ef28-certificate.pdf",
+      "original_filename": "nishant-raj-7c4cc76a-0719-4bfa-bbf0-9adcde14ef28-certificate.pdf",
+      "new_filename": "Achievement_Altair_RapidMiner_Data_Engineering_Professional_Certification_Unknown_1.pdf",
+      "category": "Achievement",
+      "organization": "Altair_RapidMiner",
+      "title": "Data Engineering Professional Certification",
+      "year": "Unknown",
+      "date_raw": "",
+      "notes": "Duplicate of nishant-raj-7c4cc76a-0719-4bfa-bbf0-9adcde14ef28-certificate (1).pdf."
+    },
+    {
+      "original_path": "certificates/nishant-raj-e0c3fc33-fae8-449e-8c0a-db4537a0edef-certificate (1).pdf",
+      "original_filename": "nishant-raj-e0c3fc33-fae8-449e-8c0a-db4537a0edef-certificate (1).pdf",
+      "new_filename": "Achievement_Altair_RapidMiner_Applications_and_Use_Cases_Professional_Certi_Unknown.pdf",
+      "category": "Achievement",
+      "organization": "Altair_RapidMiner",
+      "title": "Applications and Use Cases Professional Certification",
+      "year": "Unknown",
+      "date_raw": "",
+      "notes": "Passed examination; Topics: ML, CRISP-DM, Visualization."
+    },
+    {
+      "original_path": "certificates/nishant-raj-e0c3fc33-fae8-449e-8c0a-db4537a0edef-certificate.pdf",
+      "original_filename": "nishant-raj-e0c3fc33-fae8-449e-8c0a-db4537a0edef-certificate.pdf",
+      "new_filename": "Achievement_Altair_RapidMiner_Applications_and_Use_Cases_Professional_Certi_Unknown_1.pdf",
+      "category": "Achievement",
+      "organization": "Altair_RapidMiner",
+      "title": "Applications and Use Cases Professional Certification",
+      "year": "Unknown",
+      "date_raw": "",
+      "notes": "Duplicate of (1).pdf; Professional certification exam passed."
+    },
+    {
+      "original_path": "certificates/o6gw1mun7h8n-advanced-analytics-introduction-16.pdf",
+      "original_filename": "o6gw1mun7h8n-advanced-analytics-introduction-16.pdf",
+      "new_filename": "Course_RapidMiner_Introduction_to_Advanced_Analytics_Unknown.pdf",
+      "category": "Course",
+      "organization": "RapidMiner",
+      "title": "Introduction to Advanced Analytics",
+      "year": "Unknown",
+      "date_raw": "",
+      "notes": "Whitepaper / reading material, not a certificate."
+    },
+    {
+      "original_path": "certificates/qatjbdgh11a4-correct-validation-wp-final-v.pdf",
+      "original_filename": "qatjbdgh11a4-correct-validation-wp-final-v.pdf",
+      "new_filename": "Course_RapidMiner_Correctly_Validate_Machine_Learning_Models_2018.pdf",
+      "category": "Course",
+      "organization": "RapidMiner",
+      "title": "Correctly Validate Machine Learning Models",
+      "year": "2018",
+      "date_raw": "2018",
+      "notes": "Whitepaper / reading material, not a certificate; copyright 2018."
+    },
+    {
+      "original_path": "certificates/rp0bnbko9b95-What_is_Artificial_Intelligence_Machine_Learning_and_Deep-Learning.pdf",
+      "original_filename": "rp0bnbko9b95-What_is_Artificial_Intelligence_Machine_Learning_and_Deep-Learning.pdf",
+      "new_filename": "Course_RapidMiner_What_is_AI_ML_and_Deep_Learning_Unknown.pdf",
+      "category": "Course",
+      "organization": "RapidMiner",
+      "title": "What is AI ML and Deep Learning",
+      "year": "Unknown",
+      "date_raw": "",
+      "notes": "Article / reading material, not a certificate."
+    },
+    {
+      "original_path": "certificates/t6vfr1clubtn-Doc_Ingo_what_model_should_I_use-RapidMiner.pdf",
+      "original_filename": "t6vfr1clubtn-Doc_Ingo_what_model_should_I_use-RapidMiner.pdf",
+      "new_filename": "Course_RapidMiner_What_Model_Should_I_Use_Unknown.pdf",
+      "category": "Course",
+      "organization": "RapidMiner",
+      "title": "What Model Should I Use",
+      "year": "Unknown",
+      "date_raw": "",
+      "notes": "Article / reading material by Ingo, not a certificate."
+    },
+    {
+      "original_path": "certificates/cccc/AIML Internship Certificate Nishant  Raj 202826.pdf",
+      "original_filename": "AIML Internship Certificate Nishant  Raj 202826.pdf",
+      "new_filename": "Internship_Google_AI-ML_Virtual_Internship_2024_1.pdf",
+      "category": "Internship",
+      "organization": "Google",
+      "title": "AI-ML Virtual Internship",
+      "year": "2024",
+      "date_raw": "April - June 2024",
+      "notes": "10 weeks; Grade C; Certificate ID: e4d5e5ee109057b273c2aaf7bf643594."
+    },
+    {
+      "original_path": "certificates/cccc/AWS Cloud GradeCard.pdf",
+      "original_filename": "AWS Cloud GradeCard.pdf",
+      "new_filename": "Course_AWS_AWS_Cloud_Foundations_Grade_Card_2024.pdf",
+      "category": "Course",
+      "organization": "AWS",
+      "title": "AWS Cloud Foundations Grade Card",
+      "year": "2024",
+      "date_raw": "Aug 15 - Aug 22",
+      "notes": "Grade report for AWS Academy Cloud Foundations; Total 96.71% (1837.50/1900.00)."
+    },
+    {
+      "original_path": "certificates/cccc/Nishant  Raj 700376.jpg",
+      "original_filename": "Nishant  Raj 700376.jpg",
+      "new_filename": "Internship_Google_AI-ML_Virtual_Internship_2024.jpg",
+      "category": "Internship",
+      "organization": "Google",
+      "title": "AI-ML Virtual Internship",
+      "year": "2024",
+      "date_raw": "April - June 2024",
+      "notes": "10 weeks; Grade C; Certificate ID: e4d5e5ee109057b273c2aaf7bf643594 (JPG duplicate)."
+    },
+    {
+      "original_path": "certificates/cccc/Nishant  Raj 700376.pdf",
+      "original_filename": "Nishant  Raj 700376.pdf",
+      "new_filename": "Internship_Google_AI-ML_Virtual_Internship_2024_2.pdf",
+      "category": "Internship",
+      "organization": "Google",
+      "title": "AI-ML Virtual Internship",
+      "year": "2024",
+      "date_raw": "April - June 2024",
+      "notes": "10 weeks; Grade C; Certificate ID: e4d5e5ee109057b273c2aaf7bf643594 (PDF duplicate)."
+    },
+    {
+      "original_path": "certificates/cccc/Nishant  Raj 832514_page-0001.jpg",
+      "original_filename": "Nishant  Raj 832514_page-0001.jpg",
+      "new_filename": "Internship_AWS_Cloud_Virtual_Internship_2024.jpg",
+      "category": "Internship",
+      "organization": "AWS",
+      "title": "Cloud Virtual Internship",
+      "year": "2024",
+      "date_raw": "July - September 2024",
+      "notes": "10 weeks; Grade P; Certificate ID: 0bd618c01d9afd16b6a0c5f9267616f1 (JPG)."
+    },
+    {
+      "original_path": "certificates/cccc/Nishant  Raj yttyty0001.jpg",
+      "original_filename": "Nishant  Raj yttyty0001.jpg",
+      "new_filename": "Internship_AWS_Cloud_Virtual_Internship_2024_1.jpg",
+      "category": "Internship",
+      "organization": "AWS",
+      "title": "Cloud Virtual Internship",
+      "year": "2024",
+      "date_raw": "July - September 2024",
+      "notes": "10 weeks; Grade badge blank; Certificate ID: 0bd618c01d9afd16b6a0c5f9267616f1."
+    },
+    {
+      "original_path": "certificates/cccc/Picsart_24-10-08_10-25-14-740.jpg",
+      "original_filename": "Picsart_24-10-08_10-25-14-740.jpg",
+      "new_filename": "Internship_AWS_Cloud_Virtual_Internship_2024_2.jpg",
+      "category": "Internship",
+      "organization": "AWS",
+      "title": "Cloud Virtual Internship",
+      "year": "2024",
+      "date_raw": "July - September 2024",
+      "notes": "10 weeks; Grade O shown (edited image); Certificate ID: 0bd618c01d9afd16b6a0c5f9267616f1."
+    },
+    {
+      "original_path": "certificates/cccc/aws-academy-graduate-aws-academy-cloud-foundations (1).png",
+      "original_filename": "aws-academy-graduate-aws-academy-cloud-foundations (1).png",
+      "new_filename": "Course_AWS_AWS_Academy_Cloud_Foundations_Badge_2024.png",
+      "category": "Course",
+      "organization": "AWS",
+      "title": "AWS Academy Cloud Foundations Badge",
+      "year": "2024",
+      "date_raw": "",
+      "notes": "Digital badge image."
+    },
+    {
+      "original_path": "certificates/cccc/certificate-elements-of-ai (2).png",
+      "original_filename": "certificate-elements-of-ai (2).png",
+      "new_filename": "Course_University_of_Helsinki_Elements_of_AI_2023.png",
+      "category": "Course",
+      "organization": "University_of_Helsinki",
+      "title": "Elements of AI",
+      "year": "2023",
+      "date_raw": "December 11, 2023",
+      "notes": "2 ECTS credits; validation URL: https://certificates.mooc.fi/validate/v948j3afwip."
+    },
+    {
+      "original_path": "certificates/cccc/certificate-elements-of-ai.png",
+      "original_filename": "certificate-elements-of-ai.png",
+      "new_filename": "Course_University_of_Helsinki_Elements_of_AI_2023_1.png",
+      "category": "Course",
+      "organization": "University_of_Helsinki",
+      "title": "Elements of AI",
+      "year": "2023",
+      "date_raw": "December 11, 2023",
+      "notes": "2 ECTS credits; validation URL: https://certificates.mooc.fi/validate/v948j3afwip (duplicate)."
+    },
+    {
+      "original_path": "certificates/cccc/gfyfghfgj.jpg",
+      "original_filename": "gfyfghfgj.jpg",
+      "new_filename": "Internship_AWS_Cloud_Virtual_Internship_2024_3.jpg",
+      "category": "Internship",
+      "organization": "AWS",
+      "title": "Cloud Virtual Internship",
+      "year": "2024",
+      "date_raw": "July - September 2024",
+      "notes": "10 weeks; Grade badge blank; Certificate ID: 0bd618c01d9afd16b6a0c5f9267616f1 (duplicate)."
+    },
+    {
+      "original_path": "certificates/Hackathon/01c8e618-0a1d-4111-8299-0a7965c95cef.pdf",
+      "original_filename": "01c8e618-0a1d-4111-8299-0a7965c95cef.pdf",
+      "new_filename": "Internship_Amaanitvam_Foundation_Full_Stack_Developer_Internship_Round_1_Unknown.pdf",
+      "category": "Internship",
+      "organization": "Amaanitvam_Foundation",
+      "title": "Full Stack Developer Internship Round 1",
+      "year": "Unknown",
+      "date_raw": "",
+      "notes": "Certificate of Participation (Round 1); Team Nishant Raj."
+    },
+    {
+      "original_path": "certificates/Hackathon/0e48dc3a-1d32-4daa-b797-2be5841312bb (1).pdf",
+      "original_filename": "0e48dc3a-1d32-4daa-b797-2be5841312bb (1).pdf",
+      "new_filename": "Hackathon_IIT_Mandi_Multi_Modal_AI_Hackathon_Unknown.pdf",
+      "category": "Hackathon",
+      "organization": "IIT_Mandi",
+      "title": "Multi Modal AI Hackathon",
+      "year": "Unknown",
+      "date_raw": "",
+      "notes": "Certificate of Participation via Unstop (duplicate)."
+    },
+    {
+      "original_path": "certificates/Hackathon/0e48dc3a-1d32-4daa-b797-2be5841312bb.pdf",
+      "original_filename": "0e48dc3a-1d32-4daa-b797-2be5841312bb.pdf",
+      "new_filename": "Hackathon_IIT_Mandi_Multi_Modal_AI_Hackathon_Unknown_1.pdf",
+      "category": "Hackathon",
+      "organization": "IIT_Mandi",
+      "title": "Multi Modal AI Hackathon",
+      "year": "Unknown",
+      "date_raw": "",
+      "notes": "Certificate of Participation via Unstop."
+    },
+    {
+      "original_path": "certificates/Hackathon/13184760-45a2-472e-90cc-5fecc4eda6ab (1).pdf",
+      "original_filename": "13184760-45a2-472e-90cc-5fecc4eda6ab (1).pdf",
+      "new_filename": "Competition_BIT_Mesra_Patna_CosmoComet_Competitive_Programming_Unknown.pdf",
+      "category": "Competition",
+      "organization": "BIT_Mesra_Patna",
+      "title": "CosmoComet Competitive Programming",
+      "year": "Unknown",
+      "date_raw": "",
+      "notes": "Certificate of Participation via Unstop."
+    },
+    {
+      "original_path": "certificates/Hackathon/1aab564b-03e9-4e66-9970-d1d4879f3167.pdf",
+      "original_filename": "1aab564b-03e9-4e66-9970-d1d4879f3167.pdf",
+      "new_filename": "Hackathon_IIT_Madras_MOSIP_Decode_Hackathon_Shaastra_2026.pdf",
+      "category": "Hackathon",
+      "organization": "IIT_Madras",
+      "title": "MOSIP Decode Hackathon Shaastra",
+      "year": "2026",
+      "date_raw": "2026",
+      "notes": "Digital Governance Summit 2026 (Shaastra 2026) via Unstop."
+    },
+    {
+      "original_path": "certificates/Hackathon/1ca3f32d-14ff-4018-a651-6c3a7e968c87.pdf",
+      "original_filename": "1ca3f32d-14ff-4018-a651-6c3a7e968c87.pdf",
+      "new_filename": "Hackathon_IIT_Dharwad_Aurora_2.0_Parsec_6.0_Unknown.pdf",
+      "category": "Hackathon",
+      "organization": "IIT_Dharwad",
+      "title": "Aurora 2.0 Parsec 6.0",
+      "year": "Unknown",
+      "date_raw": "",
+      "notes": "Aurora 2.0 - Beyond The Horizon (Parsec 6.0) via Unstop; Team anuhya_gavini."
+    },
+    {
+      "original_path": "certificates/Hackathon/1e326915-a967-4a5e-9ef6-e29f1f83206d.pdf",
+      "original_filename": "1e326915-a967-4a5e-9ef6-e29f1f83206d.pdf",
+      "new_filename": "Hackathon_EY_EY_Techathon_6.0_Round_1_Unknown.pdf",
+      "category": "Hackathon",
+      "organization": "EY",
+      "title": "EY Techathon 6.0 Round 1",
+      "year": "Unknown",
+      "date_raw": "",
+      "notes": "Executive Summary Submission via Unstop."
+    },
+    {
+      "original_path": "certificates/Hackathon/1f7aaa27-b2b9-4a11-8e21-b827b7447ac5.pdf",
+      "original_filename": "1f7aaa27-b2b9-4a11-8e21-b827b7447ac5.pdf",
+      "new_filename": "Hackathon_DTU_Execute_5.0_E-Summit_2026.pdf",
+      "category": "Hackathon",
+      "organization": "DTU",
+      "title": "Execute 5.0 E-Summit",
+      "year": "2026",
+      "date_raw": "",
+      "notes": "Issued via Unstop (E-Cell DTU)."
+    },
+    {
+      "original_path": "certificates/Hackathon/23750971-e7f6-4d26-81a9-8bb877c18714.pdf",
+      "original_filename": "23750971-e7f6-4d26-81a9-8bb877c18714.pdf",
+      "new_filename": "Competition_Tata_Group_Tata_Imagination_Challenge_Quiz_2025.pdf",
+      "category": "Competition",
+      "organization": "Tata_Group",
+      "title": "Tata Imagination Challenge Quiz",
+      "year": "2025",
+      "date_raw": "",
+      "notes": "Issued via Unstop."
+    },
+    {
+      "original_path": "certificates/Hackathon/2c347ab9-788c-4611-ba14-4358d01f0e2c.pdf",
+      "original_filename": "2c347ab9-788c-4611-ba14-4358d01f0e2c.pdf",
+      "new_filename": "Competition_GMEC_Ajmer_Throne_of_Code_The_Connect_2025.pdf",
+      "category": "Competition",
+      "organization": "GMEC_Ajmer",
+      "title": "Throne of Code The Connect",
+      "year": "2025",
+      "date_raw": "",
+      "notes": "Government Mahila Engineering College Ajmer via Unstop."
+    },
+    {
+      "original_path": "certificates/Hackathon/2c69efdc-5b65-4d22-946f-4885afe61019 (1).pdf",
+      "original_filename": "2c69efdc-5b65-4d22-946f-4885afe61019 (1).pdf",
+      "new_filename": "Hackathon_IIT_Guwahati_Ethos_Hackathons_2025.pdf",
+      "category": "Hackathon",
+      "organization": "IIT_Guwahati",
+      "title": "Ethos Hackathons",
+      "year": "2025",
+      "date_raw": "",
+      "notes": "Issued via Unstop."
+    },
+    {
+      "original_path": "certificates/Hackathon/2e74f6e9-ea19-47d0-8dea-6678482106e3 (2).pdf",
+      "original_filename": "2e74f6e9-ea19-47d0-8dea-6678482106e3 (2).pdf",
+      "new_filename": "Competition_Devantra_CodeUnia_CodeRush_9.0_Weekly_Coding_Contest_Unknown.pdf",
+      "category": "Competition",
+      "organization": "Devantra_CodeUnia",
+      "title": "CodeRush 9.0 Weekly Coding Contest",
+      "year": "Unknown",
+      "date_raw": "",
+      "notes": "Issued via Unstop."
+    },
+    {
+      "original_path": "certificates/Hackathon/2e87916c-6474-4997-bad2-5ae6731436d7.pdf",
+      "original_filename": "2e87916c-6474-4997-bad2-5ae6731436d7.pdf",
+      "new_filename": "Hackathon_IIM_Shillong_DRISHTI-NE_Hackathon_2025.pdf",
+      "category": "Hackathon",
+      "organization": "IIM_Shillong",
+      "title": "DRISHTI-NE Hackathon",
+      "year": "2025",
+      "date_raw": "",
+      "notes": "Unstop Holiday Fest 2025."
+    },
+    {
+      "original_path": "certificates/Hackathon/3012faf7-4fe3-4719-a947-e4ff6bc14d8b.pdf",
+      "original_filename": "3012faf7-4fe3-4719-a947-e4ff6bc14d8b.pdf",
+      "new_filename": "Competition_Tata_Group_TATA_Crucible_Campus_Quiz_2025.pdf",
+      "category": "Competition",
+      "organization": "Tata_Group",
+      "title": "TATA Crucible Campus Quiz",
+      "year": "2025",
+      "date_raw": "",
+      "notes": "Issued via Unstop."
+    },
+    {
+      "original_path": "certificates/Hackathon/3579164b-a5e9-442e-a321-bd2515863039.pdf",
+      "original_filename": "3579164b-a5e9-442e-a321-bd2515863039.pdf",
+      "new_filename": "Hackathon_Dehradun_Cyber_Police_Devbhoomi_Cyber_Hackathon_3.0_Unknown.pdf",
+      "category": "Hackathon",
+      "organization": "Dehradun_Cyber_Police",
+      "title": "Devbhoomi Cyber Hackathon 3.0",
+      "year": "Unknown",
+      "date_raw": "",
+      "notes": "Cyber Crime Police Station Dehradun via Unstop."
+    },
+    {
+      "original_path": "certificates/Hackathon/35e419b3-c986-4f59-b9bc-77d523c3beb7.pdf",
+      "original_filename": "35e419b3-c986-4f59-b9bc-77d523c3beb7.pdf",
+      "new_filename": "Competition_IIIT_Nagpur_Robowars_TantraFiesta_2025.pdf",
+      "category": "Competition",
+      "organization": "IIIT_Nagpur",
+      "title": "Robowars TantraFiesta",
+      "year": "2025",
+      "date_raw": "",
+      "notes": "Team: WebeX via Unstop."
+    },
+    {
+      "original_path": "certificates/Hackathon/3733d3b8-b8aa-432e-ae59-2992dbdbc12e (1).pdf",
+      "original_filename": "3733d3b8-b8aa-432e-ae59-2992dbdbc12e (1).pdf",
+      "new_filename": "Course_BIT_Mesra_Patna_Beyond_the_Pitch_Live_Founder_Talk_Unknown.pdf",
+      "category": "Course",
+      "organization": "BIT_Mesra_Patna",
+      "title": "Beyond the Pitch Live Founder Talk",
+      "year": "Unknown",
+      "date_raw": "",
+      "notes": "Live Founder Talk / Session via Unstop."
+    },
+    {
+      "original_path": "certificates/Hackathon/374db31a-8fa8-4874-ad93-76e1c7ec3017.pdf",
+      "original_filename": "374db31a-8fa8-4874-ad93-76e1c7ec3017.pdf",
+      "new_filename": "Hackathon_Adani_University_Odoo_x_Adani_University_Hackathon_2026.pdf",
+      "category": "Hackathon",
+      "organization": "Adani_University",
+      "title": "Odoo x Adani University Hackathon",
+      "year": "2026",
+      "date_raw": "",
+      "notes": "Issued via Unstop."
+    },
+    {
+      "original_path": "certificates/Hackathon/3cad963d-aa21-4465-9b01-469c7e1fad62.pdf",
+      "original_filename": "3cad963d-aa21-4465-9b01-469c7e1fad62.pdf",
+      "new_filename": "Hackathon_VPPCOE_Mumbai_Hack_The_Flame_2025.pdf",
+      "category": "Hackathon",
+      "organization": "VPPCOE_Mumbai",
+      "title": "Hack The Flame",
+      "year": "2025",
+      "date_raw": "",
+      "notes": "Issued via Unstop (Ignite Room)."
+    },
+    {
+      "original_path": "certificates/Hackathon/5ee6ef45-5481-44ad-8ead-eead0aea67e6 (1).pdf",
+      "original_filename": "5ee6ef45-5481-44ad-8ead-eead0aea67e6 (1).pdf",
+      "new_filename": "Hackathon_LPU_Tatvas_HackWave_1.0_Unknown.pdf",
+      "category": "Hackathon",
+      "organization": "LPU",
+      "title": "Tatvas HackWave 1.0",
+      "year": "Unknown",
+      "date_raw": "",
+      "notes": "Lovely Professional University via Unstop."
+    },
+    {
+      "original_path": "certificates/Hackathon/67ad41e0-601a-4c26-a854-791c0320a70d.pdf",
+      "original_filename": "67ad41e0-601a-4c26-a854-791c0320a70d.pdf",
+      "new_filename": "Hackathon_MITS_Gwalior_HackOrbit_National_Hackathon_2025.pdf",
+      "category": "Hackathon",
+      "organization": "MITS_Gwalior",
+      "title": "HackOrbit National Hackathon",
+      "year": "2025",
+      "date_raw": "",
+      "notes": "Team: nishantraj6581 via Unstop."
+    },
+    {
+      "original_path": "certificates/Hackathon/6afc5953-0d61-4da7-be74-272ee83d3a99.pdf",
+      "original_filename": "6afc5953-0d61-4da7-be74-272ee83d3a99.pdf",
+      "new_filename": "Competition_NationBuilding_NationBuilding_Case_Study_Online_Quiz_2026.pdf",
+      "category": "Competition",
+      "organization": "NationBuilding",
+      "title": "NationBuilding Case Study Online Quiz",
+      "year": "2026",
+      "date_raw": "",
+      "notes": "Issued via Unstop."
+    },
+    {
+      "original_path": "certificates/Hackathon/6cbd78a6-c3c4-46fa-8329-f96c51d4c909.pdf",
+      "original_filename": "6cbd78a6-c3c4-46fa-8329-f96c51d4c909.pdf",
+      "new_filename": "Hackathon_NSUT_Delhi_Hack4Delhi_Unstop_Holiday_Fest_2025.pdf",
+      "category": "Hackathon",
+      "organization": "NSUT_Delhi",
+      "title": "Hack4Delhi Unstop Holiday Fest",
+      "year": "2025",
+      "date_raw": "",
+      "notes": "Issued via Unstop."
+    },
+    {
+      "original_path": "certificates/Hackathon/795c5639-9c4c-4dd6-978e-a017576e177d.pdf",
+      "original_filename": "795c5639-9c4c-4dd6-978e-a017576e177d.pdf",
+      "new_filename": "Hackathon_IIM_Indore_Hackwise_Hackathon_IRIS_2026.pdf",
+      "category": "Hackathon",
+      "organization": "IIM_Indore",
+      "title": "Hackwise Hackathon IRIS",
+      "year": "2026",
+      "date_raw": "",
+      "notes": "Issued via Unstop."
+    },
+    {
+      "original_path": "certificates/Hackathon/79a91a79-6ab5-4757-9743-06a115125015.pdf",
+      "original_filename": "79a91a79-6ab5-4757-9743-06a115125015.pdf",
+      "new_filename": "Hackathon_TechDome_Arkham_Knights_Hackathon_Pitching_Round_2026.pdf",
+      "category": "Hackathon",
+      "organization": "TechDome",
+      "title": "Arkham Knights Hackathon Pitching Round",
+      "year": "2026",
+      "date_raw": "",
+      "notes": "Team: CipherCore."
+    },
+    {
+      "original_path": "certificates/Hackathon/7e0abef2-105c-425c-8852-248f7655b592.pdf",
+      "original_filename": "7e0abef2-105c-425c-8852-248f7655b592.pdf",
+      "new_filename": "Hackathon_IIT_BHU_Haxplore_CodeFest_2026.pdf",
+      "category": "Hackathon",
+      "organization": "IIT_BHU",
+      "title": "Haxplore CodeFest",
+      "year": "2026",
+      "date_raw": "",
+      "notes": "Issued via Unstop."
+    },
+    {
+      "original_path": "certificates/Hackathon/81117bac-e397-45ac-9487-f57f20ad6b52.pdf",
+      "original_filename": "81117bac-e397-45ac-9487-f57f20ad6b52.pdf",
+      "new_filename": "Course_Buildon_IND_Microsoft_Learn_Student_Ambassador_Workshop_Unknown.pdf",
+      "category": "Course",
+      "organization": "Buildon_IND",
+      "title": "Microsoft Learn Student Ambassador Workshop",
+      "year": "Unknown",
+      "date_raw": "",
+      "notes": "Workshop attendance via Unstop."
+    },
+    {
+      "original_path": "certificates/Hackathon/8158ec1e-dbd4-4a9f-82d6-084d1ab5d739.pdf",
+      "original_filename": "8158ec1e-dbd4-4a9f-82d6-084d1ab5d739.pdf",
+      "new_filename": "Competition_HPCL_HP_Power_Lab_2.0_Online_Assessment_Unknown.pdf",
+      "category": "Competition",
+      "organization": "HPCL",
+      "title": "HP Power Lab 2.0 Online Assessment",
+      "year": "Unknown",
+      "date_raw": "",
+      "notes": "Hindustan Petroleum Corporation Ltd. via Unstop."
+    },
+    {
+      "original_path": "certificates/Hackathon/8493402f-9317-494d-a802-fb96e12d4b94.pdf",
+      "original_filename": "8493402f-9317-494d-a802-fb96e12d4b94.pdf",
+      "new_filename": "Competition_Unstop_Mock_Tests_and_Interviews_Launchpad_Unknown.pdf",
+      "category": "Competition",
+      "organization": "Unstop",
+      "title": "Mock Tests and Interviews Launchpad",
+      "year": "Unknown",
+      "date_raw": "",
+      "notes": "Issued via Unstop."
+    },
+    {
+      "original_path": "certificates/Hackathon/85a130a2-7b26-4018-9794-7e02cdb3e923.pdf",
+      "original_filename": "85a130a2-7b26-4018-9794-7e02cdb3e923.pdf",
+      "new_filename": "Competition_IISc_Bangalore_Arbitrage_Arena_Pravega_XII_Unknown.pdf",
+      "category": "Competition",
+      "organization": "IISc_Bangalore",
+      "title": "Arbitrage Arena Pravega XII",
+      "year": "Unknown",
+      "date_raw": "",
+      "notes": "Team Peregrinee via Unstop."
+    },
+    {
+      "original_path": "certificates/Hackathon/8f840d5e-dd2b-4ee4-a712-b1e45dc17c5f (1).pdf",
+      "original_filename": "8f840d5e-dd2b-4ee4-a712-b1e45dc17c5f (1).pdf",
+      "new_filename": "Hackathon_NIT_Delhi_Code_Slayer_2k25_2025.pdf",
+      "category": "Hackathon",
+      "organization": "NIT_Delhi",
+      "title": "Code Slayer 2k25",
+      "year": "2025",
+      "date_raw": "",
+      "notes": "Issued via Unstop."
+    },
+    {
+      "original_path": "certificates/Hackathon/90bcb550-2a73-4ab3-8c34-1d0af2725a44.pdf",
+      "original_filename": "90bcb550-2a73-4ab3-8c34-1d0af2725a44.pdf",
+      "new_filename": "Hackathon_IIIT_Nagpur_Web3_Hackathon_TantraFiesta_2025.pdf",
+      "category": "Hackathon",
+      "organization": "IIIT_Nagpur",
+      "title": "Web3 Hackathon TantraFiesta",
+      "year": "2025",
+      "date_raw": "",
+      "notes": "Team WebeX via Unstop."
+    },
+    {
+      "original_path": "certificates/Hackathon/94306cf3-888a-48fd-9d20-8ecd227a2ff3 (1).pdf",
+      "original_filename": "94306cf3-888a-48fd-9d20-8ecd227a2ff3 (1).pdf",
+      "new_filename": "Hackathon_IIM_Nagpur_AI_Agent_Hackathon_Unknown.pdf",
+      "category": "Hackathon",
+      "organization": "IIM_Nagpur",
+      "title": "AI Agent Hackathon",
+      "year": "Unknown",
+      "date_raw": "",
+      "notes": "Issued via Unstop."
+    },
+    {
+      "original_path": "certificates/Hackathon/9751bf97-9de6-4ca8-925e-2a021ebbd0e7.pdf",
+      "original_filename": "9751bf97-9de6-4ca8-925e-2a021ebbd0e7.pdf",
+      "new_filename": "Hackathon_NITK_Surathkal_Revit-athon_Incub8_Unknown.pdf",
+      "category": "Hackathon",
+      "organization": "NITK_Surathkal",
+      "title": "Revit-athon Incub8",
+      "year": "Unknown",
+      "date_raw": "",
+      "notes": "Issued via Unstop."
+    },
+    {
+      "original_path": "certificates/Hackathon/9c17e7a5-eb85-4063-8460-59fe09fdd71b.pdf",
+      "original_filename": "9c17e7a5-eb85-4063-8460-59fe09fdd71b.pdf",
+      "new_filename": "Competition_Newton_School_CodeWars_Tekron_2.0_2026.pdf",
+      "category": "Competition",
+      "organization": "Newton_School",
+      "title": "CodeWars Tekron 2.0",
+      "year": "2026",
+      "date_raw": "",
+      "notes": "Issued via Unstop; event logo indicates 2026."
+    },
+    {
+      "original_path": "certificates/Hackathon/a5f5379a-3be5-4bed-af60-df51b67e9ae2.pdf",
+      "original_filename": "a5f5379a-3be5-4bed-af60-df51b67e9ae2.pdf",
+      "new_filename": "Hackathon_Bloom_Energy_BE_Hackfest_2026_2026.pdf",
+      "category": "Hackathon",
+      "organization": "Bloom_Energy",
+      "title": "BE Hackfest 2026",
+      "year": "2026",
+      "date_raw": "",
+      "notes": "Issued via Unstop (listed affiliation: DTU)."
+    },
+    {
+      "original_path": "certificates/Hackathon/c22f54c9-0c35-43ea-95aa-55faf47e95b8.pdf",
+      "original_filename": "c22f54c9-0c35-43ea-95aa-55faf47e95b8.pdf",
+      "new_filename": "Hackathon_IIT_Madras_National_Road_Safety_Hackathon_2025.pdf",
+      "category": "Hackathon",
+      "organization": "IIT_Madras",
+      "title": "National Road Safety Hackathon",
+      "year": "2025",
+      "date_raw": "",
+      "notes": "Issued via Unstop."
+    },
+    {
+      "original_path": "certificates/Hackathon/c88f4b95-96a3-4b72-b1c7-603620e1f6ee (1).pdf",
+      "original_filename": "c88f4b95-96a3-4b72-b1c7-603620e1f6ee (1).pdf",
+      "new_filename": "Competition_Unstop_Unstop_Talent_Park_2025.pdf",
+      "category": "Competition",
+      "organization": "Unstop",
+      "title": "Unstop Talent Park",
+      "year": "2025",
+      "date_raw": "",
+      "notes": "Signed by Ankit Aggarwal, Founder & CEO, Unstop."
+    },
+    {
+      "original_path": "certificates/Hackathon/c9d77365-515d-48b5-bef2-1187b2466e59.pdf",
+      "original_filename": "c9d77365-515d-48b5-bef2-1187b2466e59.pdf",
+      "new_filename": "Hackathon_Celebal_Technologies_Spark-Wars_4.0_Round_1_Unknown.pdf",
+      "category": "Hackathon",
+      "organization": "Celebal_Technologies",
+      "title": "Spark-Wars 4.0 Round 1",
+      "year": "Unknown",
+      "date_raw": "",
+      "notes": "Get Started with Data via Unstop."
+    },
+    {
+      "original_path": "certificates/Hackathon/d212efc4-bb96-406a-a657-bbeddef3f0ab.pdf",
+      "original_filename": "d212efc4-bb96-406a-a657-bbeddef3f0ab.pdf",
+      "new_filename": "Hackathon_GGSIPU_Delhi_The_Claude_Challenge_Vibeathon_Unknown.pdf",
+      "category": "Hackathon",
+      "organization": "GGSIPU_Delhi",
+      "title": "The Claude Challenge Vibeathon",
+      "year": "Unknown",
+      "date_raw": "",
+      "notes": "Issued via Unstop."
+    },
+    {
+      "original_path": "certificates/Hackathon/dc583964-5e12-46bb-91be-9c882f07e922.pdf",
+      "original_filename": "dc583964-5e12-46bb-91be-9c882f07e922.pdf",
+      "new_filename": "Hackathon_TechDome_Hackathon_Online_Pitching_Round_2026.pdf",
+      "category": "Hackathon",
+      "organization": "TechDome",
+      "title": "Hackathon Online Pitching Round",
+      "year": "2026",
+      "date_raw": "",
+      "notes": "Team CipherCore; badge shows Hackathon 2026."
+    },
+    {
+      "original_path": "certificates/Hackathon/e44a60fb-49b4-4451-a128-65c74d1e14a7.pdf",
+      "original_filename": "e44a60fb-49b4-4451-a128-65c74d1e14a7.pdf",
+      "new_filename": "Competition_EY_EY_Techathon_Round_2_Presentation_Unknown.pdf",
+      "category": "Competition",
+      "organization": "EY",
+      "title": "EY Techathon Round 2 Presentation",
+      "year": "Unknown",
+      "date_raw": "",
+      "notes": "Team VectorAI; Certificate of Appreciation via Unstop."
+    },
+    {
+      "original_path": "certificates/Hackathon/f0066885-cb97-4dfb-b82e-59c15cf61b71.pdf",
+      "original_filename": "f0066885-cb97-4dfb-b82e-59c15cf61b71.pdf",
+      "new_filename": "Hackathon_Anna_University_K_Hacks_3.0_Unknown.pdf",
+      "category": "Hackathon",
+      "organization": "Anna_University",
+      "title": "K Hacks 3.0",
+      "year": "Unknown",
+      "date_raw": "",
+      "notes": "Issued via Unstop."
+    },
+    {
+      "original_path": "certificates/Hackathon/f4b71f80-d918-40a1-8ab2-16f38235898e.pdf",
+      "original_filename": "f4b71f80-d918-40a1-8ab2-16f38235898e.pdf",
+      "new_filename": "Hackathon_Anna_University_K_Hacks_3.0_Idea_Submission_Unknown.pdf",
+      "category": "Hackathon",
+      "organization": "Anna_University",
+      "title": "K Hacks 3.0 Idea Submission",
+      "year": "Unknown",
+      "date_raw": "",
+      "notes": "Issued via Unstop."
+    },
+    {
+      "original_path": "certificates/Hackathon/fc0e4518-53ea-4f7d-9eb4-08920beb6740 (2).pdf",
+      "original_filename": "fc0e4518-53ea-4f7d-9eb4-08920beb6740 (2).pdf",
+      "new_filename": "Hackathon_IEEE_DTU_GTBIT_SPEEDATHON_IEEE_Day_2025.pdf",
+      "category": "Hackathon",
+      "organization": "IEEE_DTU_GTBIT",
+      "title": "SPEEDATHON IEEE Day",
+      "year": "2025",
+      "date_raw": "9th-11th October 2025",
+      "notes": "IEEE DTU SB & IEEE GTBIT SB."
+    },
+    {
+      "original_path": "certificates/Hackathon/fd8df309-0380-471b-b13f-ff3cce3cd9f1.pdf",
+      "original_filename": "fd8df309-0380-471b-b13f-ff3cce3cd9f1.pdf",
+      "new_filename": "Competition_Unstop_Unstop_Talent_Park_Tech_Assessment_Unknown.pdf",
+      "category": "Competition",
+      "organization": "Unstop",
+      "title": "Unstop Talent Park Tech Assessment",
+      "year": "Unknown",
+      "date_raw": "",
+      "notes": "MCQ + Coding Assessment via Unstop."
+    },
+    {
+      "original_path": "certificates/Hackathon/ff1edace-046c-4552-9472-6a47265f9379.pdf",
+      "original_filename": "ff1edace-046c-4552-9472-6a47265f9379.pdf",
+      "new_filename": "Hackathon_Jadavpur_University_HackNPitch_E-Summit_2025.pdf",
+      "category": "Hackathon",
+      "organization": "Jadavpur_University",
+      "title": "HackNPitch E-Summit",
+      "year": "2025",
+      "date_raw": "",
+      "notes": "Issued via Unstop."
+    }
+  ],
+  "education_and_resume_files": [
+    {
+      "original_path": "education/12th Marksheet.pdf",
+      "new_filename": "Class_12_Marksheet_BSEB_2020.pdf",
+      "doc_type": "marksheet"
+    },
+    {
+      "original_path": "education/AWS Cloud Internship.pdf",
+      "new_filename": "Internship_AWS_Cloud_Virtual_2024.pdf",
+      "doc_type": "internship_certificate"
+    },
+    {
+      "original_path": "education/BEENSD56668.jpg",
+      "new_filename": "Internship_Bluestock_Fintech_SDE_2025.jpg",
+      "doc_type": "internship_certificate"
+    },
+    {
+      "original_path": "education/Bluestock Offer Letter.pdf",
+      "new_filename": "Offer_Letter_Bluestock_Fintech_SDE_2025.pdf",
+      "doc_type": "offer_letter"
+    },
+    {
+      "original_path": "education/Diploma Certificate.pdf",
+      "new_filename": "Diploma_Certificate_SBTE_Bihar_2023.pdf",
+      "doc_type": "degree_certificate"
+    },
+    {
+      "original_path": "education/Diploma Marksheet.pdf",
+      "new_filename": "Diploma_Final_Marksheet_Sem6_2023.pdf",
+      "doc_type": "marksheet"
+    },
+    {
+      "original_path": "education/Diploma Markshit All Sem.pdf",
+      "new_filename": "Diploma_All_Semesters_Marksheets_2020_2023.pdf",
+      "doc_type": "marksheet"
+    },
+    {
+      "original_path": "education/FOURTH YEAR FIRST SEMESTER.pdf",
+      "new_filename": "BTech_Sem7_GradeCard_MAKAUT_2025_26.pdf",
+      "doc_type": "grade_card"
+    },
+    {
+      "original_path": "education/FOURTH YEAR SECOND SEMESTER.pdf",
+      "new_filename": "BTech_Sem8_GradeCard_MAKAUT_2025_26.pdf",
+      "doc_type": "grade_card"
+    },
+    {
+      "original_path": "education/Google AIML Internship.pdf",
+      "new_filename": "Internship_Google_AIML_Virtual_2024.pdf",
+      "doc_type": "internship_certificate"
+    },
+    {
+      "original_path": "education/MANDATORY ADDITIONAL REQUIREMENTS (MAR) CERTIFICATE.pdf",
+      "new_filename": "BTech_MAR_Certificate_MAKAUT_2026.pdf",
+      "doc_type": "academic_certificate"
+    },
+    {
+      "original_path": "education/Nishant 10th Marksheet.pdf",
+      "new_filename": "Class_10_Marksheet_BSEB_2018.pdf",
+      "doc_type": "marksheet"
+    },
+    {
+      "original_path": "education/PROVISIONAL CERTIFICATE.pdf",
+      "new_filename": "BTech_Provisional_Certificate_MAKAUT_2026.pdf",
+      "doc_type": "provisional_certificate"
+    },
+    {
+      "original_path": "education/SECOND YEAR FIRST SEMESTER.pdf",
+      "new_filename": "BTech_Sem3_GradeCard_MAKAUT_2023_24.pdf",
+      "doc_type": "grade_card"
+    },
+    {
+      "original_path": "education/SECOND YEAR SECOND SEMESTER.pdf",
+      "new_filename": "BTech_Sem4_GradeCard_MAKAUT_2024_25.pdf",
+      "doc_type": "grade_card"
+    },
+    {
+      "original_path": "education/THIRD YEAR FIRST SEMESTER.pdf",
+      "new_filename": "BTech_Sem5_GradeCard_MAKAUT_2024_25.pdf",
+      "doc_type": "grade_card"
+    },
+    {
+      "original_path": "education/THIRD YEAR SECOND SEMESTER.pdf",
+      "new_filename": "BTech_Sem6_GradeCard_MAKAUT_2024_25.pdf",
+      "doc_type": "grade_card"
+    },
+    {
+      "original_path": "education/ZScalar internship Certificate NISHANT  Raj 475936.pdf",
+      "new_filename": "Internship_Zscaler_Zero_Trust_2024.pdf",
+      "doc_type": "internship_certificate"
+    },
+    {
+      "original_path": "Resume/JULY 2026/july.pdf",
+      "new_filename": "Resume_July_2026.pdf",
+      "doc_type": "resume_pdf"
+    },
+    {
+      "original_path": "Resume/JULY 2026/main (2).tex",
+      "new_filename": "Resume_July_2026.tex",
+      "doc_type": "resume_tex"
+    },
+    {
+      "original_path": "Resume/NOV 2026/main.tex",
+      "new_filename": "Resume_Nov_2026_InfoSec.tex",
+      "doc_type": "resume_tex"
+    },
+    {
+      "original_path": "Resume/NOV 2026/nov2026.pdf",
+      "new_filename": "Resume_Nov_2026_InfoSec.pdf",
+      "doc_type": "resume_pdf"
+    },
+    {
+      "original_path": "Resume/SEP 2026/main.tex",
+      "new_filename": "Resume_Sep_2026_Backend.tex",
+      "doc_type": "resume_tex"
+    },
+    {
+      "original_path": "Resume/SEP 2026/sep.pdf",
+      "new_filename": "Resume_Sep_2026_Backend.pdf",
+      "doc_type": "resume_pdf"
+    }
+  ]
+}
