@@ -42,7 +42,6 @@ Generic static resumes fail automated Applicant Tracking Systems (ATS) because t
     <td width="50%" valign="top">
       <h3>🧠 Dual-Mode Tailoring Intelligence</h3>
       <ul>
-        <li><b>AI + Deterministic Fallback:</b> Uses <b>Gemini 2.5 Flash</b> / <b>Groq Llama 3.3 70B</b> with an instant deterministic keyword-scoring fallback for 100% uptime.</li>
         <li><b>Role-Track Adaptation:</b> Dynamically tailors summary and certifications across <b>Backend / SDE</b>, <b>AI / ML / GenAI</b>, <b>InfoSec / Cloud</b>, and <b>Analyst / Support</b> tracks.</li>
         <li><b>Before vs. After ATS Scoring:</b> Computes exact keyword match uplift and highlights matched terms inside LaTeX bullets.</li>
       </ul>
