@@ -61,8 +61,8 @@ PROJECT_LINKS = {
         "live_url": "https://voyage-ai-nishant.streamlit.app/",
     },
     "Sanchari": {
-        "github_url": "https://github.com/thenishantraj",
-        "live_url": "",
+        "github_url": "https://github.com/thenishantraj/Sanchari",
+        "live_url": "https://sanchari-thenishantraj.netlify.app/",
     },
     "cs-messaging-app": {
         "github_url": "https://github.com/thenishantraj/cs-messaging-app",
