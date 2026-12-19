@@ -1,0 +1,304 @@
+{
+  "profile": {
+    "name": "Nishant Raj",
+    "location": "Kolkata, West Bengal",
+    "email": "nishantraj6581@gmail.com",
+    "links": {
+      "linkedin": "https://www.linkedin.com/in/thenishantraj/",
+      "github": "https://github.com/thenishantraj",
+      "portfolio": "https://the-nishant-raj.netlify.app/"
+    }
+  },
+  "internships": [
+    {
+      "company": "Bluestock Fintech",
+      "role": "Software Development Engineer (SDE) Intern",
+      "duration_dates": "1 Mar 2025 - 30 Apr 2025 (Remote, Part-time)",
+      "certificate_or_id": "BEENSD56668",
+      "status": "Completed",
+      "responsibilities_tech_stack": [
+        "Engineered structured RESTful APIs using Django REST Framework (DRF) for processing automated market analytics.",
+        "Optimized lookup throughput in PostgreSQL via indexing, reducing end-to-end API response latency by 30%.",
+        "Assisted in server deployments on AWS EC2 instances using an NGINX and Gunicorn application stack.",
+        "Collaborated inside an 8-member Agile team participating in version control workflows and system peer reviews."
+      ]
+    }
+  ],
+  "technical_skills": {
+    "languages": [
+      "Python",
+      "Java",
+      "Kotlin",
+      "SQL",
+      "JavaScript",
+      "HTML5",
+      "CSS3"
+    ],
+    "frameworks_and_libraries": [
+      "Django",
+      "Django REST Framework (DRF)",
+      "FastAPI",
+      "Flask",
+      "Express 5",
+      "React 18",
+      "Streamlit",
+      "Android SDK (CameraX, ML Kit, Retrofit)",
+      "Tailwind CSS",
+      "Scikit-learn",
+      "TensorFlow",
+      "Keras",
+      "XGBoost",
+      "LightGBM",
+      "MediaPipe",
+      "Plotly",
+      "Matplotlib",
+      "Seaborn"
+    ],
+    "ai_and_data_science": [
+      "RAG (Retrieval-Augmented Generation)",
+      "LangChain",
+      "FAISS",
+      "HuggingFace Sentence Transformers",
+      "CrewAI (Multi-Agent Systems)",
+      "LLM APIs",
+      "NLP",
+      "Isolation Forest",
+      "TF-IDF Vectorization",
+      "Cosine Similarity",
+      "RFM Segmentation",
+      "Autoencoders"
+    ],
+    "databases_and_infrastructure": [
+      "PostgreSQL",
+      "MongoDB",
+      "MySQL",
+      "SQLite",
+      "SQLAlchemy",
+      "AWS (EC2, S3)",
+      "Docker",
+      "Docker Compose",
+      "NGINX",
+      "Gunicorn",
+      "Git",
+      "GitHub",
+      "GitHub Actions"
+    ],
+    "security_and_auth": [
+      "JWT Authentication",
+      "bcrypt",
+      "Role-Based Access Control (RBAC)",
+      "Zero Trust Cloud Security (ZTCA)"
+    ],
+    "core_cs": [
+      "Data Structures & Algorithms (DSA)",
+      "Object-Oriented Programming (OOP)",
+      "Database Management System (DBMS)",
+      "System Design Fundamentals"
+    ]
+  },
+  "projects": [
+    {
+      "project_name": "Automated-attendance-management-system",
+      "description": "An end-to-end facial recognition and geofenced attendance management system consisting of a Python FastAPI backend with MongoDB and a native Kotlin Android application.",
+      "tech_stack": [
+        "Python",
+        "FastAPI",
+        "Uvicorn",
+        "MongoDB",
+        "PyMongo",
+        "face_recognition",
+        "Pillow",
+        "OpenPyXL",
+        "ReportLab",
+        "APScheduler",
+        "python-jose (JWT)",
+        "passlib",
+        "bcrypt",
+        "Kotlin",
+        "Android SDK",
+        "CameraX",
+        "Google ML Kit Face Detection",
+        "Retrofit",
+        "OkHttp",
+        "Google Play Services Location",
+        "Glide"
+      ],
+      "key_features": [
+        "Facial recognition-based attendance marking with configurable face match threshold and uploaded selfie verification",
+        "Geofenced location verification using Haversine distance calculation against campus coordinates",
+        "Active attendance session management with classroom beacon and OTP code verification",
+        "Single active session enforcement via JWT tokens stored in MongoDB",
+        "Role-based access control for admins/teachers and students, including email verification and password reset flows",
+        "Class and student group management, weekly attendance history, manual attendance overrides, and Excel report export"
+      ],
+      "resume_bullets": [
+        "Architected an end-to-end automated attendance platform with a FastAPI/MongoDB backend and a native Kotlin Android client using CameraX and ML Kit Face Detection.",
+        "Implemented multi-factor attendance verification combining server-side facial encoding comparison (face_recognition, OpenCV), GPS geofencing, classroom beacons, and OTP session validation.",
+        "Secured REST APIs across auth, class, session, admin, and attendance modules using JWT authentication, bcrypt password hashing, and single-device active session enforcement.",
+        "Built administrative workflows for class creation, session lifecycle control, manual attendance overrides, and automated Excel attendance sheet exports using Pandas and OpenPyXL."
+      ]
+    },
+    {
+      "project_name": "IntellectPDF",
+      "description": "A multi-document Retrieval-Augmented Generation (RAG) and multi-agent PDF intelligence platform built with Streamlit, FAISS, HuggingFace embeddings, and LLM.",
+      "tech_stack": [
+        "Python",
+        "Streamlit",
+        "LLM APIs",
+        "LangChain",
+        "FAISS (faiss-cpu)",
+        "HuggingFace Sentence Transformers (all-MiniLM-L6-v2)",
+        "PyPDF",
+        "Plotly",
+        "ReportLab"
+      ],
+      "key_features": [
+        "Multi-PDF ingestion, recursive character text splitting, and FAISS vector indexing with configurable chunk size, overlap, and Top-K retrieval",
+        "Grounded RAG chatbot returning answers with exact file-level and page-level source citations",
+        "Structured JSON executive analytics extraction with KPI cards, risk/insight badges, and Plotly bar charts",
+        "Cross-document comparative matrix for side-by-side policy discrepancy and risk auditing",
+        "Autonomous agent workflows for SWOT analysis, risk & anomaly audits, action item tracking, and Hindi translation",
+        "Auto-generated 5-question MCQ comprehension quiz with instant grading and ReportLab PDF / Markdown report exports"
+      ],
+      "resume_bullets": [
+        "Built a multi-document RAG intelligence platform using Streamlit, PyPDF, LangChain text splitters, HuggingFace all-MiniLM-L6-v2 embeddings, and FAISS for semantic retrieval.",
+        "Integrated LLM structured JSON outputs to extract document KPIs, risk classifications, and quantitative visualizations rendered with Plotly.",
+        "Implemented grounded conversational Q&A with exact file and page-level source attribution, cross-document comparative auditing, and an automated MCQ comprehension engine.",
+        "Engineered autonomous agentic workflows (SWOT analysis, risk audit, action item extraction, Hindi translation) with in-memory multi-page PDF executive report generation via ReportLab."
+      ]
+    },
+    {
+      "project_name": "Sanchari",
+      "description": "A full-stack MERN travel discovery and route optimization platform for India featuring Nearest Neighbour route planning, interactive Leaflet maps, travel journals, and an AI trip-planning chatbot.",
+      "tech_stack": [
+        "Node.js",
+        "Express 5",
+        "MongoDB",
+        "Mongoose 8",
+        "JWT (jsonwebtoken)",
+        "bcryptjs",
+        "express-validator",
+        "node-cache",
+        "React 18",
+        "Vite 7",
+        "React Router v7",
+        "Tailwind CSS",
+        "Leaflet",
+        "React Leaflet",
+        "Framer Motion",
+        "Axios",
+        "LLM APIs",
+        "OpenStreetMap Nominatim"
+      ],
+      "key_features": [
+        "Geolocation-based discovery of nearby Indian tourist destinations with search, category filtering, reviews, and saved places",
+        "Nearest Neighbour route optimization using Haversine distance calculation with distance/time savings comparison and travel cost estimation",
+        "Community route sharing with public/private visibility toggles, route cloning, and upvoting/downvoting",
+        "Private and public travel journal (Notebook) with rich text entries, stats, and likes",
+        "Integrated AI chatbot supporting natural-language budget/duration trip planning, Nominatim geocoding, and cost breakdowns"
+      ],
+      "resume_bullets": [
+        "Engineered a full-stack MERN travel platform (Express 5, MongoDB/Mongoose, React 18, Tailwind CSS) with JWT httpOnly cookie authentication and bcryptjs password hashing.",
+        "Implemented a Nearest Neighbour route optimization engine using the Haversine formula to compute shortest multi-stop itineraries and quantify distance and time savings.",
+        "Built interactive Leaflet maps, a community route-sharing system with cloning and voting, and a personal travel journal module with privacy controls.",
+        "Developed an AI travel assistant integrating LLM and OpenStreetMap Nominatim geocoding to generate budget-aware multi-day itineraries."
+      ]
+    },
+    {
+      "project_name": "fraudlens-ai",
+      "description": "A public procurement anomaly and fraud detection dashboard built with Streamlit, Scikit-learn, and Plotly to flag price inflation, duplicate tender descriptions, and high-risk vendors.",
+      "tech_stack": [
+        "Python",
+        "Streamlit",
+        "Scikit-learn",
+        "SciPy",
+        "Plotly",
+        "Joblib",
+        "OpenPyXL"
+      ],
+      "key_features": [
+        "Price anomaly detection using Isolation Forest on log-transformed unit price, quantity, total amount, and categorical encodings",
+        "Document duplication and bid-rigging detection via TF-IDF vectorization (1-2 n-grams) and cosine similarity thresholding",
+        "Vendor risk profiling aggregating contract counts, total spend, contract concentration, and high-risk tender counts into a 0-100 risk score",
+        "Human-readable anomaly explanations citing category price z-scores, median multipliers, quantity thresholds, and document similarity",
+        "Interactive Plotly dashboard (risk distribution, department breakdown, price boxplots, vendor heatmap, timeline) with CSV/Excel upload, synthetic data generator, and filtered CSV export"
+      ],
+      "resume_bullets": [
+        "Developed an end-to-end procurement fraud detection pipeline in Python combining Isolation Forest price anomaly detection, TF-IDF cosine similarity for duplicate tender detection, and vendor risk scoring.",
+        "Engineered statistical explainability logic computing category-level price z-scores and median multipliers to surface human-readable justifications for flagged tenders.",
+        "Built an interactive Streamlit and Plotly analytics dashboard featuring risk distribution charts, department breakdowns, vendor risk heatmaps, and tender timelines.",
+        "Added support for CSV/Excel ingestion, synthetic procurement data generation with embedded anomalies, and filtered high-risk CSV exports."
+      ]
+    },
+    {
+      "project_name": "voyageai",
+      "description": "A confidence-first travel discovery and destination recommendation app built with Streamlit, psychological Travel DNA profiling, weighted geometric-mean confidence scoring, and LLM trip explanations.",
+      "tech_stack": [
+        "Python",
+        "Streamlit",
+        "LLM APIs (google-generativeai, LLM-pro)",
+        "Plotly"
+      ],
+      "key_features": [
+        "Interactive 8-question Travel DNA quiz mapping user responses across 7 psychological dimensions and classifying them into 7 travel personality archetypes via Euclidean distance",
+        "Plotly radar chart visualizing individual Travel DNA dimensions",
+        "Confidence Scoring Engine computing a 0-100 confidence score via weighted geometric mean and S-curve scaling across budget, DNA match, weather, crowd tolerance, category relevance, and seasonality",
+        "LLM integration generating personalized 'Why This Trip?' justifications and 'Regret Preview' trade-off analyses with automatic fallback mock explanations",
+        "Interactive Destination Explorer with category, budget, and season filters"
+      ],
+      "resume_bullets": [
+        "Built a confidence-first travel recommendation platform in Streamlit featuring an 8-question psychological Travel DNA profiler and 7 personality archetypes.",
+        "Designed a multi-factor Confidence Scoring Engine using weighted geometric mean and S-curve scaling across budget fit, weather priority, crowd tolerance, seasonality, and personality affinity.",
+        "Integrated LLM to generate personalized trip justifications and honest regret-preview trade-off analyses, complete with deterministic fallback logic.",
+        "Created interactive Plotly polar radar visualizations and a multi-criteria Destination Explorer for filtering global destinations."
+      ]
+    },
+    {
+      "project_name": "lifeopsai-v2",
+      "description": "An AI-powered personal productivity and life optimization command center using CrewAI multi-agent orchestration, LLM, Streamlit, SQLAlchemy/SQLite, and Plotly.",
+      "tech_stack": [
+        "Python",
+        "CrewAI",
+        "LangChain",
+        "",
+        "LLMs",
+        "Streamlit",
+        "SQLAlchemy",
+        "SQLite",
+        "Plotly",
+        "streamlit-autorefresh",
+        "python-dotenv"
+      ],
+      "key_features": [
+        "CrewAI multi-agent orchestration across Health, Finance, Study, and Life Coordinator agents with custom @tool functions",
+        "Cross-domain validation protocol synthesizing health, finance, and study plans with fallback handling",
+        "Streamlit command center with SQLAlchemy/SQLite persistence for tasks, medicine vault, bill tracker, Pomodoro timer, and smart notepad",
+        "Interactive Plotly analytics and JSON/CSV export"
+      ],
+      "resume_bullets": [
+        "Engineered a multi-agent orchestration system using CrewAI and LangChain coordinating specialized Health, Finance, Study, and Life Coordinator agents.",
+        "Built custom CrewAI tools (schedule_action_item, set_reminder, validate_cross_domain) and a cross-domain validation pipeline with deterministic fallback generation.",
+        "Implemented persistent state storage using SQLAlchemy and SQLite for tasks, study schedules, medicine reminders, and bill tracking.",
+        "Developed an interactive Streamlit and Plotly command center supporting real-time progress analytics and JSON/CSV data exports."
+      ]
+    }
+  ],
+  "certificates": [
+    {
+      "title": "AWS Academy Cloud Architecting & Cloud Foundations",
+      "organization": "AWS Academy"
+    },
+    {
+      "title": "Zscaler Zero Trust Associate (ZTCA)",
+      "organization": "Zscaler"
+    },
+    {
+      "title": "IBM Machine Learning & Data Analysis with Python",
+      "organization": "IBM"
+    },
+    {
+      "title": "Naukri Campus Young Turks (Top 1% / 99+ Percentile)",
+      "organization": "Naukri Campus"
+    }
+  ]
+}

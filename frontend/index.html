@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ATS Resume Forge — Nishant Raj</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'] },
+        }
+      }
+    }
+  </script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+    .glass-dark {
+      background: rgba(17, 24, 39, 0.72);
+      backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .glass-light {
+      background: rgba(255, 255, 255, 0.85);
+      backdrop-filter: blur(16px);
+      border: 1px solid rgba(15, 23, 42, 0.08);
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 transition-colors duration-200">
+  <!-- Ambient Background Gradients -->
+  <div class="fixed inset-0 -z-10 overflow-hidden pointer-events-none">
+    <div class="absolute -top-32 -left-32 w-96 h-96 rounded-full bg-indigo-500/20 blur-3xl"></div>
+    <div class="absolute top-1/3 -right-32 w-96 h-96 rounded-full bg-violet-500/20 blur-3xl"></div>
+    <div class="absolute -bottom-32 left-1/3 w-96 h-96 rounded-full bg-emerald-500/15 blur-3xl"></div>
+  </div>
+
+  <!-- Top Navbar -->
+  <header class="sticky top-0 z-30 border-b border-slate-200/80 dark:border-white/10 bg-white/75 dark:bg-slate-950/75 backdrop-blur-xl">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-indigo-500 via-violet-500 to-emerald-500 flex items-center justify-center text-white shadow-lg shadow-indigo-500/25">
+          <i data-lucide="sparkles" class="w-5 h-5"></i>
+        </div>
+        <div>
+          <h1 class="text-lg font-bold tracking-tight bg-gradient-to-r from-indigo-500 via-violet-500 to-emerald-500 bg-clip-text text-transparent">
+            ATS Resume Forge
+          </h1>
+          <p class="text-xs text-slate-500 dark:text-slate-400">Nishant Raj • 1-Page LaTeX Tailor &amp; Compiler</p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-2 sm:gap-3">
+        <span id="compilerBadge" class="hidden sm:inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-medium bg-slate-100 dark:bg-white/10 text-slate-600 dark:text-slate-300">
+          <span class="w-2 h-2 rounded-full bg-amber-400"></span> Checking Compiler...
+        </span>
+
+        <button onclick="openSettings()" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold bg-slate-100 hover:bg-slate-200 dark:bg-white/10 dark:hover:bg-white/15 transition">
+          <i data-lucide="key-round" class="w-4 h-4 text-violet-500"></i>
+          <span>API Keys</span>
+        </button>
+
+        <button onclick="toggleHistory(true)" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold bg-slate-100 hover:bg-slate-200 dark:bg-white/10 dark:hover:bg-white/15 transition">
+          <i data-lucide="history" class="w-4 h-4 text-emerald-500"></i>
+          <span>History</span>
+        </button>
+
+        <button onclick="toggleTheme()" class="p-2 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-white/10 dark:hover:bg-white/15 transition" title="Toggle Dark/Light Mode">
+          <i data-lucide="sun" class="w-4 h-4 hidden dark:block text-amber-400"></i>
+          <i data-lucide="moon" class="w-4 h-4 block dark:hidden text-indigo-600"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Workspace -->
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 py-6 grid grid-cols-1 lg:grid-cols-12 gap-6">
+    <!-- Left Panel: Inputs & Controls -->
+    <section class="lg:col-span-5 space-y-5">
+      <div class="rounded-2xl p-5 shadow-xl glass-light dark:glass-dark space-y-4">
+        <div class="flex items-center justify-between">
+          <h2 class="text-base font-bold flex items-center gap-2">
+            <i data-lucide="file-text" class="w-4 h-4 text-indigo-500"></i>
+            Target Job Details
+          </h2>
+          <button onclick="loadSampleJD()" class="text-xs font-medium text-indigo-600 dark:text-indigo-400 hover:underline">
+            Load Sample JD
+          </button>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-12 gap-3">
+          <div class="sm:col-span-5">
+            <label class="block text-xs font-semibold text-slate-600 dark:text-slate-300 mb-1">Target Company</label>
+            <input id="companyInput" type="text" placeholder="e.g. Razorpay, Google"
+              class="w-full px-3 py-2 rounded-xl text-sm bg-white dark:bg-slate-900/80 border border-slate-200 dark:border-white/10 focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+          </div>
+          <div class="sm:col-span-7">
+            <label class="block text-xs font-semibold text-slate-600 dark:text-slate-300 mb-1">Target Role</label>
+            <input id="roleInput" type="text" placeholder="e.g. Associate Software Engineer"
+              class="w-full px-3 py-2 rounded-xl text-sm bg-white dark:bg-slate-900/80 border border-slate-200 dark:border-white/10 focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-xs font-semibold text-slate-600 dark:text-slate-300 mb-1.5">Template Style</label>
+          <div class="grid grid-cols-3 gap-2">
+            <button type="button" onclick="selectStyle('backend')" data-style="backend"
+              class="style-btn px-3 py-2 rounded-xl text-xs font-semibold border transition text-center bg-indigo-600 text-white border-indigo-500 shadow-md shadow-indigo-500/20">
+              Backend / SDE
+            </button>
+            <button type="button" onclick="selectStyle('aiml')" data-style="aiml"
+              class="style-btn px-3 py-2 rounded-xl text-xs font-semibold border transition text-center bg-white dark:bg-slate-900/60 border-slate-200 dark:border-white/10 text-slate-700 dark:text-slate-300">
+              AI / ML / GenAI
+            </button>
+            <button type="button" onclick="selectStyle('infosec')" data-style="infosec"
+              class="style-btn px-3 py-2 rounded-xl text-xs font-semibold border transition text-center bg-white dark:bg-slate-900/60 border-slate-200 dark:border-white/10 text-slate-700 dark:text-slate-300">
+              InfoSec / Cloud
+            </button>
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-xs font-semibold text-slate-600 dark:text-slate-300 mb-1">Job Description (JD)</label>
+          <textarea id="jdInput" rows="10" placeholder="Paste the full Job Description here..."
+            class="w-full px-3 py-2.5 rounded-xl text-sm bg-white dark:bg-slate-900/80 border border-slate-200 dark:border-white/10 focus:outline-none focus:ring-2 focus:ring-indigo-500 resize-y"></textarea>
+        </div>
+
+        <button id="tailorBtn" onclick="tailorResume()"
+          class="w-full py-3 px-4 rounded-xl font-bold text-sm text-white bg-gradient-to-r from-indigo-600 via-violet-600 to-emerald-600 hover:from-indigo-500 hover:via-violet-500 hover:to-emerald-500 shadow-lg shadow-indigo-500/30 transition transform active:scale-[0.99] flex items-center justify-center gap-2">
+          <i data-lucide="wand-2" class="w-4 h-4"></i>
+          <span>Tailor &amp; Compile 1-Page Resume</span>
+        </button>
+
+        <!-- Step-by-Step Progress Indicator -->
+        <div id="stepTracker" class="hidden space-y-2 pt-2 border-t border-slate-200/70 dark:border-white/10 text-xs">
+          <div id="step1" class="flex items-center gap-2 text-slate-500"><span class="w-2 h-2 rounded-full bg-indigo-500 animate-pulse"></span> Analyzing JD keywords &amp; baseline ATS score...</div>
+          <div id="step2" class="flex items-center gap-2 text-slate-400"><span class="w-2 h-2 rounded-full bg-slate-400"></span> Selecting top 3 relevant projects &amp; skills...</div>
+          <div id="step3" class="flex items-center gap-2 text-slate-400"><span class="w-2 h-2 rounded-full bg-slate-400"></span> Sanitizing &amp; injecting LaTeX blocks...</div>
+          <div id="step4" class="flex items-center gap-2 text-slate-400"><span class="w-2 h-2 rounded-full bg-slate-400"></span> Compiling 1-page PDF &amp; saving to history...</div>
+        </div>
+      </div>
+
+      <!-- Profile Guardrails Info Card -->
+      <div class="rounded-2xl p-4 glass-light dark:glass-dark text-xs text-slate-600 dark:text-slate-400 flex items-start gap-3">
+        <i data-lucide="shield-check" class="w-5 h-5 text-emerald-500 shrink-0 mt-0.5"></i>
+        <div>
+          <span class="font-semibold text-slate-800 dark:text-slate-200">Verified Truth Guardrails Active:</span>
+          Reads strictly from <code>master_profile.json</code>, enforces 1-page LaTeX layout, escapes special characters, and frames Young Turks as Top 1% (99+ percentile).
+        </div>
+      </div>
+    </section>
+
+    <!-- Right Panel: ATS Score & Live PDF Preview -->
+    <section class="lg:col-span-7 space-y-5">
+      <!-- ATS Match Score Card -->
+      <div class="rounded-2xl p-5 shadow-xl glass-light dark:glass-dark space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h2 class="text-base font-bold flex items-center gap-2">
+              <i data-lucide="gauge" class="w-4 h-4 text-emerald-500"></i>
+              ATS Match Score Analysis
+            </h2>
+            <p id="llmBadge" class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Ready to analyze</p>
+          </div>
+          <div class="flex items-center gap-4">
+            <div class="text-center">
+              <div class="text-[11px] uppercase tracking-wider text-slate-400 font-semibold">Before</div>
+              <div id="beforeScore" class="text-xl font-bold text-slate-500 dark:text-slate-400">--%</div>
+            </div>
+            <i data-lucide="arrow-right" class="w-4 h-4 text-slate-400"></i>
+            <div class="text-center">
+              <div class="text-[11px] uppercase tracking-wider text-emerald-500 font-semibold">After</div>
+              <div id="afterScore" class="text-2xl font-extrabold bg-gradient-to-r from-emerald-500 to-indigo-500 bg-clip-text text-transparent">--%</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Progress Bar -->
+        <div class="w-full h-2.5 rounded-full bg-slate-200 dark:bg-slate-800 overflow-hidden">
+          <div id="scoreBar" class="h-full w-0 rounded-full bg-gradient-to-r from-indigo-500 via-violet-500 to-emerald-500 transition-all duration-700"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 pt-1">
+          <div>
+            <div class="text-xs font-semibold text-emerald-600 dark:text-emerald-400 mb-1.5 flex items-center gap-1">
+              <i data-lucide="check-circle-2" class="w-3.5 h-3.5"></i> Matched Keywords
+            </div>
+            <div id="matchedPills" class="flex flex-wrap gap-1.5 text-xs text-slate-400">
+              <span>Run tailoring to see matched keywords</span>
+            </div>
+          </div>
+          <div>
+            <div class="text-xs font-semibold text-amber-600 dark:text-amber-400 mb-1.5 flex items-center gap-1">
+              <i data-lucide="alert-circle" class="w-3.5 h-3.5"></i> Missing / Recommended
+            </div>
+            <div id="missingPills" class="flex flex-wrap gap-1.5 text-xs text-slate-400">
+              <span>None yet</span>
+            </div>
+          </div>
+        </div>
+
+        <div id="selectedProjectsRow" class="hidden pt-2 border-t border-slate-200/70 dark:border-white/10">
+          <span class="text-xs font-semibold text-slate-500 dark:text-slate-400 mr-2">Selected Projects:</span>
+          <span id="selectedProjectsList" class="inline-flex flex-wrap gap-1.5"></span>
+        </div>
+      </div>
+
+      <!-- Live PDF Preview & Export Card -->
+      <div class="rounded-2xl p-5 shadow-xl glass-light dark:glass-dark space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div class="flex items-center gap-2">
+            <h2 class="text-base font-bold flex items-center gap-2">
+              <i data-lucide="file-check-2" class="w-4 h-4 text-violet-500"></i>
+              Live 1-Page Resume Preview
+            </h2>
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <button id="toggleCodeBtn" onclick="toggleTexView()" class="px-3 py-1.5 rounded-xl text-xs font-semibold bg-slate-100 hover:bg-slate-200 dark:bg-white/10 dark:hover:bg-white/15 transition">
+              View LaTeX
+            </button>
+            <button id="copyTexBtn" onclick="copyLatex()" disabled class="disabled:opacity-40 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold bg-slate-100 hover:bg-slate-200 dark:bg-white/10 dark:hover:bg-white/15 transition">
+              <i data-lucide="copy" class="w-3.5 h-3.5"></i> Copy .tex
+            </button>
+            <a id="downloadTexBtn" href="#" class="pointer-events-none opacity-40 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold bg-indigo-500/15 text-indigo-600 dark:text-indigo-300 hover:bg-indigo-500/25 transition">
+              <i data-lucide="file-code" class="w-3.5 h-3.5"></i> .tex
+            </a>
+            <a id="downloadPdfBtn" href="#" download class="pointer-events-none opacity-40 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold bg-gradient-to-r from-emerald-500 to-teal-500 text-white shadow-md shadow-emerald-500/20 hover:opacity-90 transition">
+              <i data-lucide="download" class="w-3.5 h-3.5"></i> Download PDF
+            </a>
+          </div>
+        </div>
+
+        <div id="previewContainer" class="relative w-full h-[640px] rounded-xl overflow-hidden border border-slate-200 dark:border-white/10 bg-slate-100 dark:bg-slate-900 flex items-center justify-center">
+          <div id="emptyPreview" class="text-center p-8 max-w-md space-y-2">
+            <i data-lucide="file-badge" class="w-12 h-12 mx-auto text-indigo-400 opacity-80"></i>
+            <p class="text-sm font-semibold">Your tailored 1-page PDF will appear here</p>
+            <p class="text-xs text-slate-500 dark:text-slate-400">Paste a Job Description on the left and click <b>Tailor &amp; Compile 1-Page Resume</b>.</p>
+          </div>
+          <iframe id="pdfFrame" class="hidden w-full h-full border-0"></iframe>
+          <pre id="texCodeView" class="hidden w-full h-full p-4 overflow-auto text-xs font-mono text-slate-800 dark:text-emerald-300 bg-slate-50 dark:bg-slate-950 whitespace-pre-wrap"></pre>
+        </div>
+        <p id="compileNote" class="hidden text-xs text-amber-500"></p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Settings / API Key Modal -->
+  <div id="settingsModal" class="hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="w-full max-w-md rounded-2xl p-6 bg-white dark:bg-slate-900 border border-slate-200 dark:border-white/10 shadow-2xl space-y-4">
+      <div class="flex items-center justify-between">
+        <h3 class="text-base font-bold flex items-center gap-2">
+          <i data-lucide="key-round" class="w-4 h-4 text-violet-500"></i>
+          LLM API Key Settings
+        </h3>
+        <button onclick="closeSettings()" class="p-1 rounded-lg hover:bg-slate-100 dark:hover:bg-white/10">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+      <p class="text-xs text-slate-500 dark:text-slate-400">
+        Keys are saved only in your browser's <code>localStorage</code> and sent via request headers. Leave blank to use <code>.env</code> or built-in deterministic ATS tailoring.
+      </p>
+      <div class="space-y-3">
+        <div>
+          <label class="block text-xs font-semibold mb-1">Preferred Provider</label>
+          <select id="providerSelect" class="w-full px-3 py-2 rounded-xl text-sm bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-white/10">
+            <option value="auto">Auto (Gemini → Groq → Deterministic)</option>
+            <option value="gemini">Google Gemini (gemini-2.5-flash)</option>
+            <option value="groq">Groq (llama-3.3-70b-versatile)</option>
+            <option value="deterministic">Offline Deterministic Engine</option>
+          </select>
+        </div>
+        <div>
+          <label class="block text-xs font-semibold mb-1">Gemini API Key (Optional)</label>
+          <input id="geminiKeyInput" type="password" placeholder="AIza..." class="w-full px-3 py-2 rounded-xl text-sm bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-white/10" />
+        </div>
+        <div>
+          <label class="block text-xs font-semibold mb-1">Groq API Key (Optional)</label>
+          <input id="groqKeyInput" type="password" placeholder="gsk_..." class="w-full px-3 py-2 rounded-xl text-sm bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-white/10" />
+        </div>
+      </div>
+      <div class="flex justify-end gap-2 pt-2">
+        <button onclick="closeSettings()" class="px-4 py-2 rounded-xl text-xs font-semibold bg-slate-100 dark:bg-white/10">Cancel</button>
+        <button onclick="saveSettings()" class="px-4 py-2 rounded-xl text-xs font-semibold bg-indigo-600 text-white hover:bg-indigo-500">Save Settings</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Saved History Drawer -->
+  <div id="historyDrawer" class="hidden fixed inset-0 z-50 bg-black/50 backdrop-blur-sm flex justify-end">
+    <div class="w-full max-w-md h-full bg-white dark:bg-slate-900 border-l border-slate-200 dark:border-white/10 p-5 flex flex-col">
+      <div class="flex items-center justify-between pb-4 border-b border-slate-200 dark:border-white/10">
+        <h3 class="text-base font-bold flex items-center gap-2">
+          <i data-lucide="history" class="w-4 h-4 text-emerald-500"></i>
+          Saved Resume History
+        </h3>
+        <button onclick="toggleHistory(false)" class="p-1 rounded-lg hover:bg-slate-100 dark:hover:bg-white/10">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+      <div id="historyList" class="flex-1 overflow-y-auto py-4 space-y-3 text-sm">
+        <p class="text-xs text-slate-400">Loading history...</p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    let currentStyle = 'backend';
+    let currentTex = '';
+    let showingCode = false;
+
+    function init() {
+      lucide.createIcons();
+      if (localStorage.getItem('theme') === 'light') {
+        document.documentElement.classList.remove('dark');
+      }
+      document.getElementById('geminiKeyInput').value = localStorage.getItem('gemini_key') || '';
+      document.getElementById('groqKeyInput').value = localStorage.getItem('groq_key') || '';
+      document.getElementById('providerSelect').value = localStorage.getItem('llm_provider') || 'auto';
+      checkHealth();
+    }
+
+    async function checkHealth() {
+      try {
+        const res = await fetch('/api/health');
+        const data = await res.json();
+        const badge = document.getElementById('compilerBadge');
+        if (data.compiler) {
+          badge.innerHTML = `<span class="w-2 h-2 rounded-full bg-emerald-500"></span> ${data.compiler} ready`;
+        } else {
+          badge.innerHTML = `<span class="w-2 h-2 rounded-full bg-amber-500"></span> .tex mode (no compiler)`;
+        }
+      } catch (e) {}
+    }
+
+    function toggleTheme() {
+      const isDark = document.documentElement.classList.toggle('dark');
+      localStorage.setItem('theme', isDark ? 'dark' : 'light');
+    }
+
+    function selectStyle(style) {
+      currentStyle = style;
+      document.querySelectorAll('.style-btn').forEach(btn => {
+        const active = btn.dataset.style === style;
+        btn.className = active
+          ? 'style-btn px-3 py-2 rounded-xl text-xs font-semibold border transition text-center bg-indigo-600 text-white border-indigo-500 shadow-md shadow-indigo-500/20'
+          : 'style-btn px-3 py-2 rounded-xl text-xs font-semibold border transition text-center bg-white dark:bg-slate-900/60 border-slate-200 dark:border-white/10 text-slate-700 dark:text-slate-300';
+      });
+    }
+
+    function openSettings() { document.getElementById('settingsModal').classList.remove('hidden'); }
+    function closeSettings() { document.getElementById('settingsModal').classList.add('hidden'); }
+    function saveSettings() {
+      localStorage.setItem('gemini_key', document.getElementById('geminiKeyInput').value.trim());
+      localStorage.setItem('groq_key', document.getElementById('groqKeyInput').value.trim());
+      localStorage.setItem('llm_provider', document.getElementById('providerSelect').value);
+      closeSettings();
+    }
+
+    function loadSampleJD() {
+      document.getElementById('companyInput').value = 'VectorLabs AI';
+      document.getElementById('roleInput').value = 'Backend & AI Engineer';
+      document.getElementById('jdInput').value =
+        'We are seeking a Backend & AI Engineer proficient in Python, FastAPI, Django REST Framework, PostgreSQL, and MongoDB. ' +
+        'Experience building RAG pipelines using LangChain, FAISS, and LLM APIs (Gemini), as well as Docker, AWS EC2, JWT authentication, and RBAC is highly valued. ' +
+        'Familiarity with Scikit-learn, Isolation Forest anomaly detection, and Streamlit dashboards is a strong plus.';
+    }
+
+    function setStep(num) {
+      document.getElementById('stepTracker').classList.remove('hidden');
+      for (let i = 1; i <= 4; i++) {
+        const el = document.getElementById('step' + i);
+        if (i < num) {
+          el.className = 'flex items-center gap-2 text-emerald-500 font-medium';
+          el.querySelector('span').className = 'w-2 h-2 rounded-full bg-emerald-500';
+        } else if (i === num) {
+          el.className = 'flex items-center gap-2 text-indigo-500 font-semibold';
+          el.querySelector('span').className = 'w-2 h-2 rounded-full bg-indigo-500 animate-pulse';
+        } else {
+          el.className = 'flex items-center gap-2 text-slate-400';
+          el.querySelector('span').className = 'w-2 h-2 rounded-full bg-slate-400';
+        }
+      }
+    }
+
+    async function tailorResume() {
+      const jd = document.getElementById('jdInput').value.trim();
+      if (jd.length < 15) {
+        alert('Please paste a Job Description (at least 15 characters).');
+        return;
+      }
+      const btn = document.getElementById('tailorBtn');
+      btn.disabled = true;
+      setStep(1);
+      setTimeout(() => setStep(2), 400);
+      setTimeout(() => setStep(3), 900);
+
+      try {
+        const res = await fetch('/api/tailor', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'X-Gemini-Api-Key': localStorage.getItem('gemini_key') || '',
+            'X-Groq-Api-Key': localStorage.getItem('groq_key') || '',
+          },
+          body: JSON.stringify({
+            job_description: jd,
+            company: document.getElementById('companyInput').value.trim() || 'Target Company',
+            role: document.getElementById('roleInput').value.trim() || 'Software Engineer',
+            template_style: currentStyle,
+            provider: localStorage.getItem('llm_provider') || 'auto',
+          })
+        });
+        setStep(4);
+        const data = await res.json();
+        if (!res.ok) throw new Error(data.detail || 'Tailoring failed');
+        renderResult(data);
+      } catch (err) {
+        alert(err.message);
+      } finally {
+        btn.disabled = false;
+      }
+    }
+
+    function renderResult(data) {
+      document.getElementById('beforeScore').textContent = `${data.before_score}%`;
+      document.getElementById('afterScore').textContent = `${data.after_score}%`;
+      document.getElementById('scoreBar').style.width = `${Math.min(100, Math.max(5, data.after_score))}%`;
+      document.getElementById('llmBadge').textContent = `Engine: ${data.llm_used} • Status: ${data.compile_status}`;
+
+      const matchedEl = document.getElementById('matchedPills');
+      matchedEl.innerHTML = data.matched_keywords.length
+        ? data.matched_keywords.map(k => `<span class="px-2 py-0.5 rounded-full bg-emerald-500/15 text-emerald-600 dark:text-emerald-300 font-medium">${k}</span>`).join('')
+        : '<span class="text-slate-400">No specific tech keywords detected in JD</span>';
+
+      const missingEl = document.getElementById('missingPills');
+      missingEl.innerHTML = data.missing_keywords.length
+        ? data.missing_keywords.map(k => `<span class="px-2 py-0.5 rounded-full bg-amber-500/15 text-amber-600 dark:text-amber-300 font-medium">${k}</span>`).join('')
+        : '<span class="text-emerald-500 font-medium">All detected JD keywords covered!</span>';
+
+      const projRow = document.getElementById('selectedProjectsRow');
+      const projList = document.getElementById('selectedProjectsList');
+      if (data.selected_projects && data.selected_projects.length) {
+        projRow.classList.remove('hidden');
+        projList.innerHTML = data.selected_projects.map(p => `<span class="px-2 py-0.5 rounded-md text-xs bg-indigo-500/15 text-indigo-600 dark:text-indigo-300 font-medium">${p}</span>`).join('');
+      }
+
+      currentTex = data.tex_content || '';
+      document.getElementById('texCodeView').textContent = currentTex;
+      document.getElementById('copyTexBtn').disabled = !currentTex;
+
+      const dlTex = document.getElementById('downloadTexBtn');
+      dlTex.href = `/api/download-tex/${data.id}`;
+      dlTex.classList.remove('pointer-events-none', 'opacity-40');
+
+      const dlPdf = document.getElementById('downloadPdfBtn');
+      const frame = document.getElementById('pdfFrame');
+      const empty = document.getElementById('emptyPreview');
+      const note = document.getElementById('compileNote');
+
+      empty.classList.add('hidden');
+      if (data.pdf_url) {
+        frame.src = data.pdf_url + '#toolbar=0';
+        frame.classList.remove('hidden');
+        document.getElementById('texCodeView').classList.add('hidden');
+        showingCode = false;
+        dlPdf.href = data.pdf_url;
+        dlPdf.classList.remove('pointer-events-none', 'opacity-40');
+        note.classList.add('hidden');
+      } else {
+        frame.classList.add('hidden');
+        document.getElementById('texCodeView').classList.remove('hidden');
+        showingCode = true;
+        dlPdf.classList.add('pointer-events-none', 'opacity-40');
+        note.textContent = `PDF compiler note: ${data.compile_log || 'Compiler not installed yet — showing generated .tex code.'}`;
+        note.classList.remove('hidden');
+      }
+    }
+
+    function toggleTexView() {
+      if (!currentTex) return;
+      showingCode = !showingCode;
+      document.getElementById('texCodeView').classList.toggle('hidden', !showingCode);
+      document.getElementById('pdfFrame').classList.toggle('hidden', showingCode);
+      document.getElementById('toggleCodeBtn').textContent = showingCode ? 'View PDF' : 'View LaTeX';
+    }
+
+    async function copyLatex() {
+      if (!currentTex) return;
+      await navigator.clipboard.writeText(currentTex);
+      const btn = document.getElementById('copyTexBtn');
+      btn.innerHTML = '<i data-lucide="check" class="w-3.5 h-3.5 text-emerald-500"></i> Copied!';
+      lucide.createIcons();
+      setTimeout(() => {
+        btn.innerHTML = '<i data-lucide="copy" class="w-3.5 h-3.5"></i> Copy .tex';
+        lucide.createIcons();
+      }, 1500);
+    }
+
+    async function toggleHistory(open) {
+      const drawer = document.getElementById('historyDrawer');
+      drawer.classList.toggle('hidden', !open);
+      if (!open) return;
+      const listEl = document.getElementById('historyList');
+      listEl.innerHTML = '<p class="text-xs text-slate-400">Loading...</p>';
+      const res = await fetch('/api/history');
+      const data = await res.json();
+      if (!data.items.length) {
+        listEl.innerHTML = '<p class="text-xs text-slate-400">No resumes generated yet.</p>';
+        return;
+      }
+      listEl.innerHTML = data.items.map(item => `
+        <div class="p-3 rounded-xl border border-slate-200 dark:border-white/10 bg-slate-50 dark:bg-slate-800/60 space-y-1.5">
+          <div class="flex items-center justify-between">
+            <span class="font-bold text-sm">${item.company}</span>
+            <span class="px-2 py-0.5 rounded-full text-xs font-bold bg-emerald-500/15 text-emerald-500">${item.after_score}% ATS</span>
+          </div>
+          <div class="text-xs text-slate-500 dark:text-slate-400">${item.role} • ${item.created_at}</div>
+          <div class="flex items-center gap-2 pt-1">
+            <button onclick="loadHistoryItem(${item.id})" class="px-2.5 py-1 rounded-lg text-xs font-semibold bg-indigo-600 text-white hover:bg-indigo-500">Load</button>
+            ${item.pdf_filename ? `<a href="/api/pdf/${item.pdf_filename}" download class="px-2.5 py-1 rounded-lg text-xs font-semibold bg-emerald-500/15 text-emerald-500">PDF</a>` : ''}
+            <a href="/api/download-tex/${item.id}" class="px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-200 dark:bg-white/10">.tex</a>
+            <button onclick="deleteHistory(${item.id})" class="ml-auto text-xs text-rose-500 hover:underline">Delete</button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    async function loadHistoryItem(id) {
+      const res = await fetch(`/api/history/${id}`);
+      const data = await res.json();
+      renderResult(data);
+      toggleHistory(false);
+    }
+
+    async function deleteHistory(id) {
+      await fetch(`/api/history/${id}`, { method: 'DELETE' });
+      toggleHistory(true);
+    }
+
+    init();
+  </script>
+</body>
+</html>
