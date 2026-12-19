@@ -195,7 +195,8 @@ ALLOWED_TITLES_LOWER = {
     "sanchari": "Sanchari",
 }
 
-EXCLUDED_TECH = {"c++", "opencv", "pandas", "numpy"}
+EXCLUDED_TECH_ALWAYS = {"c++"}
+EXCLUDED_TECH_NON_DATA = {"c++", "pandas", "numpy"}
 
 VERIFIED_SKILL_MAP = {
     "python": ("Languages", "Python"),
@@ -276,6 +277,15 @@ VERIFIED_SKILL_MAP = {
     "xgboost": ("AI & Data Science", "XGBoost"),
     "isolation forest": ("AI & Data Science", "Isolation Forest"),
     "anomaly detection": ("AI & Data Science", "Anomaly Detection"),
+    "tf-idf": ("AI & Data Science", "TF-IDF"),
+    "cosine similarity": ("AI & Data Science", "Cosine Similarity"),
+    "pandas": ("AI & Data Science", "Pandas"),
+    "numpy": ("AI & Data Science", "NumPy"),
+    "plotly": ("AI & Data Science", "Plotly"),
+    "matplotlib": ("AI & Data Science", "Matplotlib"),
+    "seaborn": ("AI & Data Science", "Seaborn"),
+    "eda": ("AI & Data Science", "Exploratory Data Analysis (EDA)"),
+    "data science": ("AI & Data Science", "Data Science"),
     "data analysis": ("AI & Data Science", "Data Analysis"),
     "etl": ("Databases & Infrastructure", "ETL Pipelines"),
     "data pipeline": ("Databases & Infrastructure", "Data Pipelines"),
@@ -299,35 +309,59 @@ def sanitize_llm_brands(text: str) -> str:
     return re.sub(r"\s{2,}", " ", cleaned).strip()
 
 
-def _inject_jd_skills(skills: Dict[str, List[str]], jd_keywords: List[str]) -> Dict[str, List[str]]:
-    """Dynamically inject and prioritize JD-matched verified skills into Technical Skills categories."""
+def _is_data_or_ai_role(style: str, role: str = "", jd_text: str = "") -> bool:
+    s = (style or "").lower()
+    if s == "aiml":
+        return True
+    combined = f"{role} {jd_text[:600]}".lower()
+    return any(k in combined for k in ("data analyst", "business analyst", "data scientist", "data engineer", "machine learning", "ai/ml", "ai engineer", "analytics"))
+
+
+def _inject_jd_skills(
+    skills: Dict[str, List[str]],
+    jd_keywords: List[str],
+    allow_data_libs: bool = False,
+) -> Dict[str, List[str]]:
+    """Dynamically inject and prioritize JD-matched verified skills (capped at 8 per category)."""
+    blocked = EXCLUDED_TECH_ALWAYS if allow_data_libs else EXCLUDED_TECH_NON_DATA
     updated: Dict[str, List[str]] = {}
     for cat, items in (skills or {}).items():
-        updated[cat] = [sanitize_llm_brands(x) for x in items if sanitize_llm_brands(x) and x.strip().lower() not in EXCLUDED_TECH]
+        cleaned_items = []
+        for x in items:
+            cx = sanitize_llm_brands(x)
+            if cx and cx.lower() not in blocked:
+                cleaned_items.append(cx)
+        if cleaned_items:
+            updated[cat] = cleaned_items
 
-    cat_keys = list(updated.keys())
     for kw in jd_keywords:
+        if kw.lower() in blocked:
+            continue
         mapped = VERIFIED_SKILL_MAP.get(kw.lower())
         if not mapped:
             continue
         target_cat, display_name = mapped
-        # Find best existing category or match exact
-        chosen_cat = None
-        if target_cat in updated:
-            chosen_cat = target_cat
+        if display_name.lower() in blocked:
+            continue
+        if display_name in ("AWS EC2", "AWS S3") and any(
+            "aws (ec2" in x.lower() for items in updated.values() for x in items
+        ):
+            continue
+        if target_cat not in updated:
+            updated[target_cat] = []
+        existing_lower = [x.lower() for x in updated[target_cat]]
+        if display_name.lower() in existing_lower:
+            idx = existing_lower.index(display_name.lower())
+            item = updated[target_cat].pop(idx)
+            updated[target_cat].insert(0, item)
         else:
-            for existing_cat in cat_keys:
-                if any(tok in existing_cat.lower() for tok in target_cat.lower().split() if len(tok) > 3):
-                    chosen_cat = existing_cat
-                    break
-        if not chosen_cat:
-            chosen_cat = cat_keys[0] if cat_keys else target_cat
-            updated.setdefault(chosen_cat, [])
+            updated[target_cat].insert(0, display_name)
 
-        existing_lower = [x.lower() for x in updated[chosen_cat]]
-        if display_name.lower() not in existing_lower:
-            updated[chosen_cat].insert(0, display_name)
-    return updated
+    # Keep top 5 categories and cap each category to max 8 concise skills
+    final_skills: Dict[str, List[str]] = {}
+    for cat, items in list(updated.items())[:5]:
+        final_skills[cat] = items[:8]
+    return final_skills
 
 
 def format_project_title(raw_name: str) -> str:
@@ -337,11 +371,12 @@ def format_project_title(raw_name: str) -> str:
     return " ".join(w if w.isupper() else w.capitalize() for w in cleaned.split())
 
 
-def filter_project_tech_stack(tech_stack: List[str], style: str) -> List[str]:
+def filter_project_tech_stack(tech_stack: List[str], style: str, allow_data_libs: bool = False) -> List[str]:
+    blocked = EXCLUDED_TECH_ALWAYS if allow_data_libs else EXCLUDED_TECH_NON_DATA
     out = []
     seen = set()
     for t in tech_stack:
-        if t.strip().lower() in EXCLUDED_TECH:
+        if t.strip().lower() in blocked:
             continue
         cleaned = sanitize_llm_brands(t)
         if cleaned and cleaned.lower() not in seen:
@@ -399,6 +434,18 @@ def _deterministic_tailor(
     }
     boost_map = style_boosts.get(style, style_boosts["backend"])
 
+    allow_data = _is_data_or_ai_role(style, role, jd_text)
+    if allow_data and style == "backend":
+        # Boost data/ML projects for Data Analyst / Business Analyst roles
+        boost_map = {
+            "fraudlens-ai": 6,
+            "IntellectPDF": 5,
+            "lifeopsai-v2": 4,
+            "Automated-attendance-management-system": 2,
+            "Sanchari": 1,
+            "voyageai": 1,
+        }
+
     scored_projects = []
     for p in _unique_projects(profile, style=style):
         pname = p["project_name"]
@@ -416,7 +463,7 @@ def _deterministic_tailor(
     for p in top_projects:
         pname = p["project_name"]
         links = PROJECT_LINKS.get(pname, {"github_url": "https://github.com/thenishantraj", "live_url": ""})
-        tech_list = filter_project_tech_stack(p.get("tech_stack", []), style)[:7]
+        tech_list = filter_project_tech_stack(p.get("tech_stack", []), style, allow_data_libs=allow_data)[:7]
         formatted_projects.append(
             {
                 "name": format_project_title(pname),
@@ -465,32 +512,52 @@ def _deterministic_tailor(
         ]
     else:
         role_l = (role or "").lower()
-        if any(k in role_l for k in ("analyst", "support", "service desk", "associate", "operations")):
+        if any(k in role_l for k in ("data analyst", "business analyst", "analytics", "data science")):
             summary = (
-                "B.Tech CSE (AI-ML) graduate with hands-on experience in SQL, Python, PostgreSQL, REST APIs, "
-                "and technical troubleshooting across cloud-deployed applications on AWS. "
+                "Data & Business Analyst and B.Tech CSE (AI-ML) graduate experienced in SQL, Python, Pandas, NumPy, "
+                "PostgreSQL, statistical anomaly detection, and interactive data visualization (Plotly). "
+                "Completed Siemens Data Science Master Virtual Internship (Grade O), Bluestock Fintech SDE Internship, and ranked in the Top 1% (99+ percentile) nationally in Naukri Campus Young Turks."
+            )
+            skills = {
+                "Languages": ["Python", "SQL", "Java", "JavaScript"],
+                "AI & Data Science": ["Data Analysis", "Pandas", "NumPy", "Scikit-learn", "Plotly", "Isolation Forest", "Exploratory Data Analysis (EDA)", "LLMs"],
+                "Databases & Infrastructure": ["PostgreSQL", "MySQL", "MongoDB", "SQLite", "AWS (EC2, S3)", "Git", "GitHub"],
+                "Backend & Web Frameworks": ["FastAPI", "Django REST Framework (DRF)", "Streamlit", "RESTful APIs"],
+                "Core CS": ["DBMS", "Data Structures & Algorithms (DSA)", "OOP", "Agile / Scrum"],
+            }
+        elif any(k in role_l for k in ("support", "service desk", "qa", "tester", "operations", "associate")):
+            summary = (
+                "Software Engineer and B.Tech CSE (AI-ML) graduate with hands-on experience in SQL, Python, PostgreSQL, REST APIs, "
+                "automated testing, and technical troubleshooting across cloud-deployed applications on AWS. "
                 "Completed SDE internship at Bluestock Fintech and ranked in the Top 1% (99+ percentile) nationally in Naukri Campus Young Turks."
             )
+            skills = {
+                "Languages": ["Python", "SQL", "Java", "JavaScript"],
+                "Backend & Web Frameworks": ["FastAPI", "Django", "Django REST Framework (DRF)", "Flask", "RESTful APIs"],
+                "Databases & Infrastructure": ["PostgreSQL", "MySQL", "MongoDB", "SQLite", "AWS (EC2, S3)", "Docker", "Linux", "Git"],
+                "Security & Architecture": ["Technical Troubleshooting", "Unit Testing", "JWT Authentication", "RBAC", "CI/CD"],
+                "Core CS": ["DBMS", "Data Structures & Algorithms (DSA)", "OOP", "Agile / Scrum"],
+            }
         else:
             summary = (
                 "Backend Software Engineer and B.Tech CSE (AI-ML) graduate experienced in building scalable RESTful APIs "
                 "with Python, Java, SQL, FastAPI, Django REST Framework, and PostgreSQL, alongside cloud deployments on AWS. "
                 "Delivered production backend optimization at Bluestock Fintech and ranked in the Top 1% (99+ percentile) nationally in Naukri Campus Young Turks."
             )
-        skills = {
-            "Languages": ["Python", "Java", "SQL", "JavaScript"],
-            "Backend & Web Frameworks": ["FastAPI", "Django", "Django REST Framework (DRF)", "Flask", "Express 5", "React 18", "Streamlit"],
-            "Databases & Infrastructure": ["PostgreSQL", "MongoDB", "MySQL", "SQLite", "SQLAlchemy", "AWS (EC2, S3)", "Docker", "NGINX", "Gunicorn", "Git", "CI/CD"],
-            "Security & Architecture": ["RESTful APIs", "JWT Authentication", "bcrypt", "Role-Based Access Control (RBAC)", "Microservices"],
-            "Core CS": ["Data Structures & Algorithms (DSA)", "Object-Oriented Programming (OOP)", "DBMS", "System Design Fundamentals"],
-        }
+            skills = {
+                "Languages": ["Python", "Java", "SQL", "JavaScript"],
+                "Backend & Web Frameworks": ["FastAPI", "Django", "Django REST Framework (DRF)", "Flask", "Express 5", "React 18", "Streamlit"],
+                "Databases & Infrastructure": ["PostgreSQL", "MongoDB", "MySQL", "SQLite", "SQLAlchemy", "AWS (EC2, S3)", "Docker", "NGINX", "Git", "CI/CD"],
+                "Security & Architecture": ["RESTful APIs", "JWT Authentication", "bcrypt", "Role-Based Access Control (RBAC)", "Microservices"],
+                "Core CS": ["Data Structures & Algorithms (DSA)", "Object-Oriented Programming (OOP)", "DBMS", "System Design Fundamentals"],
+            }
         certs = [
             {"label": "Cloud & Data Certifications", "detail": "AWS Academy Cloud Architecting & Cloud Foundations, IBM Data Analysis & Machine Learning with Python."},
             {"label": "Naukri Campus Young Turks", "detail": "Ranked in the Top 1% (99+ percentile) nationally out of 500,000+ candidates."},
             {"label": "Internships & Hackathons", "detail": "AICTE-EduSkills Virtual Internships (AWS, Siemens Grade O, AI-ML); Hackathons at IIT Madras, IIT Bombay, IIT Kharagpur."},
         ]
 
-    skills = _inject_jd_skills(skills, jd_keywords)
+    skills = _inject_jd_skills(skills, jd_keywords, allow_data_libs=allow_data)
 
     return {
         "summary": summary,
@@ -700,7 +767,7 @@ async def tailor_resume_content(
                     "name": format_project_title(matched_key),
                     "github_url": links["github_url"],
                     "live_url": links["live_url"],
-                    "tech_stack": filter_project_tech_stack(p.get("tech_stack", []), template_style)[:7],
+                    "tech_stack": filter_project_tech_stack(p.get("tech_stack", []), template_style, allow_data_libs=_is_data_or_ai_role(template_style, role, jd_text))[:7],
                     "bullets": [sanitize_llm_brands(b) for b in p.get("bullets", [])[:3]],
                 }
             )
@@ -713,7 +780,7 @@ async def tailor_resume_content(
 
         tailored = {
             "summary": sanitize_llm_brands(llm_result.get("summary", "")),
-            "skills": _inject_jd_skills(llm_result.get("skills", {}), jd_keywords),
+            "skills": _inject_jd_skills(llm_result.get("skills", {}), jd_keywords, allow_data_libs=_is_data_or_ai_role(template_style, role, jd_text)),
             "projects": cleaned_projects,
             "certifications": [
                 {"label": sanitize_llm_brands(c.get("label", "")), "detail": sanitize_llm_brands(c.get("detail", ""))}
