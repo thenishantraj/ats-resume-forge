@@ -395,8 +395,9 @@ def _adapt_project_bullets(
     tech_stack: List[str],
     jd_keywords: List[str],
     role: str = "",
+    project_idx: int = 0,
 ) -> List[str]:
-    """Ensure 3 crisp bullets per project and dynamically weave missing JD keywords naturally."""
+    """Ensure 3 crisp bullets per project and weave varied, properly-cased JD keywords naturally."""
     bullets = [sanitize_llm_brands(b) for b in (base_bullets or [])[:3] if b.strip()]
     if not bullets:
         return []
@@ -406,15 +407,29 @@ def _adapt_project_bullets(
         "python", "sql", "postgresql", "rest", "restful", "api", "docker", "ci/cd",
         "git", "aws", "agile", "unit testing", "microservices", "troubleshooting", "excel",
     }
-    missing_jd_terms = [
-        kw for kw in jd_keywords
+    display_map = {
+        "python": "Python", "sql": "SQL", "postgresql": "PostgreSQL", "rest": "REST",
+        "restful": "RESTful APIs", "api": "APIs", "docker": "Docker", "ci/cd": "CI/CD",
+        "git": "Git", "aws": "AWS", "agile": "Agile", "unit testing": "Unit Testing",
+        "microservices": "Microservices", "troubleshooting": "Troubleshooting", "excel": "Excel",
+    }
+    candidates = [
+        display_map.get(kw.lower(), kw.title())
+        for kw in jd_keywords
         if kw.lower() in verified_pool and kw.lower() not in combined_text
-    ][:3]
+    ]
+    # Pick a slightly different slice per project so bullets never look identical
+    start = (project_idx * 2) % max(1, len(candidates)) if candidates else 0
+    picked = (candidates[start:start + 2] or candidates[:2])
 
-    if missing_jd_terms and len(bullets) >= 3:
-        terms_str = ", ".join(missing_jd_terms[:-1]) + (f" and {missing_jd_terms[-1]}" if len(missing_jd_terms) > 1 else missing_jd_terms[0])
-        role_hint = role.strip() if role and role.strip() else "production"
-        bullets[2] = bullets[2].rstrip(".") + f", aligning with {role_hint} workflows using {terms_str}."
+    if picked and len(bullets) >= 3:
+        terms_str = " and ".join(picked) if len(picked) == 2 else picked[0]
+        templates = [
+            f", supporting production {terms_str} workflows.",
+            f", incorporating {terms_str} engineering practices.",
+            f", streamlining backend operations with {terms_str}.",
+        ]
+        bullets[2] = bullets[2].rstrip(".") + templates[project_idx % len(templates)]
 
     return bullets[:3]
 
@@ -514,13 +529,14 @@ def _deterministic_tailor(
     top_projects = [x[1] for x in scored_projects[:3]]
 
     formatted_projects = []
-    for p in top_projects:
+    for p_idx, p in enumerate(top_projects):
         pname = p["project_name"]
         links = PROJECT_LINKS.get(pname, {"github_url": "https://github.com/thenishantraj", "live_url": ""})
         tech_list = filter_project_tech_stack(p.get("tech_stack", []), style, allow_data_libs=allow_data)[:7]
+        clean_title = "Job Portal UI & Job Sniper Agent" if "Job_Portal_UI" in pname else format_project_title(pname)
         formatted_projects.append(
             {
-                "name": format_project_title(pname),
+                "name": clean_title,
                 "github_url": links["github_url"],
                 "live_url": links["live_url"],
                 "tech_stack": tech_list,
@@ -529,6 +545,7 @@ def _deterministic_tailor(
                     p.get("tech_stack", []),
                     jd_keywords,
                     role=role,
+                    project_idx=p_idx,
                 ),
             }
         )
