@@ -105,8 +105,8 @@
         </div>
 
         <div>
-          <label class="block text-xs font-semibold text-slate-600 dark:text-slate-300 mb-1.5">Template Style</label>
-          <div class="grid grid-cols-3 gap-2">
+          <label class="block text-xs font-semibold text-slate-600 dark:text-slate-300 mb-1.5">Template Style / Role Track</label>
+          <div class="grid grid-cols-2 sm:grid-cols-3 gap-2">
             <button type="button" onclick="selectStyle('backend')" data-style="backend"
               class="style-btn px-3 py-2 rounded-xl text-xs font-semibold border transition text-center bg-indigo-600 text-white border-indigo-500 shadow-md shadow-indigo-500/20">
               Backend / SDE
@@ -115,9 +115,21 @@
               class="style-btn px-3 py-2 rounded-xl text-xs font-semibold border transition text-center bg-white dark:bg-slate-900/60 border-slate-200 dark:border-white/10 text-slate-700 dark:text-slate-300">
               AI / ML / GenAI
             </button>
+            <button type="button" onclick="selectStyle('data')" data-style="data"
+              class="style-btn px-3 py-2 rounded-xl text-xs font-semibold border transition text-center bg-white dark:bg-slate-900/60 border-slate-200 dark:border-white/10 text-slate-700 dark:text-slate-300">
+              Data Analyst / Science
+            </button>
             <button type="button" onclick="selectStyle('infosec')" data-style="infosec"
               class="style-btn px-3 py-2 rounded-xl text-xs font-semibold border transition text-center bg-white dark:bg-slate-900/60 border-slate-200 dark:border-white/10 text-slate-700 dark:text-slate-300">
-              InfoSec / Cloud
+              Cloud / InfoSec
+            </button>
+            <button type="button" onclick="selectStyle('nontech')" data-style="nontech"
+              class="style-btn px-3 py-2 rounded-xl text-xs font-semibold border transition text-center bg-white dark:bg-slate-900/60 border-slate-200 dark:border-white/10 text-slate-700 dark:text-slate-300">
+              Non-Tech / BPO / Ops
+            </button>
+            <button type="button" onclick="selectStyle('apprentice')" data-style="apprentice"
+              class="style-btn px-3 py-2 rounded-xl text-xs font-semibold border transition text-center bg-white dark:bg-slate-900/60 border-slate-200 dark:border-white/10 text-slate-700 dark:text-slate-300">
+              Apprenticeship / Trainee
             </button>
           </div>
         </div>

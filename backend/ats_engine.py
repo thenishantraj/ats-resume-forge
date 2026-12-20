@@ -36,73 +36,53 @@ TECH_KEYWORDS = [
 ]
 
 PROJECT_LINKS = {
-    "Automated-attendance-management-system": {
-        "github_url": "https://github.com/thenishantraj/Automated-Attendance-Management-System",
-        "live_url": "",
+    "Job_Portal_UI & Job_Sniper_Agent (Autonomous Career Ecosystem)": {
+        "github_url": "https://github.com/thenishantraj/job-portal-ui",
+        "live_url": "https://nishant-job-portal.netlify.app/",
     },
-    "IntellectPDF": {
-        "github_url": "https://github.com/thenishantraj/IntellectPDF",
-        "live_url": "",
+    "ATS_Resume_Forge": {
+        "github_url": "https://github.com/thenishantraj/ats-resume-forge",
+        "live_url": "https://ats-resume-forge.onrender.com/",
     },
-    "lifeopsai-v2": {
+    "job-sniper-agent": {
+        "github_url": "https://github.com/thenishantraj/job-sniper-agent",
+        "live_url": "https://nishant-job-portal.netlify.app/",
+    },
+    "lifeops-ai-v2": {
         "github_url": "https://github.com/thenishantraj/lifeops-ai-v2",
         "live_url": "https://lifeops-ai-v2.streamlit.app/",
+    },
+    "voyage-ai-v2": {
+        "github_url": "https://github.com/thenishantraj/voyage-ai-v2",
+        "live_url": "https://voyage-ai-v2-thenishantraj.streamlit.app/",
     },
     "fraudlens-ai": {
         "github_url": "https://github.com/thenishantraj/fraudlens-ai",
         "live_url": "https://fraudlens-ai-vectorx.streamlit.app/",
     },
-    "PrepEngine_AI": {
-        "github_url": "https://github.com/thenishantraj/PrepEngine_AI",
-        "live_url": "",
-    },
-    "voyageai": {
-        "github_url": "https://github.com/thenishantraj/voyageai",
-        "live_url": "https://voyage-ai-nishant.streamlit.app/",
+    "IntellectPDF": {
+        "github_url": "https://github.com/thenishantraj/IntellectPDF",
+        "live_url": "https://intellectpdf-iitp.streamlit.app/",
     },
     "Sanchari": {
         "github_url": "https://github.com/thenishantraj/Sanchari",
         "live_url": "https://sanchari-thenishantraj.netlify.app/",
     },
-    "cs-messaging-app": {
-        "github_url": "https://github.com/thenishantraj/cs-messaging-app",
-        "live_url": "",
-    },
     "MediChateX": {
         "github_url": "https://github.com/thenishantraj/MediChateX",
-        "live_url": "",
+        "live_url": "https://medichatex.streamlit.app/",
     },
-    "Credit-Card-Fraud-Detection": {
-        "github_url": "https://github.com/thenishantraj/Credit-Card-Fraud-Detection",
-        "live_url": "",
-    },
-    "Amazon-Sales-Analysis": {
-        "github_url": "https://github.com/thenishantraj/Amazon-Sales-Analysis",
-        "live_url": "",
-    },
-    "SaarthiAI": {
-        "github_url": "https://github.com/thenishantraj/SaarthiAI",
-        "live_url": "",
-    },
-    "AuralMindeX": {
-        "github_url": "https://github.com/thenishantraj/AuralMindeX",
-        "live_url": "",
-    },
-    "SkyDraw": {
-        "github_url": "https://github.com/thenishantraj/SkyDraw",
-        "live_url": "",
-    },
-    "FarmFusion-AI": {
-        "github_url": "https://github.com/thenishantraj/FarmFusion-AI",
+    "Automated-attendance-management-system": {
+        "github_url": "https://github.com/thenishantraj/Automated-Attendance-Management-System",
         "live_url": "",
     },
     "PaisaFlux": {
         "github_url": "https://github.com/thenishantraj/PaisaFlux",
-        "live_url": "",
+        "live_url": "https://paisaflux.netlify.app/",
     },
-    "Tic-Tac-Toe": {
-        "github_url": "https://github.com/thenishantraj/Tic-Tac-Toe",
-        "live_url": "",
+    "PrepEngine_AI": {
+        "github_url": "https://github.com/thenishantraj/PrepEngine_AI",
+        "live_url": "https://prepengine.streamlit.app/",
     },
 }
 
@@ -174,22 +154,30 @@ PROJECT_TITLE_MAP = {
 }
 
 ALLOWED_PROJECTS = {
-    "lifeopsai-v2",
+    "Job_Portal_UI & Job_Sniper_Agent (Autonomous Career Ecosystem)",
+    "ATS_Resume_Forge",
+    "Automated-attendance-management-system",
     "fraudlens-ai",
     "IntellectPDF",
-    "voyageai",
-    "Automated-attendance-management-system",
+    "lifeops-ai-v2",
+    "voyage-ai-v2",
+    "MediChateX",
     "Sanchari",
 }
 
 ALLOWED_TITLES_LOWER = {
-    "lifeops ai v2.0": "lifeopsai-v2",
-    "lifeops ai": "lifeopsai-v2",
-    "lifeopsai-v2": "lifeopsai-v2",
+    "job_portal_ui & job_sniper_agent (autonomous career ecosystem)": "Job_Portal_UI & Job_Sniper_Agent (Autonomous Career Ecosystem)",
+    "ats_resume_forge": "ATS_Resume_Forge",
+    "ats resume forge": "ATS_Resume_Forge",
+    "lifeops ai v2.0": "lifeops-ai-v2",
+    "lifeops ai": "lifeops-ai-v2",
+    "lifeops-ai-v2": "lifeops-ai-v2",
     "fraudlens ai": "fraudlens-ai",
     "fraudlens-ai": "fraudlens-ai",
     "intellectpdf": "IntellectPDF",
-    "voyageai": "voyageai",
+    "voyageai": "voyage-ai-v2",
+    "voyage-ai-v2": "voyage-ai-v2",
+    "medichatex": "MediChateX",
     "automated attendance management system": "Automated-attendance-management-system",
     "automated-attendance-management-system": "Automated-attendance-management-system",
     "sanchari": "Sanchari",
@@ -311,7 +299,7 @@ def sanitize_llm_brands(text: str) -> str:
 
 def _is_data_or_ai_role(style: str, role: str = "", jd_text: str = "") -> bool:
     s = (style or "").lower()
-    if s == "aiml":
+    if s in ("aiml", "data"):
         return True
     combined = f"{role} {jd_text[:600]}".lower()
     return any(k in combined for k in ("data analyst", "business analyst", "data scientist", "data engineer", "machine learning", "ai/ml", "ai engineer", "analytics"))
@@ -385,6 +373,52 @@ def filter_project_tech_stack(tech_stack: List[str], style: str, allow_data_libs
     return out
 
 
+def _deduplicate_skills(skills: Dict[str, List[str]]) -> Dict[str, List[str]]:
+    """Ensure zero duplicate skill strings across all categories (anti-stuffing ATS safeguard)."""
+    seen = set()
+    deduped: Dict[str, List[str]] = {}
+    for cat, items in (skills or {}).items():
+        clean_list: List[str] = []
+        for item in items:
+            norm = re.sub(r"\s+", " ", str(item)).strip()
+            key = norm.lower()
+            if norm and key not in seen:
+                seen.add(key)
+                clean_list.append(norm)
+        if clean_list:
+            deduped[cat] = clean_list[:8]
+    return deduped
+
+
+def _adapt_project_bullets(
+    base_bullets: List[str],
+    tech_stack: List[str],
+    jd_keywords: List[str],
+    role: str = "",
+) -> List[str]:
+    """Ensure 3 crisp bullets per project and dynamically weave missing JD keywords naturally."""
+    bullets = [sanitize_llm_brands(b) for b in (base_bullets or [])[:3] if b.strip()]
+    if not bullets:
+        return []
+
+    combined_text = " ".join(bullets).lower()
+    verified_pool = {t.lower() for t in tech_stack} | {
+        "python", "sql", "postgresql", "rest", "restful", "api", "docker", "ci/cd",
+        "git", "aws", "agile", "unit testing", "microservices", "troubleshooting", "excel",
+    }
+    missing_jd_terms = [
+        kw for kw in jd_keywords
+        if kw.lower() in verified_pool and kw.lower() not in combined_text
+    ][:3]
+
+    if missing_jd_terms and len(bullets) >= 3:
+        terms_str = ", ".join(missing_jd_terms[:-1]) + (f" and {missing_jd_terms[-1]}" if len(missing_jd_terms) > 1 else missing_jd_terms[0])
+        role_hint = role.strip() if role and role.strip() else "production"
+        bullets[2] = bullets[2].rstrip(".") + f", aligning with {role_hint} workflows using {terms_str}."
+
+    return bullets[:3]
+
+
 def _unique_projects(profile: Dict[str, Any], style: str = "backend") -> List[Dict[str, Any]]:
     """Strictly return ONLY the 6 allowlisted flagship projects."""
     out = []
@@ -405,46 +439,66 @@ def _deterministic_tailor(
     """Fallback deterministic selector when no API key is set or LLM call fails."""
     style = (template_style or "backend").lower()
 
-    # Style priority boosts (strictly among the 6 flagship projects)
+    # Style priority boosts strictly among Nishant's flagship resume projects
     style_boosts = {
         "backend": {
-            "Automated-attendance-management-system": 6,
-            "Sanchari": 5,
+            "Job_Portal_UI & Job_Sniper_Agent (Autonomous Career Ecosystem)": 8,
+            "Automated-attendance-management-system": 7,
+            "ATS_Resume_Forge": 5,
+            "Sanchari": 4,
             "IntellectPDF": 3,
             "fraudlens-ai": 2,
-            "lifeopsai-v2": 2,
-            "voyageai": 1,
+            "lifeops-ai-v2": 2,
+            "voyage-ai-v2": 1,
+            "MediChateX": 1,
         },
         "aiml": {
-            "IntellectPDF": 6,
-            "lifeopsai-v2": 5,
-            "fraudlens-ai": 5,
-            "voyageai": 4,
+            "IntellectPDF": 8,
+            "fraudlens-ai": 7,
+            "lifeops-ai-v2": 6,
+            "voyage-ai-v2": 4,
+            "MediChateX": 3,
+            "ATS_Resume_Forge": 2,
             "Automated-attendance-management-system": 1,
-            "Sanchari": 1,
+            "Job_Portal_UI & Job_Sniper_Agent (Autonomous Career Ecosystem)": 1,
+        },
+        "data": {
+            "fraudlens-ai": 8,
+            "IntellectPDF": 7,
+            "lifeops-ai-v2": 6,
+            "voyage-ai-v2": 4,
+            "Job_Portal_UI & Job_Sniper_Agent (Autonomous Career Ecosystem)": 2,
+            "Automated-attendance-management-system": 1,
         },
         "infosec": {
             "Automated-attendance-management-system": 6,
-            "fraudlens-ai": 5,
-            "IntellectPDF": 3,
-            "lifeopsai-v2": 2,
-            "voyageai": 1,
-            "Sanchari": 1,
+            "fraudlens-ai": 6,
+            "IntellectPDF": 4,
+            "ATS_Resume_Forge": 3,
+            "lifeops-ai-v2": 3,
+            "Sanchari": 2,
+        },
+        "nontech": {
+            "Job_Portal_UI & Job_Sniper_Agent (Autonomous Career Ecosystem)": 6,
+            "Sanchari": 5,
+            "MediChateX": 4,
+            "lifeops-ai-v2": 4,
+            "voyage-ai-v2": 3,
+        },
+        "apprentice": {
+            "Automated-attendance-management-system": 6,
+            "ATS_Resume_Forge": 5,
+            "IntellectPDF": 5,
+            "fraudlens-ai": 4,
+            "lifeops-ai-v2": 3,
+            "Sanchari": 2,
         },
     }
     boost_map = style_boosts.get(style, style_boosts["backend"])
 
     allow_data = _is_data_or_ai_role(style, role, jd_text)
     if allow_data and style == "backend":
-        # Boost data/ML projects for Data Analyst / Business Analyst roles
-        boost_map = {
-            "fraudlens-ai": 6,
-            "IntellectPDF": 5,
-            "lifeopsai-v2": 4,
-            "Automated-attendance-management-system": 2,
-            "Sanchari": 1,
-            "voyageai": 1,
-        }
+        boost_map = style_boosts["data"]
 
     scored_projects = []
     for p in _unique_projects(profile, style=style):
@@ -470,7 +524,12 @@ def _deterministic_tailor(
                 "github_url": links["github_url"],
                 "live_url": links["live_url"],
                 "tech_stack": tech_list,
-                "bullets": [sanitize_llm_brands(b) for b in p.get("resume_bullets", [])[:3]],
+                "bullets": _adapt_project_bullets(
+                    p.get("resume_bullets", []),
+                    p.get("tech_stack", []),
+                    jd_keywords,
+                    role=role,
+                ),
             }
         )
 
@@ -510,22 +569,61 @@ def _deterministic_tailor(
             {"label": "Zero Trust & Cloud Internships", "detail": "Zscaler Zero Trust Cloud Security Virtual Internship, AWS Academy Cloud Architecting & Foundations."},
             {"label": "Naukri Campus Young Turks", "detail": "Ranked in the Top 1% (99+ percentile) nationally out of 500,000+ candidates."},
         ]
+    elif style == "data" or (style == "backend" and any(k in (role or "").lower() for k in ("data analyst", "business analyst", "analytics", "data science"))):
+        summary = (
+            "Data & Business Analyst and B.Tech CSE (AI-ML) graduate experienced in SQL, Python, PostgreSQL, "
+            "statistical anomaly detection, Benford's Law forensics, and interactive visualization (Plotly). "
+            "Completed Siemens Data Science Master Virtual Internship (Grade O), Bluestock Fintech SDE Internship, and ranked in the Top 1% (99+ percentile) nationally in Naukri Campus Young Turks."
+        )
+        skills = {
+            "Languages & Querying": ["Python", "SQL", "Java", "JavaScript"],
+            "Data Science & Analytics": ["Data Analysis", "Exploratory Data Analysis (EDA)", "Scikit-learn", "Isolation Forest", "Benford's Law Forensics", "Plotly", "Power BI", "Excel"],
+            "Databases & Cloud": ["PostgreSQL", "MySQL", "MongoDB", "SQLite", "AWS (EC2, S3)", "Git", "GitHub"],
+            "Platforms & APIs": ["FastAPI", "Streamlit", "Django REST Framework (DRF)", "RESTful APIs"],
+            "Core Foundations": ["DBMS", "Data Structures & Algorithms (DSA)", "OOP", "Agile / Scrum"],
+        }
+        certs = [
+            {"label": "Data & Analytics Certifications", "detail": "IBM Data Analysis & Machine Learning with Python, Siemens Data Science Master Virtual Internship (Grade O)."},
+            {"label": "Naukri Campus Young Turks", "detail": "Ranked in the Top 1% (99+ percentile) nationally out of 500,000+ candidates."},
+            {"label": "Cloud & Internships", "detail": "Bluestock Fintech SDE Intern, AWS Academy Cloud Architecting & Foundations; IIT Madras/Bombay/Kharagpur Hackathons."},
+        ]
+    elif style == "nontech" or (style == "backend" and any(k in (role or "").lower() for k in ("bpo", "non-tech", "non tech", "customer service", "voice", "chat process", "back office", "telecaller"))):
+        summary = (
+            "Detail-oriented B.Tech graduate with strong verbal and written communication, structured documentation, "
+            "MS Excel reporting, and cross-functional team coordination experience across an 8-member Agile team. "
+            "Proven problem-solver ranked in the Top 1% (99+ percentile) nationally out of 500,000+ candidates in Naukri Campus Young Turks, ready for Customer Operations, Process Associate, and Service Delivery roles."
+        )
+        skills = {
+            "Operations & Communication": ["Client & Stakeholder Communication", "Process Documentation", "Issue Resolution & Escalation Handling", "SLA Adherence"],
+            "Office & Reporting Tools": ["Microsoft Excel", "Google Workspace", "Data Verification & Audit", "MIS Reporting"],
+            "Analytical & Technical Literacy": ["SQL Basics", "Python Basics", "CRM & Ticketing Workflows", "Root Cause Analysis"],
+            "Soft Skills & Collaboration": ["Agile Team Collaboration", "Time Management", "Adaptability", "Multitasking"],
+        }
+        certs = [
+            {"label": "National Aptitude Recognition", "detail": "Ranked in the Top 1% (99+ percentile) nationally out of 500,000+ candidates in Naukri Campus Young Turks."},
+            {"label": "Industry Exposure", "detail": "Completed structured corporate internship at Bluestock Fintech collaborating within an 8-member cross-functional team."},
+            {"label": "Professional Readiness", "detail": "B.Tech CSE (AI-ML) + Diploma CS; experienced in analytical reporting, workflow automation, and client-facing documentation."},
+        ]
+    elif style == "apprentice" or (style == "backend" and any(k in (role or "").lower() for k in ("apprentice", "trainee", "get", "graduate engineer"))):
+        summary = (
+            "Motivated B.Tech CSE (AI-ML) and Diploma CS graduate seeking an Apprenticeship / Graduate Trainee role. "
+            "Equipped with strong foundations in Python, Java, SQL, RESTful APIs, Cloud (AWS), and Agile teamwork from Bluestock Fintech internship and 6+ AICTE-EduSkills Virtual Internships (AWS, Siemens Grade O, Zscaler, AI-ML). "
+            "Ranked in the Top 1% (99+ percentile) nationally in Naukri Campus Young Turks."
+        )
+        skills = {
+            "Core Programming": ["Python", "Java", "SQL", "JavaScript", "HTML5 & CSS3"],
+            "Web & Cloud Foundations": ["FastAPI", "Django", "RESTful APIs", "PostgreSQL", "MongoDB", "AWS (EC2, S3)", "Docker", "Git & GitHub"],
+            "AI & Data Fundamentals": ["Machine Learning", "Scikit-learn", "RAG / LLMs", "Exploratory Data Analysis", "Streamlit"],
+            "Core CS & Teamwork": ["Data Structures & Algorithms (DSA)", "OOP", "DBMS", "Agile / Scrum", "Technical Documentation"],
+        }
+        certs = [
+            {"label": "Virtual Internships", "detail": "AICTE-EduSkills Virtual Internships: AWS Cloud Architecting, Siemens Data Science (Grade O), Zscaler Zero Trust, Google AI-ML."},
+            {"label": "Naukri Campus Young Turks", "detail": "Ranked in the Top 1% (99+ percentile) nationally out of 500,000+ candidates."},
+            {"label": "Industry Internship", "detail": "Software Development Engineer (SDE) Intern at Bluestock Fintech (Remote, Mar-Apr 2025)."},
+        ]
     else:
         role_l = (role or "").lower()
-        if any(k in role_l for k in ("data analyst", "business analyst", "analytics", "data science")):
-            summary = (
-                "Data & Business Analyst and B.Tech CSE (AI-ML) graduate experienced in SQL, Python, Pandas, NumPy, "
-                "PostgreSQL, statistical anomaly detection, and interactive data visualization (Plotly). "
-                "Completed Siemens Data Science Master Virtual Internship (Grade O), Bluestock Fintech SDE Internship, and ranked in the Top 1% (99+ percentile) nationally in Naukri Campus Young Turks."
-            )
-            skills = {
-                "Languages": ["Python", "SQL", "Java", "JavaScript"],
-                "AI & Data Science": ["Data Analysis", "Pandas", "NumPy", "Scikit-learn", "Plotly", "Isolation Forest", "Exploratory Data Analysis (EDA)", "LLMs"],
-                "Databases & Infrastructure": ["PostgreSQL", "MySQL", "MongoDB", "SQLite", "AWS (EC2, S3)", "Git", "GitHub"],
-                "Backend & Web Frameworks": ["FastAPI", "Django REST Framework (DRF)", "Streamlit", "RESTful APIs"],
-                "Core CS": ["DBMS", "Data Structures & Algorithms (DSA)", "OOP", "Agile / Scrum"],
-            }
-        elif any(k in role_l for k in ("support", "service desk", "qa", "tester", "operations", "associate")):
+        if any(k in role_l for k in ("support", "service desk", "qa", "tester", "operations", "associate")):
             summary = (
                 "Software Engineer and B.Tech CSE (AI-ML) graduate with hands-on experience in SQL, Python, PostgreSQL, REST APIs, "
                 "automated testing, and technical troubleshooting across cloud-deployed applications on AWS. "
@@ -558,6 +656,7 @@ def _deterministic_tailor(
         ]
 
     skills = _inject_jd_skills(skills, jd_keywords, allow_data_libs=allow_data)
+    skills = _deduplicate_skills(skills)
 
     return {
         "summary": summary,
@@ -569,18 +668,23 @@ def _deterministic_tailor(
 
 
 async def _call_gemini(prompt: str, api_key: str) -> Optional[Dict[str, Any]]:
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={api_key}"
-    payload = {
-        "contents": [{"parts": [{"text": prompt}]}],
-        "generationConfig": {"responseMimeType": "application/json", "temperature": 0.2},
-    }
-    async with httpx.AsyncClient(timeout=45.0) as client:
-        resp = await client.post(url, json=payload)
-        if resp.status_code != 200:
-            return None
-        data = resp.json()
-        text = data["candidates"][0]["content"]["parts"][0]["text"]
-        return json.loads(text)
+    for model_name in ("gemini-3.5-flash-lite", "gemini-2.5-flash", "gemini-2.0-flash"):
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model_name}:generateContent?key={api_key}"
+        payload = {
+            "contents": [{"parts": [{"text": prompt}]}],
+            "generationConfig": {"responseMimeType": "application/json", "temperature": 0.2},
+        }
+        try:
+            async with httpx.AsyncClient(timeout=45.0) as client:
+                resp = await client.post(url, json=payload)
+                if resp.status_code != 200:
+                    continue
+                data = resp.json()
+                text = data["candidates"][0]["content"]["parts"][0]["text"]
+                return json.loads(text)
+        except Exception:
+            continue
+    return None
 
 
 async def _call_groq(prompt: str, api_key: str) -> Optional[Dict[str, Any]]:
@@ -634,16 +738,31 @@ def _build_llm_prompt(
             "LLMs, IBM Machine Learning, Siemens Data Science Master Virtual Internship (Grade O), and Naukri Campus Young Turks (Top 1%). "
             "Do NOT include Zscaler ZTCA."
         )
+    elif style == "data":
+        style_rule = (
+            "TEMPLATE STYLE = Data Analyst / Data Science: Summary & Certifications MUST highlight SQL, Python, EDA, "
+            "Isolation Forest, Benford's Law Forensics, Plotly, Power BI, Excel, and Siemens Data Science Master Virtual Internship (Grade O)."
+        )
     elif style == "infosec":
         style_rule = (
             "TEMPLATE STYLE = InfoSec / Cloud: Summary & Certifications MUST highlight Zscaler Zero Trust Associate (ZTCA), "
             "Zero Trust Cloud Security Virtual Internship, JWT/bcrypt/RBAC, AWS Cloud, and ML anomaly detection."
         )
+    elif style == "nontech":
+        style_rule = (
+            "TEMPLATE STYLE = Non-Tech / BPO / Operations: Simplify technical jargon; emphasize Client Communication, "
+            "Process Documentation, MS Excel, MIS Reporting, SLA Adherence, 8-member team collaboration, and Top 1% Naukri Young Turks."
+        )
+    elif style == "apprentice":
+        style_rule = (
+            "TEMPLATE STYLE = Apprenticeship / Graduate Trainee: Emphasize B.Tech CSE (AI-ML) + Diploma CS foundation, "
+            "Bluestock Fintech SDE Internship, 6+ AICTE-EduSkills Virtual Internships, and Top 1% Naukri Young Turks."
+        )
     else:
         style_rule = (
             "TEMPLATE STYLE = Backend / SDE: Summary & Certifications MUST highlight Python, Java, SQL, FastAPI, Django REST Framework, "
             "AWS Academy Cloud Architecting, IBM Data Analysis & Machine Learning, and Naukri Campus Young Turks (Top 1%). "
-            "Do NOT include Zscaler ZTCA. Do NOT include OpenCV, Pandas, or NumPy in project tech_stack tags."
+            "Do NOT include Zscaler ZTCA."
         )
 
     return f"""
@@ -656,15 +775,15 @@ Extracted JD Keywords: {', '.join(jd_keywords)}
 Job Description:
 {jd_text[:4000]}
 
-STRICT RULES (DO NOT VIOLATE):
+STRICT ATS & HUMAN-WRITING RULES (DO NOT VIOLATE):
 1. NEVER invent fake experience, fake metrics, or unlearned languages like C++.
 2. NEVER mention specific AI model/vendor names (Gemini, ChatGPT, OpenAI, GPT-4, Claude, Llama) anywhere — always write "LLM" or "LLM APIs".
-3. Prioritize Python, Java, SQL, FastAPI, Django, and Nishant's actual projects/skills below.
+3. NEVER use robotic AI cliché words ("spearheaded", "synergized", "revolutionized", "cutting-edge", "seamlessly", "delved"). Use direct engineering verbs (Built, Engineered, Designed, Automated, Optimized, Integrated, Deployed).
 4. {style_rule}
-4. Select ONLY the 3 most relevant projects from the provided list (max 3 projects, 3 concise bullets each) so the resume strictly fits on 1 single page.
-5. Select matching technical skills from Nishant's real skills (grouped into 4-5 categories).
-6. Select top 3 concise certifications/achievements (max 1 line each). Frame Naukri Campus Young Turks by percentile ("Top 1% (99+ percentile) nationally") — NEVER mention raw rank "#279".
-6. Return ONLY valid JSON with this exact schema:
+5. Select ONLY the 3 most relevant projects from the provided list, and write **exactly 3 distinct, natural bullets per project** that weave in matching Extracted JD Keywords authentically so the resume fits cleanly on 1 single page without blank space.
+6. NEVER repeat the same skill or keyword across multiple skill categories (each skill appears at most once in the Skills section).
+7. Select top 3 concise certifications/achievements (max 1 line each). Frame Naukri Campus Young Turks by percentile ("Top 1% (99+ percentile) nationally") — NEVER mention raw rank "#279".
+8. Return ONLY valid JSON with this exact schema:
 {{
   "summary": "2-3 sentence ATS-optimized summary tailored to the JD (plain text, no markdown)",
   "skills": {{

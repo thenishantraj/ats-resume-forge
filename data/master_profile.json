@@ -98,188 +98,220 @@
   },
   "projects": [
     {
-      "project_name": "Automated-attendance-management-system",
-      "description": "An end-to-end facial recognition and geofenced attendance management system consisting of a Python FastAPI backend with MongoDB and a native Kotlin Android application.",
+      "project_name": "Job_Portal_UI & Job_Sniper_Agent (Autonomous Career Ecosystem)",
+      "github_url": "https://github.com/thenishantraj/job-portal-ui",
+      "live_url": "https://nishant-job-portal.netlify.app/",
+      "description": "Autonomous multi-source fresher job discovery pipeline (929+ employers, 47 Telegram channels, Workday/Greenhouse/Indeed) paired with a live Netlify Career Command Center and 1-click tailored PDF resume generation.",
+      "tech_stack": [
+        "Python",
+        "GitHub Actions",
+        "REST APIs",
+        "JavaScript",
+        "HTML5",
+        "Tailwind CSS",
+        "Telegram Bot API"
+      ],
+      "resume_bullets": [
+        "Engineered a concurrent multi-portal job discovery pipeline (ThreadPoolExecutor) scanning 929+ company career portals, Workday, Greenhouse, and 47 Telegram channels in under 45 seconds via GitHub Actions.",
+        "Built a live Career Command Center on Netlify featuring real-time role filtering, 10-day rolling feed archival, and application status tracking across devices.",
+        "Integrated REST API workflows with the cloud resume engine to generate role-tailored 1-page PDF applications directly from live job descriptions."
+      ]
+    },
+    {
+      "project_name": "ATS_Resume_Forge",
+      "github_url": "https://github.com/thenishantraj/ats-resume-forge",
+      "live_url": "https://ats-resume-forge.onrender.com/",
+      "description": "FastAPI & Tectonic XeLaTeX cloud microservice that tailors verified-truth, single-column, guaranteed 1-page ATS PDF resumes on demand for SDE, AI/ML, Data, Cloud, Non-Tech/BPO, and Apprenticeship roles.",
       "tech_stack": [
         "Python",
         "FastAPI",
-        "Uvicorn",
-        "MongoDB",
-        "PyMongo",
-        "face_recognition",
-        "Pillow",
-        "OpenPyXL",
-        "ReportLab",
-        "APScheduler",
-        "python-jose (JWT)",
-        "passlib",
-        "bcrypt",
-        "Kotlin",
-        "Android SDK",
-        "CameraX",
-        "Google ML Kit Face Detection",
-        "Retrofit",
-        "OkHttp",
-        "Google Play Services Location",
-        "Glide"
-      ],
-      "key_features": [
-        "Facial recognition-based attendance marking with configurable face match threshold and uploaded selfie verification",
-        "Geofenced location verification using Haversine distance calculation against campus coordinates",
-        "Active attendance session management with classroom beacon and OTP code verification",
-        "Single active session enforcement via JWT tokens stored in MongoDB",
-        "Role-based access control for admins/teachers and students, including email verification and password reset flows",
-        "Class and student group management, weekly attendance history, manual attendance overrides, and Excel report export"
+        "Docker",
+        "XeLaTeX (Tectonic)",
+        "SQLite",
+        "LLM APIs",
+        "HTML5/Tailwind"
       ],
       "resume_bullets": [
-        "Architected an end-to-end automated attendance platform with a FastAPI/MongoDB backend and a native Kotlin Android client using CameraX and ML Kit Face Detection.",
-        "Implemented multi-factor attendance verification combining server-side facial encoding comparison (face_recognition, OpenCV), GPS geofencing, classroom beacons, and OTP session validation.",
-        "Secured REST APIs across auth, class, session, admin, and attendance modules using JWT authentication, bcrypt password hashing, and single-device active session enforcement.",
-        "Built administrative workflows for class creation, session lifecycle control, manual attendance overrides, and automated Excel attendance sheet exports using Pandas and OpenPyXL."
+        "Built a containerized FastAPI and Tectonic XeLaTeX microservice on Render compiling guaranteed 1-page ATS-compliant PDF resumes in under 3 seconds.",
+        "Implemented dynamic job description keyword extraction, before/after ATS match scoring, and strict skill verification guardrails to prevent unverified claims.",
+        "Designed modular multi-track resume tailoring covering SDE, AI/ML, Data Analytics, Cloud Security, Non-Tech Operations, and Apprenticeship roles."
       ]
     },
     {
-      "project_name": "IntellectPDF",
-      "description": "A multi-document Retrieval-Augmented Generation (RAG) and multi-agent PDF intelligence platform built with Streamlit, FAISS, HuggingFace embeddings, and LLM.",
+      "project_name": "lifeops-ai-v2",
+      "github_url": "https://github.com/thenishantraj/lifeops-ai-v2",
+      "live_url": "https://lifeops-ai-v2.streamlit.app/",
+      "description": "Dashboard-First Multi-Agent Personal Operations Command Center unifying Health, Finance, Study Strategy, and Cross-Domain Coordination with Real Email OTP verification and SQLite persistence.",
       "tech_stack": [
         "Python",
         "Streamlit",
-        "LLM APIs",
-        "LangChain",
-        "FAISS (faiss-cpu)",
-        "HuggingFace Sentence Transformers (all-MiniLM-L6-v2)",
-        "PyPDF",
+        "Multi-Agent AI",
+        "SQLite",
         "Plotly",
-        "ReportLab"
-      ],
-      "key_features": [
-        "Multi-PDF ingestion, recursive character text splitting, and FAISS vector indexing with configurable chunk size, overlap, and Top-K retrieval",
-        "Grounded RAG chatbot returning answers with exact file-level and page-level source citations",
-        "Structured JSON executive analytics extraction with KPI cards, risk/insight badges, and Plotly bar charts",
-        "Cross-document comparative matrix for side-by-side policy discrepancy and risk auditing",
-        "Autonomous agent workflows for SWOT analysis, risk & anomaly audits, action item tracking, and Hindi translation",
-        "Auto-generated 5-question MCQ comprehension quiz with instant grading and ReportLab PDF / Markdown report exports"
-      ],
-      "resume_bullets": [
-        "Built a multi-document RAG intelligence platform using Streamlit, PyPDF, LangChain text splitters, HuggingFace all-MiniLM-L6-v2 embeddings, and FAISS for semantic retrieval.",
-        "Integrated LLM structured JSON outputs to extract document KPIs, risk classifications, and quantitative visualizations rendered with Plotly.",
-        "Implemented grounded conversational Q&A with exact file and page-level source attribution, cross-document comparative auditing, and an automated MCQ comprehension engine.",
-        "Engineered autonomous agentic workflows (SWOT analysis, risk audit, action item extraction, Hindi translation) with in-memory multi-page PDF executive report generation via ReportLab."
-      ]
-    },
-    {
-      "project_name": "Sanchari",
-      "description": "A full-stack MERN travel discovery and route optimization platform for India featuring Nearest Neighbour route planning, interactive Leaflet maps, travel journals, and an AI trip-planning chatbot.",
-      "tech_stack": [
-        "Node.js",
-        "Express 5",
-        "MongoDB",
-        "Mongoose 8",
-        "JWT (jsonwebtoken)",
-        "bcryptjs",
-        "express-validator",
-        "node-cache",
-        "React 18",
-        "Vite 7",
-        "React Router v7",
-        "Tailwind CSS",
-        "Leaflet",
-        "React Leaflet",
-        "Framer Motion",
-        "Axios",
         "LLM APIs",
-        "OpenStreetMap Nominatim"
-      ],
-      "key_features": [
-        "Geolocation-based discovery of nearby Indian tourist destinations with search, category filtering, reviews, and saved places",
-        "Nearest Neighbour route optimization using Haversine distance calculation with distance/time savings comparison and travel cost estimation",
-        "Community route sharing with public/private visibility toggles, route cloning, and upvoting/downvoting",
-        "Private and public travel journal (Notebook) with rich text entries, stats, and likes",
-        "Integrated AI chatbot supporting natural-language budget/duration trip planning, Nominatim geocoding, and cost breakdowns"
+        "Email OTP"
       ],
       "resume_bullets": [
-        "Engineered a full-stack MERN travel platform (Express 5, MongoDB/Mongoose, React 18, Tailwind CSS) with JWT httpOnly cookie authentication and bcryptjs password hashing.",
-        "Implemented a Nearest Neighbour route optimization engine using the Haversine formula to compute shortest multi-stop itineraries and quantify distance and time savings.",
-        "Built interactive Leaflet maps, a community route-sharing system with cloning and voting, and a personal travel journal module with privacy controls.",
-        "Developed an AI travel assistant integrating LLM and OpenStreetMap Nominatim geocoding to generate budget-aware multi-day itineraries."
+        "Architected a Dashboard-First Multi-Agent platform coordinating 4 specialized agents (Health, Finance, Study, Coordinator) backed by a 6-table SQLite vault.",
+        "Implemented real-time Gmail HTTPS/SMTP Email OTP registration, 3-step password recovery, and adaptive Light/Dark Plotly telemetry dashboards.",
+        "Added resilient multi-model LLM inference with deterministic telemetry fallbacks and 1-click Markdown/JSON action plan exports."
       ]
     },
     {
-      "project_name": "fraudlens-ai",
-      "description": "A public procurement anomaly and fraud detection dashboard built with Streamlit, Scikit-learn, and Plotly to flag price inflation, duplicate tender descriptions, and high-risk vendors.",
+      "project_name": "voyage-ai-v2",
+      "github_url": "https://github.com/thenishantraj/voyage-ai-v2",
+      "live_url": "https://voyage-ai-v2-thenishantraj.streamlit.app/",
+      "description": "Confidence-First AI Travel Decision Engine covering 468+ curated destinations (333+ India & 135+ Global) using 7-D Travel DNA profiling, Weighted Geometric Mean scoring, Plotly maps, and INR/USD itinerary planning.",
       "tech_stack": [
         "Python",
         "Streamlit",
         "Scikit-learn",
-        "SciPy",
+        "Plotly Geo Maps",
+        "LLM APIs",
+        "Cosine Similarity"
+      ],
+      "resume_bullets": [
+        "Engineered a 7-Dimensional Travel DNA decision engine ranking 468+ curated destinations (333 India, 135 Global) via Weighted Geometric Mean and cosine similarity.",
+        "Built interactive India and World Plotly geo maps, 4-way Radar comparison charts, and automated day-by-day INR/USD itinerary cost estimators.",
+        "Integrated AI trip justifications and honest trade-off previews tailored to user budget, travel month, and crowd tolerance."
+      ]
+    },
+    {
+      "project_name": "fraudlens-ai",
+      "github_url": "https://github.com/thenishantraj/fraudlens-ai",
+      "live_url": "https://fraudlens-ai-vectorx.streamlit.app/",
+      "description": "Enterprise Forensic Fraud Detection & Audit Platform featuring Dynamic Column Auto-Mapping across any CSV/Excel domain, Isolation Forest, TF-IDF Duplicate Billing, Split-Transaction detection, and Benford Law forensics.",
+      "tech_stack": [
+        "Python",
+        "Streamlit",
+        "Isolation Forest",
+        "TF-IDF",
+        "Scikit-learn",
         "Plotly",
-        "Joblib",
         "OpenPyXL"
       ],
-      "key_features": [
-        "Price anomaly detection using Isolation Forest on log-transformed unit price, quantity, total amount, and categorical encodings",
-        "Document duplication and bid-rigging detection via TF-IDF vectorization (1-2 n-grams) and cosine similarity thresholding",
-        "Vendor risk profiling aggregating contract counts, total spend, contract concentration, and high-risk tender counts into a 0-100 risk score",
-        "Human-readable anomaly explanations citing category price z-scores, median multipliers, quantity thresholds, and document similarity",
-        "Interactive Plotly dashboard (risk distribution, department breakdown, price boxplots, vendor heatmap, timeline) with CSV/Excel upload, synthetic data generator, and filtered CSV export"
-      ],
       "resume_bullets": [
-        "Developed an end-to-end procurement fraud detection pipeline in Python combining Isolation Forest price anomaly detection, TF-IDF cosine similarity for duplicate tender detection, and vendor risk scoring.",
-        "Engineered statistical explainability logic computing category-level price z-scores and median multipliers to surface human-readable justifications for flagged tenders.",
-        "Built an interactive Streamlit and Plotly analytics dashboard featuring risk distribution charts, department breakdowns, vendor risk heatmaps, and tender timelines.",
-        "Added support for CSV/Excel ingestion, synthetic procurement data generation with embedded anomalies, and filtered high-risk CSV exports."
+        "Built an enterprise forensic audit platform with dynamic schema auto-mapping across Procurement, Payroll, Banking, and Education CSV/Excel ledgers.",
+        "Combined Isolation Forest, Category Median Z-Score, TF-IDF cosine duplicate detection (85%+ threshold), and split-transaction structuring checks.",
+        "Implemented Benford Law leading-digit distribution analysis, plain-English explainability (XAI) tags, and multi-sheet Excel audit exports."
       ]
     },
     {
-      "project_name": "voyageai",
-      "description": "A confidence-first travel discovery and destination recommendation app built with Streamlit, psychological Travel DNA profiling, weighted geometric-mean confidence scoring, and LLM trip explanations.",
+      "project_name": "IntellectPDF",
+      "github_url": "https://github.com/thenishantraj/IntellectPDF",
+      "live_url": "https://intellectpdf-iitp.streamlit.app/",
+      "description": "Modular Multi-Format Document Intelligence & RAG Platform (PDF, Excel, CSV) with FAISS vector search, page/sheet citations, cross-document comparison, MCQ quizzes, and ReportLab PDF briefings.",
       "tech_stack": [
         "Python",
         "Streamlit",
-        "LLM APIs (google-generativeai, LLM-pro)",
-        "Plotly"
-      ],
-      "key_features": [
-        "Interactive 8-question Travel DNA quiz mapping user responses across 7 psychological dimensions and classifying them into 7 travel personality archetypes via Euclidean distance",
-        "Plotly radar chart visualizing individual Travel DNA dimensions",
-        "Confidence Scoring Engine computing a 0-100 confidence score via weighted geometric mean and S-curve scaling across budget, DNA match, weather, crowd tolerance, category relevance, and seasonality",
-        "LLM integration generating personalized 'Why This Trip?' justifications and 'Regret Preview' trade-off analyses with automatic fallback mock explanations",
-        "Interactive Destination Explorer with category, budget, and season filters"
-      ],
-      "resume_bullets": [
-        "Built a confidence-first travel recommendation platform in Streamlit featuring an 8-question psychological Travel DNA profiler and 7 personality archetypes.",
-        "Designed a multi-factor Confidence Scoring Engine using weighted geometric mean and S-curve scaling across budget fit, weather priority, crowd tolerance, seasonality, and personality affinity.",
-        "Integrated LLM to generate personalized trip justifications and honest regret-preview trade-off analyses, complete with deterministic fallback logic.",
-        "Created interactive Plotly polar radar visualizations and a multi-criteria Destination Explorer for filtering global destinations."
-      ]
-    },
-    {
-      "project_name": "lifeopsai-v2",
-      "description": "An AI-powered personal productivity and life optimization command center using CrewAI multi-agent orchestration, LLM, Streamlit, SQLAlchemy/SQLite, and Plotly.",
-      "tech_stack": [
-        "Python",
-        "CrewAI",
+        "FAISS",
         "LangChain",
-        "",
-        "LLMs",
+        "HuggingFace Embeddings",
+        "LLM APIs",
+        "OpenPyXL",
+        "ReportLab"
+      ],
+      "resume_bullets": [
+        "Developed a modular RAG document intelligence platform indexing PDF, Excel (.xlsx), and CSV files into FAISS using HuggingFace embeddings for page- and sheet-cited Q&A.",
+        "Engineered structured JSON extraction pipelines to generate executive KPI summaries, cross-document comparison matrices, and interactive Plotly charts.",
+        "Added multi-turn conversational chat with Markdown export, automated 5-question comprehension quizzes, and ReportLab PDF briefings."
+      ]
+    },
+    {
+      "project_name": "Sanchari",
+      "github_url": "https://github.com/thenishantraj/Sanchari",
+      "live_url": "https://sanchari-thenishantraj.netlify.app/",
+      "description": "Full-stack MERN travel companion for India with Haversine route optimization, 256+ curated destinations, live hotel discovery, community travel journal, and AI travel assistant.",
+      "tech_stack": [
+        "React 18",
+        "Node.js",
+        "Express 5",
+        "MongoDB",
+        "Tailwind CSS",
+        "Leaflet Maps",
+        "JWT"
+      ],
+      "resume_bullets": [
+        "Built a full-stack MERN travel platform deployed on Netlify and Render with Haversine Nearest-Neighbour route optimization across 256+ curated Indian destinations.",
+        "Implemented JWT authentication, input validation, interactive Leaflet map routing, and live hotel discovery APIs.",
+        "Added community public/private travel journals and responsive mobile-first UI for seamless trip planning."
+      ]
+    },
+    {
+      "project_name": "MediChateX",
+      "github_url": "https://github.com/thenishantraj/MediChateX",
+      "live_url": "https://medichatex.streamlit.app/",
+      "description": "Clinical SaaS AI Healthcare Assistant featuring 4-tier Symptom Triage, Multimodal Lab Report & Prescription Decoder, Drug Interaction Guard, Medical ChatBot, and PDF Health Summary Export.",
+      "tech_stack": [
+        "Python",
         "Streamlit",
-        "SQLAlchemy",
+        "GenAI / LLMs",
+        "PyPDF",
+        "Pillow",
+        "ReportLab"
+      ],
+      "resume_bullets": [
+        "Developed a 5-module Clinical SaaS AI assistant delivering emergency-guarded 4-tier Symptom Triage, PDF/Image Lab Report decoding, and Drug Interaction checks.",
+        "Implemented multilingual (English and simple Hindi) medical explanations backed by deterministic offline clinical safety fallbacks.",
+        "Built a multi-turn medical chatbot with adaptive Light/Dark clinical UI and 1-click ReportLab PDF health summary exports."
+      ]
+    },
+    {
+      "project_name": "Automated-attendance-management-system",
+      "github_url": "https://github.com/thenishantraj/Automated-Attendance-Management-System",
+      "live_url": "",
+      "description": "End-to-end biometric facial recognition and geofenced attendance management system with a Python FastAPI/MongoDB backend and a native Kotlin Android application.",
+      "tech_stack": [
+        "Python",
+        "FastAPI",
+        "MongoDB",
+        "Kotlin",
+        "Android SDK",
+        "CameraX",
+        "ML Kit",
+        "JWT",
+        "bcrypt"
+      ],
+      "resume_bullets": [
+        "Architected an end-to-end biometric attendance platform with a FastAPI and MongoDB backend alongside a native Kotlin Android app (CameraX, ML Kit), reducing manual roll-call time by 85%.",
+        "Implemented JWT authentication, bcrypt password hashing, role-based access control, and GPS Haversine geofencing with single-device session enforcement.",
+        "Automated structured Excel and PDF attendance sheet exports for faculty and administrators using OpenPyXL and ReportLab."
+      ]
+    },
+    {
+      "project_name": "PaisaFlux",
+      "github_url": "https://github.com/thenishantraj/PaisaFlux",
+      "live_url": "https://paisaflux.netlify.app/",
+      "description": "Offline-first Personal Finance & Wealth OS featuring Zero-OTP on-device profiles, live Chart.js expense analytics, monthly budgets, savings goals, SIP/EMI calculators, and JSON/CSV backups.",
+      "tech_stack": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Chart.js",
+        "LocalStorage"
+      ],
+      "resume_bullets": [
+        "Built a zero-OTP offline-first Personal Finance web app on Netlify with multi-profile LocalStorage vaults, Chart.js analytics, category budgets, and savings goal trackers.",
+        "Integrated real-time SIP wealth and Loan EMI calculators alongside JSON backup/restore and CSV exports."
+      ]
+    },
+    {
+      "project_name": "PrepEngine_AI",
+      "github_url": "https://github.com/thenishantraj/PrepEngine_AI",
+      "live_url": "https://prepengine.streamlit.app/",
+      "description": "AI Technical Interview & Exam Preparation Platform generating company-benchmarked questions, rubric-based answer grading, SQLite attempt tracking, Plotly analytics, and PDF scorecards.",
+      "tech_stack": [
+        "Python",
+        "Streamlit",
+        "LLM APIs",
         "SQLite",
         "Plotly",
-        "streamlit-autorefresh",
-        "python-dotenv"
-      ],
-      "key_features": [
-        "CrewAI multi-agent orchestration across Health, Finance, Study, and Life Coordinator agents with custom @tool functions",
-        "Cross-domain validation protocol synthesizing health, finance, and study plans with fallback handling",
-        "Streamlit command center with SQLAlchemy/SQLite persistence for tasks, medicine vault, bill tracker, Pomodoro timer, and smart notepad",
-        "Interactive Plotly analytics and JSON/CSV export"
+        "FPDF2",
+        "bcrypt"
       ],
       "resume_bullets": [
-        "Engineered a multi-agent orchestration system using CrewAI and LangChain coordinating specialized Health, Finance, Study, and Life Coordinator agents.",
-        "Built custom CrewAI tools (schedule_action_item, set_reminder, validate_cross_domain) and a cross-domain validation pipeline with deterministic fallback generation.",
-        "Implemented persistent state storage using SQLAlchemy and SQLite for tasks, study schedules, medicine reminders, and bill tracking.",
-        "Developed an interactive Streamlit and Plotly command center supporting real-time progress analytics and JSON/CSV data exports."
+        "Built a role- and company-benchmarked AI mock interview engine with automated rubric grading, SQLite progress tracking, and Plotly skill analytics.",
+        "Added bcrypt-secured user accounts, offline grading fallbacks, and downloadable PDF performance scorecards."
       ]
     }
   ],
