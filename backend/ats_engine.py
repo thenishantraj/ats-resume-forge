@@ -37,7 +37,7 @@ TECH_KEYWORDS = [
 
 PROJECT_LINKS = {
     "Job_Portal_UI & Job_Sniper_Agent (Autonomous Career Ecosystem)": {
-        "github_url": "https://github.com/thenishantraj/job-portal-ui",
+        "github_url": "https://github.com/thenishantraj/job-sniper-agent",
         "live_url": "https://nishant-job-portal.netlify.app/",
     },
     "ATS_Resume_Forge": {
@@ -167,6 +167,9 @@ ALLOWED_PROJECTS = {
 
 ALLOWED_TITLES_LOWER = {
     "job_portal_ui & job_sniper_agent (autonomous career ecosystem)": "Job_Portal_UI & Job_Sniper_Agent (Autonomous Career Ecosystem)",
+    "job portal ui & job sniper agent": "Job_Portal_UI & Job_Sniper_Agent (Autonomous Career Ecosystem)",
+    "job sniper agent": "Job_Portal_UI & Job_Sniper_Agent (Autonomous Career Ecosystem)",
+    "job portal ui": "Job_Portal_UI & Job_Sniper_Agent (Autonomous Career Ecosystem)",
     "ats_resume_forge": "ATS_Resume_Forge",
     "ats resume forge": "ATS_Resume_Forge",
     "lifeops ai v2.0": "lifeops-ai-v2",
@@ -373,6 +376,14 @@ def filter_project_tech_stack(tech_stack: List[str], style: str, allow_data_libs
     return out
 
 
+def sanitize_fresher_summary(text: str) -> str:
+    """Ensure LLM never fabricates multi-year experience (e.g. '4+ years') on a fresher resume."""
+    cleaned = sanitize_llm_brands(text)
+    cleaned = re.sub(r"\b[2-9]\+?\s*years?\s+of\s+(?:hands-on\s+|industry\s+|professional\s+)?experience\b", "hands-on project and internship experience", cleaned, flags=re.IGNORECASE)
+    cleaned = re.sub(r"\bwith\s+[2-9]\+?\s*years?\b", "with hands-on", cleaned, flags=re.IGNORECASE)
+    return re.sub(r"\s{2,}", " ", cleaned).strip()
+
+
 def _deduplicate_skills(skills: Dict[str, List[str]]) -> Dict[str, List[str]]:
     """Ensure zero duplicate skill strings across all categories (anti-stuffing ATS safeguard)."""
     seen = set()
@@ -533,7 +544,7 @@ def _deterministic_tailor(
         pname = p["project_name"]
         links = PROJECT_LINKS.get(pname, {"github_url": "https://github.com/thenishantraj", "live_url": ""})
         tech_list = filter_project_tech_stack(p.get("tech_stack", []), style, allow_data_libs=allow_data)[:7]
-        clean_title = "Job Portal UI & Job Sniper Agent" if "Job_Portal_UI" in pname else format_project_title(pname)
+        clean_title = "Job Sniper Agent" if "Job_Portal_UI" in pname else format_project_title(pname)
         formatted_projects.append(
             {
                 "name": clean_title,
@@ -793,7 +804,7 @@ Job Description:
 {jd_text[:4000]}
 
 STRICT ATS & HUMAN-WRITING RULES (DO NOT VIOLATE):
-1. NEVER invent fake experience, fake metrics, or unlearned languages like C++.
+1. NEVER invent fake experience (NEVER write "2+ years", "3+ years", "4+ years", or "5+ years" — Nishant is a 2026 B.Tech Fresher / Entry-Level candidate), fake metrics, or unlearned languages like C++.
 2. NEVER mention specific AI model/vendor names (Gemini, ChatGPT, OpenAI, GPT-4, Claude, Llama) anywhere — always write "LLM" or "LLM APIs".
 3. NEVER use robotic AI cliché words ("spearheaded", "synergized", "revolutionized", "cutting-edge", "seamlessly", "delved"). Use direct engineering verbs (Built, Engineered, Designed, Automated, Optimized, Integrated, Deployed).
 4. {style_rule}
@@ -898,9 +909,10 @@ async def tailor_resume_content(
             if not matched_key:
                 continue
             links = PROJECT_LINKS.get(matched_key, {"github_url": "https://github.com/thenishantraj", "live_url": ""})
+            clean_title = "Job Sniper Agent" if "Job_Portal_UI" in matched_key else format_project_title(matched_key)
             cleaned_projects.append(
                 {
-                    "name": format_project_title(matched_key),
+                    "name": clean_title,
                     "github_url": links["github_url"],
                     "live_url": links["live_url"],
                     "tech_stack": filter_project_tech_stack(p.get("tech_stack", []), template_style, allow_data_libs=_is_data_or_ai_role(template_style, role, jd_text))[:7],
@@ -910,14 +922,25 @@ async def tailor_resume_content(
             if len(cleaned_projects) >= 3:
                 break
 
-        if not cleaned_projects:
+        if len(cleaned_projects) < 3:
             fallback = _deterministic_tailor(profile, jd_text, role, template_style, jd_keywords)
-            cleaned_projects = fallback["projects"]
+            existing_names = {cp["name"].lower() for cp in cleaned_projects}
+            for fp in fallback["projects"]:
+                if fp["name"].lower() not in existing_names:
+                    cleaned_projects.append(fp)
+                    existing_names.add(fp["name"].lower())
+                if len(cleaned_projects) >= 3:
+                    break
 
+        injected_skills = _inject_jd_skills(
+            llm_result.get("skills", {}),
+            jd_keywords,
+            allow_data_libs=_is_data_or_ai_role(template_style, role, jd_text),
+        )
         tailored = {
-            "summary": sanitize_llm_brands(llm_result.get("summary", "")),
-            "skills": _inject_jd_skills(llm_result.get("skills", {}), jd_keywords, allow_data_libs=_is_data_or_ai_role(template_style, role, jd_text)),
-            "projects": cleaned_projects,
+            "summary": sanitize_fresher_summary(llm_result.get("summary", "")),
+            "skills": _deduplicate_skills(injected_skills),
+            "projects": cleaned_projects[:3],
             "certifications": [
                 {"label": sanitize_llm_brands(c.get("label", "")), "detail": sanitize_llm_brands(c.get("detail", ""))}
                 for c in llm_result.get("certifications", [])[:3]
